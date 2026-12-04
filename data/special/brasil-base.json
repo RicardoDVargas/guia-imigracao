@@ -1,0 +1,561 @@
+{
+  "code": "brasil-base",
+  "name": "Base de comparação: Brasil (cidade média de SC)",
+  "updated_at": "2026-12-04",
+  "currency": "BRL",
+  "sections": [
+    {
+      "title": "Para que serve esta base",
+      "text": "Todos os países são comparados com a vida numa cidade média de Santa Catarina (valores de referência): mesmos itens (aluguel, custo de vida, carro, apartamento, financiamento, viagem, segurança). Valores em BRL; o site converte as moedas estrangeiras pela PTAX de 03/12/2026 (data/fx.json).",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "title": "Moradia numa cidade média de SC",
+      "text": "Mediana de aluguel de apartamentos em nov/2026: R$ 36,0/m² por mês (361 anúncios). Para 1 quarto (~45 m²) isso dá ~R$ 1.600; para 2 quartos (~65 m²) ~R$ 2.300, mais condomínio (estimativa de ~R$ 300 a 450). Outra base (Custo de Vida Brasil) dá R$ 1.450 para 1 quarto no centro. São preços pedidos em anúncios, não contratos fechados.",
+      "source_ids": [
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "title": "Custo de vida para 2 pessoas sem aluguel (estimativa)",
+      "text": "~R$ 4.300/mês: alimentação R$ 1.850 (2 x cesta básica DIEESE de Florianópolis, R$ 927,82 em out/2026, referência mais próxima); luz (~R$ 114), água, internet (~R$ 95), 2 celulares e gás ~R$ 480; carro (combustível ~100 L, seguro, IPVA, manutenção) ~R$ 1.030; farmácia/saúde sem plano R$ 150; higiene e limpeza R$ 200; gatos (exemplo com 2: ração, areia, vet básico) R$ 250; lazer e roupas R$ 400. Não inclui parcelas de dívidas nem plano de saúde. Cálculo detalhado em research/raw/brasil-base.md.",
+      "source_ids": [
+        "s3",
+        "s5"
+      ]
+    },
+    {
+      "title": "Salário mínimo e renda",
+      "text": "Salário mínimo nacional 2026: R$ 1.621,00 por mês (R$ 7,37/hora), Decreto 12.797/2025. Uma renda líquida de exemplo de R$ 5.000 equivale a ~3,1 salários mínimos.",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "title": "Poder de compra",
+      "text": "Carro popular novo: VW Polo Track 1.0 2026/2027 por R$ 91.690 à vista (preço público sugerido VW na oferta válida até 30/11/2026; FIPE do 0 km em dez/2026: R$ 95.691), ou ~15 meses da renda líquida de referência. Seminovo equivalente: Polo Track 2023 a R$ 64.584 (FIPE dez/2026). Apartamento de 2 quartos (~70 m²) na cidade de referência: ~R$ 521.500 pela mediana de R$ 7.450/m² (preço pedido em anúncios, nov/2026), ou ~87 meses de renda líquida.",
+      "source_ids": [
+        "s2",
+        "s6",
+        "s7"
+      ]
+    },
+    {
+      "title": "Financiamento imobiliário",
+      "text": "Taxa média do BCB para financiamento imobiliário a taxas de mercado (PF) em out/2026: 14,05% a.a.; linhas reguladas (SFH/FGTS): 10,26% a.a. (set/2026: 14,20% e 10,94%). Caixa SBPE: até 80% do imóvel no SAC (entrada mínima de 20%) ou 70% na Price, juros a partir de 10,99% a.a. + TR, prazo de até 420 meses (35 anos). Exemplo: R$ 521.500 com 20% de entrada (R$ 104.300) e R$ 417.200 financiados em 420 meses no SAC a ~11,5% a.a. dá primeira parcela de ~R$ 4.900, inviável com R$ 5.000 de renda (bancos limitam a parcela a ~30% da renda).",
+      "source_ids": [
+        "s23",
+        "s8",
+        "s9",
+        "s10"
+      ]
+    },
+    {
+      "title": "Segurança",
+      "text": "Santa Catarina tem a 2ª menor taxa de homicídios do país no Atlas da Violência 2026 (dados 2024): 8,1 por 100 mil, contra 20,1 no Brasil. A cidade de referência foi a mais segura do Brasil (>100 mil hab.) no Anuário Cidades Mais Seguras 2025 (1,4 morte violenta/100 mil) e ficou em 22º na edição 2026 (5,76/100 mil). Para comparação internacional: a maior parte da Europa Ocidental fica abaixo de 1 homicídio/100 mil, então mesmo as cidades mais seguras de SC são comparáveis ou piores que as cidades europeias médias.",
+      "source_ids": [
+        "s11",
+        "s12",
+        "s13"
+      ]
+    },
+    {
+      "title": "Viagem de exemplo",
+      "text": "Para 2 pessoas, voo nacional ida e volta (Navegantes ou Florianópolis para Salvador/Recife) + 3 noites de hotel simples: ~R$ 4.400. Base: tarifa média doméstica ANAC de R$ 746,62 por trecho em set/2026 x 4 trechos (R$ 2.986) + taxas de embarque (~R$ 180, estimativa não confirmada) + 3 diárias de R$ 400 (a diária média de hospedagem doméstica no Kayak foi R$ 324 na baixa temporada de 2026 e R$ 574 no verão 2025/26). Pelos preços médios do Kayak, o mesmo pacote fica entre ~R$ 2.700 (baixa temporada) e ~R$ 4.700 (verão). Equivale a ~73% de um mês da renda líquida de referência.",
+      "source_ids": [
+        "s15",
+        "s22",
+        "s24"
+      ]
+    }
+  ],
+  "checklist": [
+    {
+      "step": "Emitir/renovar passaportes (validade 10 anos)",
+      "where": "Polícia Federal (gov.br) - posto PF em Itajaí ou Blumenau",
+      "cost": "R$ 257,25 por pessoa",
+      "source_ids": [
+        "s14"
+      ]
+    },
+    {
+      "step": "Pedir certidões de nascimento e casamento em inteiro teor (recentes, até 90 dias para a maioria dos países)",
+      "where": "Cartório de registro civil onde foi feito o registro (ou CRC online)",
+      "cost": "~R$ 70 por certidão em SC + selo",
+      "source_ids": [
+        "s18"
+      ]
+    },
+    {
+      "step": "Apostilar certidões, diplomas e antecedentes",
+      "where": "Qualquer cartório habilitado (apostila eletrônica e-Apostil, CNJ)",
+      "cost": "R$ 69,05 por documento em SC + selo",
+      "source_ids": [
+        "s17"
+      ]
+    },
+    {
+      "step": "Traduzir documentos com tradutor público (juramentado) se o país exigir",
+      "where": "Tradutor matriculado na JUCESC ou outra Junta",
+      "cost": "Livre; referência R$ 60 a 200 por lauda (certidão a partir de ~R$ 150)",
+      "source_ids": [
+        "s20"
+      ]
+    },
+    {
+      "step": "Certidão de antecedentes criminais da PF (vale 90 dias)",
+      "where": "gov.br/pf",
+      "cost": "Gratuito",
+      "source_ids": [
+        "s16"
+      ]
+    },
+    {
+      "step": "CVI dos gatos (após atestado do veterinário privado, até 10 dias antes)",
+      "where": "MAPA/Vigiagro (pedido no gov.br)",
+      "cost": "Gratuito (veterinário e exames à parte)",
+      "source_ids": [
+        "s21"
+      ]
+    }
+  ],
+  "city": {
+    "name": "Cidade média de SC",
+    "rent_1br": 1600,
+    "rent_2br": 2300,
+    "condo_fee": 380,
+    "living_couple_ex_rent": 4300,
+    "currency": "BRL",
+    "source_ids": [
+      "s2",
+      "s3",
+      "s4",
+      "s5"
+    ]
+  },
+  "minimum_wage": {
+    "amount": 1621,
+    "period": "mes",
+    "currency": "BRL",
+    "source_ids": [
+      "s1"
+    ]
+  },
+  "purchasing_power": {
+    "car_new": {
+      "model": "VW Polo Track 1.0 MPI 2026/2027 (preço público sugerido, à vista)",
+      "price": 91690,
+      "currency": "BRL",
+      "source_ids": [
+        "s6"
+      ]
+    },
+    "car_used": {
+      "model": "VW Polo Track 1.0 2023 (Tabela FIPE dez/2026)",
+      "price": 64584,
+      "currency": "BRL",
+      "source_ids": [
+        "s7"
+      ]
+    },
+    "home": {
+      "desc": "Apartamento 2 quartos ~70 m² (mediana R$ 7.450/m² x 70 m²; anúncios)",
+      "city": "Cidade média de SC",
+      "price": 521500,
+      "currency": "BRL",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "mortgage": {
+      "down_payment_pct": 20,
+      "rate_pct": 14.05,
+      "max_years": 35,
+      "foreigners": "Base Brasil: cidadãos. Caixa SBPE financia até 80% (SAC), juros a partir de 10,99% a.a. + TR, até 420 meses; taxa média de mercado do BCB em out/2026 foi 14,05% a.a. (regulada 10,26%).",
+      "source_ids": [
+        "s23",
+        "s10"
+      ]
+    },
+    "travel": [
+      {
+        "desc": "2 pessoas: voo nacional ida e volta (SC para Salvador/Recife) + 3 noites de hotel simples (diária de R$ 400)",
+        "cost": 4400,
+        "currency": "BRL",
+        "source_ids": [
+          "s15",
+          "s22",
+          "s24"
+        ]
+      }
+    ]
+  },
+  "safety": {
+    "summary": "SC é o 2º estado menos violento do Brasil e a cidade de referência está entre as 30 cidades mais seguras do país com mais de 100 mil habitantes; ainda assim, as taxas são muito superiores às da Europa Ocidental, Canadá e Nova Zelândia.",
+    "indicators": [
+      {
+        "name": "Homicídios por 100 mil hab. - Santa Catarina (Atlas da Violência 2026, dado 2024)",
+        "value": "8,1 (Brasil: 20,1)",
+        "date": "2024",
+        "source_ids": [
+          "s11"
+        ]
+      },
+      {
+        "name": "Mortes violentas por 100 mil hab. - cidade de referência em SC (Anuário Cidades Mais Seguras 2026)",
+        "value": "5,76 (22º lugar no Brasil)",
+        "date": "2026",
+        "source_ids": [
+          "s13"
+        ]
+      },
+      {
+        "name": "Mortes violentas por 100 mil hab. - cidade de referência em SC (Anuário 2025)",
+        "value": "1,4 (1º lugar no Brasil)",
+        "date": "2025",
+        "source_ids": [
+          "s12"
+        ]
+      }
+    ]
+  },
+  "costs_brl": [
+    {
+      "item": "Passaporte comum (PF)",
+      "min": 257.25,
+      "max": 334.42,
+      "currency": "BRL",
+      "per": "pessoa",
+      "notes": "R$ 257,25; urgência soma R$ 77,17. Validade 10 anos (maiores de 18).",
+      "source_ids": [
+        "s14"
+      ]
+    },
+    {
+      "item": "Certidão de antecedentes criminais (PF)",
+      "min": 0,
+      "max": 0,
+      "currency": "BRL",
+      "per": "pessoa",
+      "notes": "Gratuita, online, válida por 90 dias.",
+      "source_ids": [
+        "s16"
+      ]
+    },
+    {
+      "item": "Certidão de inteiro teor (nascimento ou casamento) - registro civil SC",
+      "min": 201.69,
+      "max": 240,
+      "currency": "BRL",
+      "per": "casal",
+      "notes": "Cada pessoa precisa da certidão de nascimento, e casais também da de casamento (ex.: casal = ~3 certidões), a R$ 67,23 a 80 cada (emolumento R$ 54,78 + FRJ R$ 12,45 + selo; valores da tabela 2026 não reconfirmados). Folha excedente à parte.",
+      "source_ids": [
+        "s18"
+      ]
+    },
+    {
+      "item": "Apostila de Haia - SC (4 a 6 documentos por pessoa)",
+      "min": 276.2,
+      "max": 450,
+      "currency": "BRL",
+      "per": "pessoa",
+      "notes": "R$ 69,05 por documento (emolumento + FRJ + ISS) + selo. Estimativa de 4 a 6 documentos por pessoa (certidões, diploma, antecedentes): 4 x 69,05 a 6 x 75.",
+      "source_ids": [
+        "s17"
+      ]
+    },
+    {
+      "item": "Tradução juramentada (só se o país exigir)",
+      "min": 240,
+      "max": 2000,
+      "currency": "BRL",
+      "per": "pessoa",
+      "notes": "Preço livre, R$ 60 a 200 por lauda em 2026. Estimativa de 4 a 10 laudas por pessoa (certidão 1-2, diploma + histórico 3-8). Portugal não exige tradução.",
+      "source_ids": [
+        "s19",
+        "s20"
+      ]
+    },
+    {
+      "item": "CVI - Certificado Veterinário Internacional (MAPA/Vigiagro)",
+      "min": 0,
+      "max": 0,
+      "currency": "BRL",
+      "per": "gato",
+      "notes": "Emissão gratuita; o atestado sanitário do veterinário privado, microchip, vacina e sorologia são pagos à parte (ver dossiê de cada país).",
+      "source_ids": [
+        "s21"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Decreto nº 12.797, de 23/12/2025 - salário mínimo 2026",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12797.htm",
+      "publisher": "Presidência da República",
+      "kind": "oficial",
+      "topic": "salário mínimo",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Reaberto: R$ 1.621,00/mês, R$ 54,04/dia, R$ 7,37/hora a partir de 01/01/2026 (DOU 24/12/2025)."
+    },
+    {
+      "id": "s2",
+      "title": "Valor do m² por bairro na cidade de referência (nov/2026)",
+      "url": "https://acorridadosbairros.com.br/",
+      "publisher": "A Corrida dos Bairros / Minuto Jaraguá",
+      "kind": "secundaria",
+      "topic": "preço de imóveis e aluguel",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Reaberto: mediana venda apartamentos R$ 7.450/m² (nov/2026), aluguel R$ 36,0/m²/mês, rentabilidade 5,80% a.a. Preço pedido em anúncios, não preço fechado. Os números foram tirados da página da cidade de referência (cidade média de SC) dentro do site; para a sua cidade, procure-a no próprio site."
+    },
+    {
+      "id": "s3",
+      "title": "Custo de Vida na cidade de referência (SC) 2026",
+      "url": "https://custodevidabrasil.com.br/",
+      "publisher": "Custo de Vida Brasil",
+      "kind": "secundaria",
+      "topic": "aluguel e contas",
+      "checked_at": "2026-12-04",
+      "verification": "corrigido",
+      "notes": "Revalidação: antes \"luz ~R$ 145\", corrigido para ~R$ 114 (média que a página mostra hoje). Confirmados: 1 quarto no centro R$ 1.450, internet R$ 95, cesta local R$ 812,51, custo estimado de casal sem filhos R$ 5.341 (com aluguel). Valores de 2 quartos, condomínio R$ 380 e água ~R$ 83 não apareceram na versão aberta (não reconfirmados). Os números foram tirados da página da cidade de referência (cidade média de SC) dentro do site; para a sua cidade, procure-a no próprio site."
+    },
+    {
+      "id": "s4",
+      "title": "Imóveis para alugar - cidade de referência, SC",
+      "url": "https://www.zapimoveis.com.br/",
+      "publisher": "ZAP Imóveis",
+      "kind": "secundaria",
+      "topic": "anúncios de aluguel",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "Não reaberto (portal de anúncios; o original só leu o trecho do buscador). Os valores de anúncios específicos foram retirados do texto; o aluguel usa a mediana por m² de s2. Os números foram tirados da página da cidade de referência (cidade média de SC) dentro do site; para a sua cidade, procure-a no próprio site."
+    },
+    {
+      "id": "s5",
+      "title": "DIEESE - Pesquisa Nacional da Cesta Básica, outubro de 2026",
+      "url": "https://www.dieese.org.br/analisecestabasica/2026/202610cestabasica.pdf",
+      "publisher": "DIEESE/Conab",
+      "kind": "oficial",
+      "topic": "alimentação",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Reaberto (PDF DIEESE/Conab out/2026): cesta de Florianópolis R$ 927,82, +1,33% no mês, +12,52% em 12 meses."
+    },
+    {
+      "id": "s6",
+      "title": "Ofertas Volkswagen - Polo Track 1.0 MPI 2026/2027",
+      "url": "https://ofertas.vw.com.br/ofertas/modelo/polo-track-1-0-mpi/386455",
+      "publisher": "Volkswagen do Brasil",
+      "kind": "oficial",
+      "topic": "carro novo",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Reaberto: \"a partir de R$ 91.690\", condições válidas até 30/11/2026 (oferta já vencida em 04/12/2026; preço pode mudar). Financiamento 48x R$ 999 na oferta."
+    },
+    {
+      "id": "s7",
+      "title": "Tabela FIPE Volkswagen Polo Track 1.0 Flex 12V 5p (dez/2026)",
+      "url": "https://www.fipecarros.com/tabelafipe/carros/VW---VOLKSWAGEN/POLO-TRACK-10-FLEX-12V-5P",
+      "publisher": "Tabela FIPE Carros (reprodução da Tabela FIPE)",
+      "kind": "secundaria",
+      "topic": "carro seminovo",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Reaberto (ref. dez/2026): 0 km R$ 95.691; 2027 R$ 86.887; 2026 R$ 79.909; 2025 R$ 72.725; 2024 R$ 67.627; 2023 R$ 64.584."
+    },
+    {
+      "id": "s8",
+      "title": "BCB SGS série 20772 - Taxa média de juros, financiamento imobiliário com taxas de mercado, PF",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20772/dados/ultimos/4?formato=json",
+      "publisher": "Banco Central do Brasil",
+      "kind": "oficial",
+      "topic": "financiamento imobiliário",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "A API do BCB não abriu nesta revalidação (requisição recusada). Valor de out/2026 (14,05% a.a.) e set/2026 (14,20%) conferido em s23, que reproduz a série do BCB."
+    },
+    {
+      "id": "s9",
+      "title": "BCB SGS série 20773 - Taxa média, financiamento imobiliário com taxas reguladas, PF",
+      "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.20773/dados/ultimos/3?formato=json",
+      "publisher": "Banco Central do Brasil",
+      "kind": "oficial",
+      "topic": "financiamento imobiliário",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "A API do BCB não abriu nesta revalidação. Valor de out/2026 (10,26% a.a.) conferido em s23; atenção: set/2026 foi 10,94%."
+    },
+    {
+      "id": "s10",
+      "title": "CAIXA volta a permitir mais de um financiamento imobiliário pelo SBPE (dez/2025)",
+      "url": "https://caixanoticias.caixa.gov.br/Paginas/Not%C3%ADcias/2025/12-DEZEMBRO/CAIXA-volta-a-permitir-mais-de-um-financiamento--imobiliario-pelo-SBPE.aspx",
+      "publisher": "Caixa Econômica Federal",
+      "kind": "oficial",
+      "topic": "financiamento imobiliário",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Reaberto: juros a partir de 10,99% a.a., prazo até 420 meses, cota de 80% no SAC; teto do SFH elevado para R$ 2,25 milhões. A cota de 70% na Price não apareceu no resumo aberto."
+    },
+    {
+      "id": "s11",
+      "title": "Estado de SP tem a menor taxa de homicídios do Brasil, aponta Atlas da Violência 2026",
+      "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/estado-de-sp-tem-a-menor-taxa-de-homicidios-do-brasil-aponta-atlas-da-violencia",
+      "publisher": "Agência SP (Governo de SP), citando Atlas da Violência 2026 (Ipea/FBSP)",
+      "kind": "oficial",
+      "topic": "segurança",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Reaberto (26/05/2026): Atlas da Violência 2026, dados de 2024: SP 6,6; SC 8,1 (2º menor); DF 10,3; média nacional 20,1."
+    },
+    {
+      "id": "s12",
+      "title": "Atlas da Violência 2025 aponta Santa Catarina como o Estado mais seguro do País",
+      "url": "https://ssp.sc.gov.br/blog/2025/11/05/atlas-da-violencia-2025-aponta-santa-catarina-como-o-estado-mais-seguro-do-pais",
+      "publisher": "SSP/SC",
+      "kind": "oficial",
+      "topic": "segurança",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Reaberto: Anuário Cidades Mais Seguras 2025 (MySide): cidade de referência em 1º lugar com 1,4; Jaraguá do Sul 2,2; Tubarão 2,8. A mesma página dá taxa de SC de 8,8 homicídios/100 mil em 2023 (Atlas 2025)."
+    },
+    {
+      "id": "s13",
+      "title": "As 30 cidades mais seguras do Brasil em 2026 (Anuário Cidades Mais Seguras 2026)",
+      "url": "https://myside.com.br/guia-imoveis/cidades-mais-seguras-brasil",
+      "publisher": "MySide",
+      "kind": "secundaria",
+      "topic": "segurança",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Reaberto: cidade de referência em 22º com 5,76 mortes violentas/100 mil (1º São Caetano do Sul, 1,92). A \"média do Brasil 21,5\" não apareceu na versão aberta e foi retirada do texto."
+    },
+    {
+      "id": "s14",
+      "title": "Obter passaporte comum",
+      "url": "https://www.gov.br/pt-br/servicos/obter-passaporte-comum-para-brasileiro",
+      "publisher": "Polícia Federal / gov.br",
+      "kind": "oficial",
+      "topic": "passaporte",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Reaberto: taxa do passaporte comum R$ 257,25. Valor da urgência (+R$ 77,17) não reconfirmado na versão aberta."
+    },
+    {
+      "id": "s15",
+      "title": "Anac: tarifa média de passagens aéreas fica em R$ 746 em setembro de 2026",
+      "url": "https://www.mercadoeeventos.com.br/noticias/aviacao/anac-revela-que-tarifa-media-de-passagens-aereas-fica-em-r-746-em-setembro",
+      "publisher": "Mercado & Eventos (dados ANAC)",
+      "kind": "secundaria",
+      "topic": "viagem",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Reaberto (21/10/2026): tarifa média doméstica set/2026 R$ 746,62 (dados ANAC); 36,2% dos assentos abaixo de R$ 500."
+    },
+    {
+      "id": "s16",
+      "title": "Antecedentes Criminais - Polícia Federal",
+      "url": "https://www.gov.br/pf/pt-br/assuntos/antecedentes-criminais",
+      "publisher": "Polícia Federal",
+      "kind": "oficial",
+      "topic": "antecedentes",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Reaberto: emitida gratuitamente pela internet, validade 90 dias."
+    },
+    {
+      "id": "s17",
+      "title": "Tabela de Emolumentos 2026 (vigência 01/01/2026) - 1º Tabelionato de Notas de Balneário Camboriú/SC",
+      "url": "https://www.1tabelionatobc.com.br/assets/pdf/TABELA-DE-EMOLUMENTOS.pdf",
+      "publisher": "Cartório de SC (aplica a Circular CGJ-TJSC 643/2025)",
+      "kind": "oficial",
+      "topic": "apostila",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Reaberto (PDF 2026): Apostila de Haia ISS R$ 1,38 + FRJ R$ 12,53 + tabela R$ 55,14 = R$ 69,05."
+    },
+    {
+      "id": "s18",
+      "title": "Circular CGJ-TJSC n. 643/2025 - emolumentos 2026 (Tabela VI, Registro Civil)",
+      "url": "https://farolnormativo.com.br/ato/2484",
+      "publisher": "TJSC (reprodução Farol Normativo)",
+      "kind": "secundaria",
+      "topic": "certidões",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "Reaberto, mas a versão aberta só traz o resumo da Circular (reajuste INPC 4,18% a partir de 01/01/2026); os valores da Tabela VI (R$ 54,78 + R$ 12,45) não apareceram."
+    },
+    {
+      "id": "s19",
+      "title": "DOE SC nº 22427 - revoga a tabela de emolumentos dos Tradutores Públicos",
+      "url": "https://www.jucesc.sc.gov.br/index.php/informacoes/downloads-2/publicacoes-legais/edital-de-tradutor/4942-doe-sc-n-22427-revoga-a-tabela-de-prec-os-relativa-aos-valores-dos-emolumentos-devidos-aos-tradutores-pu-blicos-e-inte-rpretes-comerciais",
+      "publisher": "JUCESC",
+      "kind": "oficial",
+      "topic": "tradução juramentada",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "URL da JUCESC devolveu 404 nesta revalidação. A ausência de tabela obrigatória (preço livre) é confirmada por s20."
+    },
+    {
+      "id": "s20",
+      "title": "Preço de Tradução Juramentada em 2026 (referência ATPIESP)",
+      "url": "https://sptraducoes.com.br/blog/precos-de-traducao-juramentada-2026-o-que-voce-precisa-saber-antes-de-contratar.html",
+      "publisher": "SP Traduções (cita ATPIESP)",
+      "kind": "secundaria",
+      "topic": "tradução juramentada",
+      "checked_at": "2026-12-04",
+      "verification": "corrigido",
+      "notes": "Revalidação: antes \"lauda ~R$ 77 a 120\", corrigido para \"R$ 60 a 200 por lauda (certidões a partir de ~R$ 150; diploma R$ 250 a 600)\" porque é a faixa que a página dá para 2026, sem tabela fixa."
+    },
+    {
+      "id": "s21",
+      "title": "CVI União Europeia - Solicitar Certificado Veterinário Internacional para cão ou gato",
+      "url": "https://www.gov.br/pt-br/servicos/solicitar-certificado-veterinario-internacional-para-viajar-com-seu-cao-ou-gato-para-uniao-europeia-irlanda-do-norte-noruega-e-suica-cvi",
+      "publisher": "MAPA / gov.br",
+      "kind": "oficial",
+      "topic": "pets",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Reaberto: serviço gratuito, CVI emitido por Auditor Fiscal Federal Agropecuário; exige atestado sanitário, vacinação e exigências do destino."
+    },
+    {
+      "id": "s22",
+      "title": "Dados tarifários do mês de julho (tarifa média R$ 703,52)",
+      "url": "https://www.gov.br/anac/pt-br/noticias/2026/o-valor-da-tarifa-media-foi-de-r-703",
+      "publisher": "ANAC",
+      "kind": "oficial",
+      "topic": "viagem",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Reaberto (ANAC, 21/08/2026): tarifa média jul/2026 R$ 703,52."
+    },
+    {
+      "id": "s23",
+      "title": "Crédito imobiliário em outubro de 2026 (dados do BCB/SGS)",
+      "url": "https://www.arquivoimobiliario.com.br/noticias/credito-imobiliario-banco-central-outubro-2026",
+      "publisher": "Arquivo Imobiliário (reproduz séries do Banco Central)",
+      "kind": "secundaria",
+      "topic": "financiamento imobiliário",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Out/2026: taxas de mercado 14,05% a.a.; reguladas 10,26% a.a. Set/2026: 14,20% e 10,94%. Out/2025: 14,85% e 9,86%."
+    },
+    {
+      "id": "s24",
+      "title": "Estudo Kayak: voos domésticos 31% mais baratos na baixa temporada (set/2026)",
+      "url": "https://www.panrotas.com.br/destinos/pesquisas-e-estatisticas/2026/09/estudo-revela-que-voos-domesticos-estao-31-mais-baratos-na-baixa-temporada-confira_231937.html",
+      "publisher": "Panrotas (dados Kayak)",
+      "kind": "secundaria",
+      "topic": "viagem / hotel",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Diária média de hospedagem doméstica R$ 324 (set-nov/2026) e R$ 574 (verão dez/2025-fev/2026). Voo ida e volta médio: Salvador R$ 881 / R$ 1.322; Recife R$ 936 / R$ 1.485 (baixa / verão)."
+    }
+  ],
+  "summary": "A cidade de referência é uma das mais seguras do Brasil e tem custo de vida médio para SC. Num exemplo com R$ 5.000 líquidos por mês, 2 pessoas gastam cerca de R$ 2.700 com aluguel+condomínio de 2 quartos e ~R$ 4.300 com o resto: a conta só fecha sem aluguel caro ou com uma segunda renda. Carro popular novo custa ~18 rendas líquidas de R$ 5.000 e um apartamento de 2 quartos ~104; financiamento com juros reais muito altos (14% a.a.)."
+}

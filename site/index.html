@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guia de Imigração</title>
+<meta name="description" content="Guia de imigração para brasileiros: 8 países comparados com vistos, custos, salários, segurança, cidadania e um simulador para você, seu casal ou sua família. Fontes revalidadas em dez/2026.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23ffd200'/%3E%3Cpath d='M6 19l20-8-3 4-9 3 2 6-2 1-4-5-4 1z' fill='%2315171a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#15171a"/><path d="M6 19l20-8-3 4-9 3 2 6-2 1-4-5-4 1z" fill="#ffd200"/></svg>Guia de imigração</a>
+    <span class="who">8 países · vistos, custos e cidadania · revalidado em dez/2026</span>
+  </div>
+  <nav class="main" id="nav" aria-label="Seções">
+    <a href="#inicio">Partidas</a>
+    <a href="#simulador">Custo da mudança</a>
+    <a href="#calculadora">Poder de compra</a>
+    <a href="#ranking">Ranking</a>
+    <a href="#plano">Meu plano</a>
+    <span class="sep" aria-hidden="true"></span>
+    <a href="#pt">Portugal</a><a href="#es">Espanha</a><a href="#ie">Irlanda</a><a href="#nl">Holanda</a>
+    <a href="#de">Alemanha</a><a href="#ca">Canadá</a><a href="#us">EUA</a><a href="#nz">Nova Zelândia</a>
+    <span class="sep" aria-hidden="true"></span>
+    <a href="#espanha-netos">Espanha por avós</a>
+    <a href="#italia">Itália por descendência</a>
+    <a href="#fontes">Fontes</a>
+  </nav>
+</header>
+<main id="app" class="band"><div class="wrap"><p class="muted" id="loading">Carregando a pesquisa…</p></div></main>
+<div id="srcpop" role="dialog" aria-label="Fonte" hidden></div>
+<footer class="band"><div class="wrap">
+  <p>Pesquisa feita em dezembro de 2026, com revalidação independente de cada valor. Leis, taxas e preços mudam: antes de pagar ou protocolar qualquer coisa, confira na fonte oficial indicada. Isto não é aconselhamento jurídico nem de imigração.</p>
+  <p id="storemode"></p>
+  <div class="row">
+    <button type="button" class="ghost" id="exportBtn">Exportar meu progresso</button>
+    <label class="btn ghost" for="importFile" style="margin:0">Importar progresso</label>
+    <input type="file" id="importFile" accept="application/json,.json" hidden>
+    <button type="button" class="ghost" id="resetBtn">Apagar meus dados deste navegador</button>
+  </div>
+  <p class="small" id="ioStatus" role="status"></p>
+</div></footer>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

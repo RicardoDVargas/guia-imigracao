@@ -1,0 +1,1533 @@
+{
+  "code": "nl",
+  "name": "Holanda (Países Baixos)",
+  "currency": "EUR",
+  "language": "Holandês (inglês muito difundido)",
+  "updated_at": "2026-12-04",
+  "summary": {
+    "verdict": "País excelente para morar (salários altos, segurança, inglês amplo, ótimo para família), mas difícil de entrar para este perfil: não há rota para trabalho simples nem working holiday para brasileiros, e o visto de trabalho (HSM) exige €4.357/mês, acima do que vagas de e-commerce júnior pagam. A rota realista é estudo superior na Holanda → ano de orientação → HSM com limiar reduzido (€3.122), cara no início. A cidadania exige renunciar à nacionalidade brasileira (salvo exceções) e a crise de moradia é severa.",
+    "pros": [
+      "Parceiro(a) de HSM trabalha livremente desde o primeiro dia",
+      "Inglês funciona no trabalho e no dia a dia",
+      "Segurança alta e homicídios entre os mais baixos da Europa",
+      "Salários e renda líquida altos; regime 30% para quem se qualifica",
+      "Naturalização em 5 anos (hoje) com idioma apenas A2"
+    ],
+    "cons": [
+      "Sem rota para trabalho simples; sem working holiday para brasileiros",
+      "Limiar HSM de €4.357 (<30 anos) acima de vagas de e-commerce júnior",
+      "Crise habitacional: aluguel médio €1.914, ~23 candidatos por imóvel",
+      "Naturalização exige renunciar à nacionalidade brasileira (há exceções e um projeto para mudar)",
+      "Planos de endurecer naturalização (6–10 anos, B1) em discussão"
+    ]
+  },
+  "scores": {
+    "poder_compra": {
+      "value": 7,
+      "why": "Salário mínimo €2.598 bruto (40h, jul/2026) e líquido ~€2.500/mês; carro Polo €26.990 ≈ 11 meses de salário mínimo líquido. Aluguel do setor livre (média €1.914) come 40–60% de uma renda única.",
+      "source_ids": [
+        "s6",
+        "s10",
+        "s13"
+      ]
+    },
+    "seguranca": {
+      "value": 8,
+      "why": "0,57 homicídio/100 mil (2025); 17º no Global Peace Index 2026. Furtos de bicicleta e pequenos golpes são os riscos comuns.",
+      "source_ids": [
+        "s26",
+        "s27"
+      ]
+    },
+    "facilidade_visto": {
+      "value": 3,
+      "why": "Só HSM com salário alto e empregador reconhecido, ou estudo caro. Nada de trabalho simples, working holiday ou DAFT para brasileiros.",
+      "source_ids": [
+        "s1",
+        "s18",
+        "s19",
+        "s23"
+      ]
+    },
+    "custo_entrada": {
+      "value": 4,
+      "why": "Rota HSM é barata em taxas (€423+€254), mas caução + reserva somam ~€12–15 mil; rota de estudo pode passar de €30 mil no 1º ano.",
+      "source_ids": [
+        "s2",
+        "s10"
+      ]
+    },
+    "tempo_cidadania": {
+      "value": 5,
+      "why": "5 anos e A2 hoje, mas exige renúncia à nacionalidade brasileira e há planos de 6–10 anos com B1.",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s5"
+      ]
+    },
+    "emprego_perfil": {
+      "value": 5,
+      "why": "Mercado forte de e-commerce em inglês (desemprego 4,0%), mas vagas júnior pagam abaixo do limiar HSM; corretagem de imóveis exige holandês.",
+      "source_ids": [
+        "s25",
+        "s28",
+        "s29"
+      ]
+    },
+    "qualidade_vida": {
+      "value": 8,
+      "why": "Infraestrutura, bicicleta, transporte, equilíbrio vida-trabalho; prejudicada pela moradia cara e escassa.",
+      "source_ids": [
+        "s10"
+      ]
+    },
+    "clima": {
+      "value": 5,
+      "why": "Temperado oceânico: invernos ~0–6 °C, verões ~17–23 °C; muito vento, chuva e céu cinza.",
+      "source_ids": []
+    },
+    "familia": {
+      "value": 8,
+      "why": "Saúde universal, escolas públicas gratuitas, licenças remuneradas; creche cara mas com subsídio (kinderopvangtoeslag).",
+      "source_ids": []
+    }
+  },
+  "visa_routes": [
+    {
+      "id": "hsm",
+      "name": "Highly Skilled Migrant (kennismigrant) – titular com cônjuge ou parceiro(a)",
+      "type": "work",
+      "fit": "baixa",
+      "fit_why": "Exige contrato com empregador reconhecido pelo IND e salário bruto de €4.357/mês (abaixo de 30 anos, 2026, sem férias). Vagas de e-commerce/marketing júnior pagam ~€2.700–3.750; só cargos de gerente/performance sênior em empresa internacional chegam lá. Com 3–5 anos de experiência e inglês B2+ fica possível, mas não é o caso típico.",
+      "requirements": [
+        "Oferta de emprego de empregador na lista pública de patrocinadores reconhecidos (erkend referent)",
+        "Salário bruto ≥ €4.357/mês se <30 anos na 1ª autorização (€5.942 com 30+); valor sobe todo 1º de janeiro",
+        "Não exige diploma nem idioma; empregador faz o pedido (decisão ~2 semanas)",
+        "Brasileiros precisam de MVV (o Brasil não está na lista de isenção do IND); o empregador pede MVV + residência juntos (procedimento TEV) e há teste de tuberculose na chegada",
+        "Limiares 2026 (bruto/mês, sem 8% de férias): €4.357 (<30 anos), €5.942 (30+), €3.122 (reduzido, recém-formado na Holanda). Sobem todo 1º de janeiro; os de 2027 ainda não estavam publicados em 4/12/2026. O governo também planeja subir o limiar <30 para 1,1× o salário médio (sem data)"
+      ],
+      "spouse": {
+        "can_join": true,
+        "can_work": true,
+        "notes": "O cônjuge ou parceiro(a) recebe autorização de família com 'trabalho livre' (qualquer emprego, sem TWV) e é isento(a) do exame de integração no exterior."
+      },
+      "work_rights": "Titular: só para o patrocinador; troca de emprego exige novo patrocinador reconhecido. Cônjuge ou parceiro(a): livre.",
+      "duration": "Até a duração do contrato, máx. 5 anos; renovável.",
+      "processing_time": "~2 semanas (prazo legal 90 dias).",
+      "costs": [
+        {
+          "item": "Taxa IND Highly Skilled Migrant (muitas vezes paga pelo empregador)",
+          "amount": 423,
+          "currency": "EUR",
+          "per": "um",
+          "source_ids": [
+            "s2"
+          ]
+        },
+        {
+          "item": "Taxa IND autorização de família (parceira)",
+          "amount": 254,
+          "currency": "EUR",
+          "per": "um",
+          "source_ids": [
+            "s2"
+          ]
+        }
+      ],
+      "path_to_pr": "5 anos de residência contínua + exame de integração A2 → residência permanente (€254) ou naturalização.",
+      "years_to_citizenship": 5,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s21",
+        "s22",
+        "s35",
+        "s41"
+      ]
+    },
+    {
+      "id": "estudo-zoekjaar",
+      "name": "Estudo (bacharelado/mestrado em inglês) → ano de orientação → HSM com salário reduzido",
+      "type": "study",
+      "fit": "media",
+      "fit_why": "É a rota mais realista para quem não tem oferta de emprego: um dos dois faz curso superior numa universidade/hogeschool holandesa (ex.: Psicologia em inglês) e, ao se formar, ganha 1 ano de trabalho livre (zoekjaar) e o limiar HSM cai para €3.122/mês, compatível com vagas de e-commerce. Custo alto: mensalidade não-UE (~€9–15 mil/ano; Psicologia na Erasmus €13.500 em 2026-27) + comprovar €1.130,77/mês (€13.569/ano). Admissão em universidade (WO) exige vwo ou equivalente; o ensino médio brasileiro sozinho costuma não bastar – confira com a instituição. Exige inglês acadêmico (IELTS ~6,0–6,5).",
+      "requirements": [
+        "Admissão em instituição com patrocínio reconhecido (a escola pede o visto)",
+        "Comprovar €1.130,77/mês (ensino superior, 2026) para 12 meses",
+        "Inglês IELTS/TOEFL conforme o curso",
+        "Progresso mínimo de estudos (créditos) a cada ano"
+      ],
+      "spouse": {
+        "can_join": true,
+        "can_work": true,
+        "notes": "Parceiro de estudante pode vir, mas o estudante precisa provar meios para os dois; o parceiro trabalha com TWV pedida pelo empregador (não é trabalho livre) – não confirmado em fonte oficial nesta pesquisa."
+      },
+      "work_rights": "Estudante: até 16 h/semana (empregador pede TWV) ou integral em junho–agosto. Zoekjaar: trabalho livre por 1 ano.",
+      "duration": "Duração do curso + 3 meses; zoekjaar 1 ano (pedir até 3 anos após a formatura).",
+      "processing_time": "Estudo: até 60 dias; zoekjaar: até 90 dias.",
+      "costs": [
+        {
+          "item": "Taxa IND residência de estudo",
+          "amount": 254,
+          "currency": "EUR",
+          "per": "um",
+          "source_ids": [
+            "s2"
+          ]
+        },
+        {
+          "item": "Mensalidade não-UE (1º ano, bacharelado em inglês)",
+          "min": 9000,
+          "max": 15000,
+          "currency": "EUR",
+          "per": "um",
+          "notes": "Ex.: Erasmus Roterdã, International Bachelor in Psychology: €13.500 (2026-27) e €14.700 (2027-28) para não-EEE; cursos de hogeschool (HBO) costumam ser mais baratos. Valor anual; o curso tem 3–4 anos.",
+          "source_ids": [
+            "s43"
+          ]
+        },
+        {
+          "item": "Taxa IND autorização do parceiro",
+          "amount": 254,
+          "currency": "EUR",
+          "per": "um",
+          "source_ids": [
+            "s2"
+          ]
+        },
+        {
+          "item": "Teste IELTS Academic",
+          "min": 1300,
+          "max": 1500,
+          "currency": "BRL",
+          "per": "um",
+          "notes": "Estimativa.",
+          "source_ids": []
+        },
+        {
+          "item": "Taxa IND ano de orientação (após formatura)",
+          "amount": 254,
+          "currency": "EUR",
+          "per": "um",
+          "source_ids": [
+            "s2"
+          ]
+        }
+      ],
+      "path_to_pr": "Anos de estudo contam pela metade para residência permanente; para naturalização contam, mas é preciso ter autorização não-temporária (ex.: HSM) na hora do pedido. Na prática: 3–4 anos de curso + zoekjaar + HSM.",
+      "years_to_citizenship": 8,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s20",
+        "s23",
+        "s43"
+      ],
+      "proof_of_funds": {
+        "amount": 13569,
+        "currency": "EUR",
+        "per": "titular",
+        "notes": "Estudante de ensino superior comprova €1.130,77/mês × 12 = €13.569 (2026), só para ele(a). Esse dinheiro É a reserva dos primeiros meses (não somar de novo). Se o(a) parceiro(a) vier junto, o IND pode exigir renda/meios adicionais do estudante como patrocinador – não confirmado nesta revalidação.",
+        "source_ids": [
+          "s1"
+        ]
+      }
+    },
+    {
+      "id": "blue-card",
+      "name": "EU Blue Card",
+      "type": "work",
+      "fit": "baixa",
+      "fit_why": "Exige diploma superior de pelo menos 3 anos (tecnólogo pode não ser equiparado) e salário de €5.942/mês (ou €4.754 até 3 anos após a formatura). Mais caro que o HSM para quem tem menos de 30; só vale se ele já tiver mestrado/bacharelado e salário alto.",
+      "requirements": [
+        "Diploma superior reconhecido (avaliação Nuffic/IDW)",
+        "Contrato de 6+ meses",
+        "Salário ≥ €5.942/mês (reduzido €4.754 até 3 anos após formatura)"
+      ],
+      "spouse": {
+        "can_join": true,
+        "can_work": true,
+        "notes": "Parceiro com trabalho livre."
+      },
+      "work_rights": "Emprego qualificado; mobilidade na UE após 12 meses.",
+      "duration": "Até 4 anos.",
+      "processing_time": "~2–12 semanas.",
+      "costs": [
+        {
+          "item": "Taxa IND Blue Card",
+          "amount": 423,
+          "currency": "EUR",
+          "per": "um",
+          "source_ids": [
+            "s2"
+          ]
+        },
+        {
+          "item": "Taxa IND autorização de família",
+          "amount": 254,
+          "currency": "EUR",
+          "per": "um",
+          "source_ids": [
+            "s2"
+          ]
+        }
+      ],
+      "path_to_pr": "5 anos (pode somar residência em outros países da UE para o status UE de longa duração).",
+      "years_to_citizenship": 5,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s35"
+      ]
+    },
+    {
+      "id": "trabalho-comum",
+      "name": "Trabalho comum (GVVA/TWV) – vagas simples",
+      "type": "work",
+      "fit": "baixa",
+      "fit_why": "Não existe rota realista para trabalho simples: o empregador precisa provar ao UWV que não achou ninguém na UE (vaga aberta 5+ semanas) e pagar ao menos o salário mínimo. Para garçom, recepção, armazém etc. o pedido é negado na prática. Também não há Working Holiday para brasileiros.",
+      "requirements": [
+        "Teste de mercado de trabalho pelo UWV",
+        "Salário ≥ mínimo legal",
+        "Empregador faz o pedido (single permit)"
+      ],
+      "spouse": {
+        "can_join": true,
+        "can_work": false,
+        "notes": "A parceira pode pedir residência familiar se o salário do titular atingir a norma de renda (€2.337 bruto/mês sem férias, jul–dez/2026), mas precisaria do exame de integração no exterior (A1) para o MVV. Direito de trabalho da parceira nessa rota não confirmado nesta revalidação."
+      },
+      "work_rights": "Só aquele empregador/função.",
+      "duration": "Até 1–3 anos.",
+      "processing_time": "~5 semanas UWV + IND.",
+      "costs": [
+        {
+          "item": "Taxa IND single permit (GVVA)",
+          "amount": 423,
+          "currency": "EUR",
+          "per": "um",
+          "source_ids": [
+            "s2"
+          ]
+        }
+      ],
+      "path_to_pr": "Teoricamente 5 anos; na prática inviável.",
+      "years_to_citizenship": 0,
+      "source_ids": [
+        "s1",
+        "s18",
+        "s23",
+        "s32"
+      ]
+    },
+    {
+      "id": "daft",
+      "name": "Tratado de Amizade Holanda–EUA (DAFT) – NÃO se aplica",
+      "type": "other",
+      "fit": "baixa",
+      "fit_why": "Exclusivo para cidadãos americanos (e o tratado comercial para japoneses). Brasileiros sem cidadania americana não podem usar. Autônomo comum exige plano de negócios com pontuação e capital – inviável no perfil.",
+      "requirements": [
+        "Nacionalidade americana (ou japonesa)",
+        "Capital de €4.500 investido na empresa"
+      ],
+      "spouse": {
+        "can_join": false,
+        "can_work": false,
+        "notes": "Não aplicável."
+      },
+      "work_rights": "Não aplicável.",
+      "duration": "—",
+      "processing_time": "—",
+      "costs": [],
+      "path_to_pr": "Não aplicável.",
+      "years_to_citizenship": 0,
+      "source_ids": [
+        "s19"
+      ]
+    }
+  ],
+  "costs": {
+    "pre_departure": [
+      {
+        "item": "Passaporte brasileiro (taxa PF)",
+        "min": 257.25,
+        "max": 257.25,
+        "currency": "BRL",
+        "per": "pessoa",
+        "notes": "Validade mínima recomendada: 3+ anos na data da viagem.",
+        "source_ids": [
+          "s34"
+        ]
+      },
+      {
+        "item": "Certidões atualizadas (casamento e nascimento, inteiro teor)",
+        "min": 80,
+        "max": 250,
+        "currency": "BRL",
+        "per": "pessoa",
+        "notes": "Estimativa de cartório; IND pede documentos recentes.",
+        "source_ids": []
+      },
+      {
+        "item": "Apostila de Haia nas certidões e diplomas",
+        "min": 150,
+        "max": 450,
+        "currency": "BRL",
+        "per": "pessoa",
+        "notes": "Estimativa (~R$50–120 por documento).",
+        "source_ids": []
+      },
+      {
+        "item": "Tradução juramentada (para inglês) de certidões e diplomas",
+        "min": 600,
+        "max": 2000,
+        "currency": "BRL",
+        "per": "familia",
+        "notes": "IND aceita inglês, holandês, francês ou alemão. Estimativa por lauda.",
+        "source_ids": []
+      },
+      {
+        "item": "Antecedentes criminais (Polícia Federal)",
+        "min": 0,
+        "max": 0,
+        "currency": "BRL",
+        "per": "pessoa",
+        "notes": "Gratuita; o IND usa declaração própria de antecedentes.",
+        "source_ids": []
+      },
+      {
+        "item": "Passagem só de ida São Paulo → Amsterdã",
+        "min": 3500,
+        "max": 7000,
+        "currency": "BRL",
+        "per": "pessoa",
+        "notes": "Estimativa; voo direto KLM existe.",
+        "source_ids": []
+      },
+      {
+        "item": "Gatos: microchip ISO + vacina antirrábica",
+        "min": 150,
+        "max": 350,
+        "currency": "BRL",
+        "per": "gato",
+        "notes": "Chip antes ou no dia da vacina.",
+        "source_ids": [
+          "s15"
+        ]
+      },
+      {
+        "item": "Gatos: titulação antirrábica (FAVN) em laboratório aprovado pela UE",
+        "min": 600,
+        "max": 1500,
+        "currency": "BRL",
+        "per": "gato",
+        "notes": "Coleta ≥30 dias após a vacina e ≥3 meses antes da viagem. Brasil = país de alto risco.",
+        "source_ids": [
+          "s15",
+          "s16"
+        ]
+      },
+      {
+        "item": "Gatos: exame clínico + atestado de saúde + CVI/certificado sanitário (MAPA/VIGIAGRO)",
+        "min": 300,
+        "max": 800,
+        "currency": "BRL",
+        "per": "gato",
+        "notes": "Certificado válido 10 dias até o controle na chegada.",
+        "source_ids": [
+          "s15"
+        ]
+      },
+      {
+        "item": "Gatos: caixa de transporte IATA",
+        "min": 300,
+        "max": 700,
+        "currency": "BRL",
+        "per": "gato",
+        "notes": "Estimativa.",
+        "source_ids": []
+      },
+      {
+        "item": "Gatos: taxa KLM no porão (gato + caixa acima de 8 kg)",
+        "min": 70,
+        "max": 500,
+        "currency": "EUR",
+        "per": "gato",
+        "notes": "Gatos de 5–8 kg + caixa passam de 8 kg → porão; faixa oficial €70–500 por trecho. Dividindo uma caixa (permitido até 14 kg cada) paga-se uma taxa só. Sem porão em 787-9/787-10/A321neo.",
+        "source_ids": [
+          "s17"
+        ]
+      },
+      {
+        "item": "Curso de inglês (até B2) e/ou holandês básico",
+        "min": 2000,
+        "max": 8000,
+        "currency": "BRL",
+        "per": "pessoa",
+        "notes": "Estimativa para 3–5 anos de estudo.",
+        "source_ids": []
+      }
+    ],
+    "arrival": [
+      {
+        "item": "Caução do aluguel (máx. 2 meses por lei) – Roterdã/Eindhoven",
+        "min": 2200,
+        "max": 3500,
+        "currency": "EUR",
+        "per": "familia",
+        "notes": "1–2 meses de aluguel de 1–2 quartos.",
+        "source_ids": [
+          "s10"
+        ],
+        "alt": "caucao"
+      },
+      {
+        "item": "Caução do aluguel (máx. 2 meses) – Amsterdã",
+        "min": 3200,
+        "max": 4300,
+        "currency": "EUR",
+        "per": "familia",
+        "notes": "",
+        "source_ids": [
+          "s10"
+        ],
+        "alt": "caucao"
+      },
+      {
+        "item": "Registro na prefeitura (BRP) e número BSN",
+        "min": 0,
+        "max": 0,
+        "currency": "EUR",
+        "per": "pessoa",
+        "notes": "Gratuito; obrigatório.",
+        "source_ids": []
+      },
+      {
+        "item": "Teste de tuberculose (GGD)",
+        "min": 0,
+        "max": 0,
+        "currency": "EUR",
+        "per": "pessoa",
+        "notes": "Gratuito; obrigatório para brasileiros com nova residência.",
+        "source_ids": []
+      },
+      {
+        "item": "Seguro saúde básico obrigatório (3 primeiros meses)",
+        "min": 427,
+        "max": 555,
+        "currency": "EUR",
+        "per": "pessoa",
+        "notes": "€142–185/mês; franquia anual €385 à parte.",
+        "source_ids": [
+          "s30"
+        ]
+      },
+      {
+        "item": "Chip de celular + bicicleta usada",
+        "min": 120,
+        "max": 300,
+        "currency": "EUR",
+        "per": "pessoa",
+        "notes": "Estimativa.",
+        "source_ids": []
+      },
+      {
+        "item": "Móveis/utensílios básicos (muitos aluguéis vêm 'kaal' ou só 'gestoffeerd')",
+        "min": 1000,
+        "max": 3000,
+        "currency": "EUR",
+        "per": "familia",
+        "notes": "Estimativa.",
+        "source_ids": []
+      },
+      {
+        "item": "Reserva: aluguel + custo de vida, 3 meses sem salário (Roterdã/Eindhoven)",
+        "min": 9000,
+        "max": 11500,
+        "currency": "EUR",
+        "per": "familia",
+        "notes": "~€3.000–3.800/mês para 2 pessoas.",
+        "source_ids": [
+          "s10"
+        ],
+        "reserve": true
+      }
+    ],
+    "proof_of_funds": {
+      "amount": 0,
+      "currency": "EUR",
+      "per": "titular",
+      "notes": "HSM e Blue Card não exigem comprovação financeira (o salário é a prova). Na rota de estudo, o estudante comprova €1.130,77/mês (lançado como custo da rota).",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "emergency_months": 3
+  },
+  "cities": [
+    {
+      "name": "Roterdã",
+      "why": "Aluguel ~20% abaixo de Amsterdã, porto e logística (e-commerce, armazéns, sedes de varejo), muito internacional; Erasmus University (Psicologia em inglês).",
+      "climate": "Oceânico, ventoso; 3–22 °C",
+      "rent_1br": 1260,
+      "rent_2br": 1720,
+      "living_couple_ex_rent": 2000,
+      "currency": "EUR",
+      "ratings": {
+        "custo": 6,
+        "qualidade_vida": 7,
+        "trabalho": 8,
+        "clima": 5,
+        "seguranca": 7
+      },
+      "source_ids": [
+        "s10"
+      ]
+    },
+    {
+      "name": "Eindhoven",
+      "why": "Aluguel mais barato das 5 maiores (€19,61/m²), polo de tecnologia (ASML, Philips) com muitos empregadores reconhecidos; comunidade expat grande.",
+      "climate": "Oceânico/continental leve; 2–23 °C",
+      "rent_1br": 1080,
+      "rent_2br": 1470,
+      "living_couple_ex_rent": 1900,
+      "currency": "EUR",
+      "ratings": {
+        "custo": 7,
+        "qualidade_vida": 7,
+        "trabalho": 7,
+        "clima": 5,
+        "seguranca": 8
+      },
+      "source_ids": [
+        "s10"
+      ]
+    },
+    {
+      "name": "Utrecht",
+      "why": "Central, universitária (Psicologia em inglês na UU), entre as melhores qualidades de vida; aluguel parecido com Roterdã, mas mercado ainda mais disputado.",
+      "climate": "Oceânico; 2–23 °C",
+      "rent_1br": 1260,
+      "rent_2br": 1720,
+      "living_couple_ex_rent": 2000,
+      "currency": "EUR",
+      "ratings": {
+        "custo": 6,
+        "qualidade_vida": 8,
+        "trabalho": 7,
+        "clima": 5,
+        "seguranca": 8
+      },
+      "source_ids": [
+        "s10"
+      ]
+    },
+    {
+      "name": "Amsterdã",
+      "why": "Maior mercado de vagas em inglês (sedes de e-commerce/tech como Booking, Adyen, bol em Utrecht perto), mas o aluguel mais caro do país (€28,56/m²).",
+      "climate": "Oceânico; 3–22 °C",
+      "rent_1br": 1570,
+      "rent_2br": 2140,
+      "living_couple_ex_rent": 2300,
+      "currency": "EUR",
+      "ratings": {
+        "custo": 3,
+        "qualidade_vida": 8,
+        "trabalho": 9,
+        "clima": 5,
+        "seguranca": 7
+      },
+      "source_ids": [
+        "s10"
+      ]
+    }
+  ],
+  "jobs": {
+    "summary": "Desemprego baixo (4,0%) e muitas vagas em inglês em e-commerce, marketing digital e atendimento internacional, sobretudo Amsterdã/Utrecht/Roterdã. O problema não é achar trabalho, é o visto: vagas simples não dão visto; só vagas que pagam ≥ €4.357 (HSM <30) em empresa reconhecida. Com o visto de parceiro(a) (trabalho livre), o cônjuge pode aceitar qualquer emprego (atendimento, varejo, vendas em inglês/português/espanhol). Corretagem de imóveis (makelaar) exige holandês fluente e certificação.",
+    "unemployment": {
+      "value": 4.0,
+      "date": "2026-T3",
+      "source_ids": [
+        "s25"
+      ]
+    },
+    "minimum_wage": {
+      "amount": 14.99,
+      "period": "hora",
+      "currency": "EUR",
+      "source_ids": [
+        "s6"
+      ]
+    },
+    "roles": [
+      {
+        "role": "E-commerce specialist / marketplace specialist (júnior–pleno)",
+        "level": "perfil",
+        "gross_month_min": 2700,
+        "gross_month_max": 3750,
+        "net_month": 2881,
+        "currency": "EUR",
+        "notes": "Faixa típica NÃO atinge o limiar HSM (€4.357). Serve com visto de parceiro/zoekjaar ou após estudo (limiar reduzido €3.122). Líquido = média mensal para €3.200 bruto + 8% de férias, tabelas 2026 (35,75%/37,56%, AHK e arbeidskorting).",
+        "source_ids": [
+          "s28"
+        ]
+      },
+      {
+        "role": "E-commerce manager / performance marketing (experiente)",
+        "level": "perfil",
+        "gross_month_min": 4000,
+        "gross_month_max": 5667,
+        "net_month": 3529,
+        "currency": "EUR",
+        "notes": "Faixa que viabiliza o HSM; exige anos de experiência e inglês fluente. Líquido ≈ €3529/mês (média com férias) para €4.357 bruto; com regime 30% parcial (isenção ≈ €8.454/ano, porque €56.467 anuais superam a norma de €48.013) sobe para ≈ €3884.",
+        "source_ids": [
+          "s1",
+          "s29",
+          "s38",
+          "s40",
+          "s7"
+        ]
+      },
+      {
+        "role": "Atendimento/vendas em varejo, recepção, hotelaria (salário mínimo, 40 h)",
+        "level": "entrada",
+        "gross_month_min": 2598,
+        "gross_month_max": 2800,
+        "net_month": 2496,
+        "currency": "EUR",
+        "notes": "Só possível com autorização de trabalho livre (parceira de HSM/zoekjaar). €14,99/h × 40 h × 52/12 = €2.598 bruto (jul/2026); líquido = média mensal com 8% de férias.",
+        "source_ids": [
+          "s40",
+          "s6",
+          "s7"
+        ]
+      },
+      {
+        "role": "Customer service multilíngue (português/espanhol/inglês)",
+        "level": "entrada",
+        "gross_month_min": 2600,
+        "gross_month_max": 3100,
+        "net_month": 2658,
+        "currency": "EUR",
+        "notes": "Estimativa de mercado (sem fonte); nicho comum para brasileiros em Amsterdã/Roterdã. Líquido para €2.850 bruto.",
+        "source_ids": []
+      }
+    ],
+    "tax_notes": "2026: 35,75% até €38.883, 37,56% até €78.426, 49,50% acima, menos créditos (algemene heffingskorting até €3.115; arbeidskorting até €5.685). Férias de 8% pagas em maio. Líquido médio/mês (com férias): salário mínimo €2.598 → ~€2.496; €2.800 → ~€2.626; €3.122 → ~€2.832; €4.357 → ~€3.529; €5.942 → ~€4.377. Regime 30% (2026): até 30% isento por 5 anos para quem foi recrutado no exterior (morava a >150 km da fronteira em 16 dos 24 meses anteriores), desde que o salário tributável restante supere €48.013 (€36.497 para <30 com mestrado). Correção: com €4.357/mês (€56.467/ano com férias) um HSM se qualifica a um regime PARCIAL (isenção ≈ €8.454/ano → líquido ≈ €3.884/mês), não a zero. A partir de 1/1/2027: máximo 27% e norma €50.436 (€38.388 <30 com mestrado), valores-base corrigidos pela inflação – a margem diminui.",
+    "shortage_lists": "Não há lista de profissões que facilite visto para brasileiros; o sistema é por salário (HSM) e empregador reconhecido. Faltas notórias: TI, engenharia técnica, saúde e ensino (essas exigem diploma/idioma)."
+  },
+  "purchasing_power": {
+    "car_new": {
+      "model": "Volkswagen Polo 1.0 (gasolina)",
+      "price": 26990,
+      "currency": "EUR",
+      "source_ids": [
+        "s13"
+      ]
+    },
+    "car_used": {
+      "model": "Volkswagen Golf 2019 (média de anúncios)",
+      "price": 15835,
+      "currency": "EUR",
+      "source_ids": [
+        "s14"
+      ]
+    },
+    "home": {
+      "desc": "Apartamento médio vendido (CBS, nacional, Q3 2026); em Roterdã a média de todos os tipos foi €414.579 em 2025",
+      "city": "Roterdã",
+      "price": 412466,
+      "currency": "EUR",
+      "source_ids": [
+        "s11"
+      ]
+    },
+    "mortgage": {
+      "down_payment_pct": 0,
+      "rate_pct": 3.8,
+      "max_years": 30,
+      "foreigners": "Residentes com autorização podem financiar até 100% do valor do imóvel (custos de compra ~4–6% do próprio bolso; isenção do imposto de transmissão para menores de 35 até €555.000). Bancos costumam exigir contrato fixo ou declaração de intenção e às vezes residência permanente; garantia NHG até €470.000. A renda limita: com ~€60 mil/ano de renda do casal o teto fica perto de €270–300 mil.",
+      "source_ids": [
+        "s12"
+      ]
+    },
+    "travel": [
+      {
+        "desc": "Trem Amsterdã–Paris ida e volta + 3 noites em hotel simples (2 pessoas)",
+        "cost": 700,
+        "currency": "EUR",
+        "source_ids": []
+      },
+      {
+        "desc": "Voo low-cost Eindhoven/Amsterdã–Barcelona ida e volta + 3 noites (2 pessoas)",
+        "cost": 650,
+        "currency": "EUR",
+        "source_ids": []
+      },
+      {
+        "desc": "Fim de semana em Bruxelas/Antuérpia de trem (2 pessoas, 2 noites)",
+        "cost": 350,
+        "currency": "EUR",
+        "source_ids": []
+      },
+      {
+        "desc": "Voo Amsterdã–Lisboa ida e volta + 3 noites (2 pessoas)",
+        "cost": 800,
+        "currency": "EUR",
+        "source_ids": []
+      }
+    ]
+  },
+  "safety": {
+    "summary": "Um dos países mais seguros da Europa para violência: homicídios em mínima histórica. Crimes comuns: furto de bicicleta, batedores de carteira em Amsterdã, golpes online/phishing (inclusive imitando o IND e bancos). Há violência ligada ao crime organizado (drogas) em pontos específicos, raramente afetando o cidadão comum.",
+    "indicators": [
+      {
+        "name": "Homicídios por 100 mil habitantes",
+        "value": "0,57 (103 vítimas)",
+        "date": "2025",
+        "source_ids": [
+          "s26"
+        ]
+      },
+      {
+        "name": "Global Peace Index",
+        "value": "17º de 163 (score 1,566)",
+        "date": "2026",
+        "source_ids": [
+          "s27"
+        ]
+      }
+    ]
+  },
+  "culture": [
+    {
+      "title": "Franqueza holandesa",
+      "text": "Os holandeses dizem o que pensam de forma direta; não é grosseria. Em reuniões, opinar e discordar é esperado. Responda também de forma objetiva."
+    },
+    {
+      "title": "Agenda e pontualidade",
+      "text": "Tudo é marcado com antecedência (até jantar com amigos). Atrasos de 5 minutos já pedem aviso. Visitas sem combinar são raras."
+    },
+    {
+      "title": "Bicicleta é transporte",
+      "text": "Bicicleta é o carro do dia a dia; aprenda as regras (luz à noite, sem celular na mão). Transporte público é caro, mas excelente; cartão OV-chipkaart ou pagamento por cartão."
+    },
+    {
+      "title": "Inglês ajuda, holandês integra",
+      "text": "Quase todos falam inglês, então dá para começar sem holandês, mas amizades locais, promoções, vagas de vendas/imóveis e a naturalização pedem holandês. Comece cedo (A2 é exigido para residência permanente e cidadania)."
+    },
+    {
+      "title": "Burocracia digital",
+      "text": "Tudo passa pelo DigiD (login do governo), BSN e Berichtenbox. Cartas do IND, prefeitura e Receita têm prazos curtos: abra a correspondência."
+    },
+    {
+      "title": "Moradia exige estratégia",
+      "text": "Imóveis de aluguel somem em dias; proprietários pedem renda de 3x o aluguel, contrato de trabalho e documentos. Evite pagar antes de ver o imóvel e o contrato: golpes de aluguel são comuns."
+    },
+    {
+      "title": "Comunidade brasileira",
+      "text": "Há comunidade brasileira ativa em Amsterdã, Roterdã, Haia e Eindhoven (grupos de Facebook/WhatsApp, igrejas, eventos). Útil para dicas, mas desconfie de quem cobra para 'conseguir visto'."
+    }
+  ],
+  "laws": [
+    {
+      "title": "Registro na prefeitura (BRP) e BSN",
+      "text": "Ao chegar com intenção de ficar mais de 4 meses, registre-se na prefeitura em até 5 dias; recebe o BSN (número fiscal e de cidadão), necessário para trabalhar, banco e saúde.",
+      "source_ids": []
+    },
+    {
+      "title": "Seguro saúde obrigatório",
+      "text": "Quem mora e/ou trabalha na Holanda precisa contratar o seguro básico holandês em até 4 meses (multa se não fizer). Franquia anual de €385.",
+      "source_ids": [
+        "s30"
+      ]
+    },
+    {
+      "title": "Direito de trabalho está no cartão",
+      "text": "O cartão de residência diz se o trabalho é livre ou exige TWV. Trabalhar fora do permitido gera multa ao empregador e pode cancelar a autorização.",
+      "source_ids": [
+        "s23"
+      ]
+    },
+    {
+      "title": "Teste de tuberculose",
+      "text": "Brasileiros que recebem a 1ª autorização de residência fazem o teste de TB no GGD (gratuito) logo após chegar.",
+      "source_ids": []
+    },
+    {
+      "title": "Dever de identificação",
+      "text": "A partir de 14 anos, é obrigatório mostrar documento de identidade válido (cartão de residência ou passaporte) quando a polícia pedir.",
+      "source_ids": []
+    },
+    {
+      "title": "Impostos e declaração anual",
+      "text": "O imposto é retido na folha; declaração anual (IB) pode gerar restituição/dívida. Regime 30% depende de aprovação da Receita (Belastingdienst) e de salário mínimo.",
+      "source_ids": [
+        "s7",
+        "s38",
+        "s39"
+      ]
+    },
+    {
+      "title": "CNH brasileira",
+      "text": "Vale por 185 dias após o registro na prefeitura; depois é preciso tirar a carteira holandesa (o Brasil não está na lista de troca direta – confirmar no RDW antes).",
+      "source_ids": []
+    },
+    {
+      "title": "Aluguel: caução e preço",
+      "text": "Caução máximo de 2 meses de aluguel (lei 'goed verhuurderschap'); imóveis até 186 pontos têm aluguel máximo regulado (social até €932,93; médio até €1.228,07 em 2026). Peça o contrato por escrito.",
+      "source_ids": [
+        "s42"
+      ]
+    },
+    {
+      "title": "Drogas",
+      "text": "Cannabis é 'tolerada' em coffeeshops para adultos, mas continua ilegal; drogas pesadas são crime. Uso pode afetar antecedentes e o processo de naturalização.",
+      "source_ids": []
+    },
+    {
+      "title": "Integração e residência permanente",
+      "text": "Residência permanente e naturalização exigem exame de integração nível A2 (holandês + conhecimento da sociedade), salvo isenção; residência contínua de 5 anos sem interrupções longas.",
+      "source_ids": [
+        "s4",
+        "s24"
+      ]
+    },
+    {
+      "title": "Renúncia na naturalização",
+      "text": "Ao se naturalizar, adultos devem renunciar à outra nacionalidade se o país permite. O Brasil permite a pedido desde a EC 131/2023, então brasileiros precisam renunciar (exceção de casamento com holandês não se aplica a um casal de brasileiros). Pode haver mudança se o projeto 34.632 for aprovado – acompanhe.",
+      "source_ids": [
+        "s3",
+        "s33",
+        "s36",
+        "s37"
+      ]
+    },
+    {
+      "title": "Gatos",
+      "text": "Entram sem quarentena se cumprirem chip, vacina, titulação e espera de 3 meses; não há registro obrigatório de gatos (só cães), mas vacine e mantenha o chip atualizado.",
+      "source_ids": [
+        "s15"
+      ]
+    }
+  ],
+  "health_family": {
+    "health": "Sistema universal via seguro privado obrigatório regulado (~€142–185/mês por adulto + franquia €385; crianças até 18 anos grátis). Clínico geral (huisarts) é a porta de entrada; subsídio zorgtoeslag para renda baixa.",
+    "parental_leave": "Mãe: 16 semanas de licença (100% até teto); parceiro: 1 semana + 5 semanas adicionais (70%); licença parental de 26 semanas por genitor, das quais 9 pagas a 70% no 1º ano da criança – não confirmado em fonte oficial nesta pesquisa.",
+    "childcare_school": "Escola pública gratuita a partir de 4–5 anos (obrigatória dos 5); creche cara (~€10–11/hora) com subsídio por renda (kinderopvangtoeslag). Há escolas internacionais/bilíngues.",
+    "psychology_study": "Vários bacharelados de Psicologia em inglês (ex.: Groningen, Maastricht, Tilburg, Erasmus Roterdã, Twente, UvA/Leiden parcialmente). Mensalidade não-UE estimada €9–20 mil/ano. Para atuar como psicóloga clínica é preciso mestrado e registro BIG (GZ-psycholoog), na prática em holandês.",
+    "source_ids": [
+      "s30"
+    ]
+  },
+  "pets": {
+    "summary": "Sem quarentena, mas o Brasil é país de alto risco de raiva para a UE: exige titulação de anticorpos e espera de 3 meses. Com 5–8 kg cada, os gatos não cabem no limite de 8 kg (com bolsa) da cabine da KLM e vão no porão.",
+    "quarantine": "Nenhuma, se os documentos estiverem corretos; senão o animal pode ser devolvido ou isolado às custas do dono.",
+    "steps": [
+      "Microchip ISO 11784/11785 antes ou no dia da vacina antirrábica",
+      "Vacina antirrábica (primária ou reforço válido)",
+      "Coleta de sangue ≥30 dias após a vacina; titulação ≥0,5 UI/ml em laboratório aprovado pela UE",
+      "Esperar 3 meses a partir da coleta antes de entrar na UE",
+      "Atestado veterinário e Certificado Veterinário Internacional (MAPA/VIGIAGRO) no modelo UE, válido 10 dias até o controle na chegada",
+      "Inspeção na chegada em Schiphol (alfândega)",
+      "Reservar o porão da KLM (até 75 kg com caixa; €70–500 por trecho) com 48 h+ de antecedência. ATENÇÃO: a KLM não leva animais no porão em Boeing 787-9/787-10 e A321neo – confira o avião do voo São Paulo–Amsterdã; se não der, use KLM Cargo (mais caro) ou outra companhia/rota. Dois gatos podem dividir uma caixa grande (cada um até 14 kg), pagando uma taxa só",
+      "Viajar com os gatos (ou em até 5 dias) e levar a declaração do dono; entrada por ponto designado (Schiphol serve)"
+    ],
+    "costs": [
+      {
+        "item": "Chip + vacina",
+        "min": 150,
+        "max": 350,
+        "currency": "BRL",
+        "source_ids": [
+          "s15"
+        ]
+      },
+      {
+        "item": "Titulação FAVN",
+        "min": 600,
+        "max": 1500,
+        "currency": "BRL",
+        "source_ids": [
+          "s15"
+        ]
+      },
+      {
+        "item": "Atestados + CVI",
+        "min": 300,
+        "max": 800,
+        "currency": "BRL",
+        "source_ids": [
+          "s15"
+        ]
+      },
+      {
+        "item": "Taxa KLM porão",
+        "min": 70,
+        "max": 500,
+        "currency": "EUR",
+        "source_ids": [
+          "s17"
+        ]
+      }
+    ],
+    "source_ids": [
+      "s15",
+      "s16",
+      "s17"
+    ]
+  },
+  "consultancies": {
+    "regulation": "Na Holanda, qualquer pessoa pode dar 'consultoria' de imigração; só o título de advogado (advocaat) é protegido e fiscalizado pela Ordem dos Advogados (NOvA). Para HSM, quem faz o pedido é o empregador reconhecido pelo IND (erkend referent); você não precisa de intermediário. O IND não trabalha com agentes e nunca pede pagamento por WhatsApp.",
+    "how_to_verify": [
+      "Confirme o advogado no buscador oficial da NOvA (Zoek een advocaat)",
+      "Prefira advogados membros da SVMA (associação de advogados especialistas em direito migratório)",
+      "Confira se o empregador está no registro público de patrocinadores reconhecidos do IND",
+      "Diplomas: avaliação oficial pelo IDW/Nuffic, não por empresa privada",
+      "Taxas do IND são pagas só ao IND (valores da tabela oficial)"
+    ],
+    "entities": [
+      {
+        "name": "IND – Immigratie- en Naturalisatiedienst",
+        "kind": "orgao-oficial",
+        "url": "https://ind.nl/en",
+        "notes": "Órgão que decide todos os pedidos."
+      },
+      {
+        "name": "IND – Registro público de patrocinadores reconhecidos",
+        "kind": "registro",
+        "url": "https://ind.nl/en/public-register-recognised-sponsors",
+        "notes": "Lista de empresas que podem patrocinar HSM/estudantes."
+      },
+      {
+        "name": "NOvA – Nederlandse Orde van Advocaten (buscador)",
+        "kind": "registro",
+        "url": "https://www.advocatenorde.nl",
+        "notes": "Verifique se o advogado está inscrito."
+      },
+      {
+        "name": "SVMA – Specialisatievereniging Migratierecht Advocaten",
+        "kind": "associacao",
+        "url": "https://www.svma.nl",
+        "notes": "Advogados especializados em imigração."
+      },
+      {
+        "name": "Juridisch Loket",
+        "kind": "orgao-oficial",
+        "url": "https://www.juridischloket.nl",
+        "notes": "Orientação jurídica gratuita básica (residentes)."
+      },
+      {
+        "name": "IDW / Nuffic – avaliação de diplomas",
+        "kind": "orgao-oficial",
+        "url": "https://www.idw.nl",
+        "notes": "Equivalência do tecnólogo/bacharelado."
+      }
+    ],
+    "scam_alerts": [
+      "Ninguém 'vende' visto de trabalho holandês: sem empregador reconhecido não há HSM",
+      "Golpes de aluguel: anúncio barato, pedido de caução antes da visita, proprietário 'no exterior'",
+      "Mensagens falsas em nome do IND, DigiD ou bancos pedindo dados/pagamento",
+      "Agências que cobram para 'garantir' vaga com visto em fábrica/armazém – trabalho simples não gera visto para brasileiros",
+      "Empresas que prometem regime 30% ou cidadania rápida"
+    ]
+  },
+  "citizenship": {
+    "years": 5,
+    "requirements": [
+      "5 anos contínuos de residência legal (3 se casado/convivendo há 3 anos com holandês) – regra vigente em dez/2026",
+      "Autorização não-temporária ou permanente na data do pedido e da cerimônia (estudo e zoekjaar são temporárias; HSM é não-temporária)",
+      "Exame de integração nível A2 (holandês) ou isenção",
+      "Sem antecedentes criminais graves; declaração de solidariedade na cerimônia",
+      "Renunciar à nacionalidade brasileira após a naturalização: desde a EC 131/2023 o brasileiro pode pedir a perda da nacionalidade, então o IND exige a renúncia (3 meses para comprovar o pedido; sem isso o IND pode cassar a holandesa). Exceção de casamento com holandês não se aplica a quem é casado com brasileiro(a); pode-se pedir isenção só por prejuízo grave (ex.: perda de herança, custo altíssimo)",
+      "A Constituição permite readquirir a nacionalidade brasileira depois (art. 12 §5º), mas readquirir outra nacionalidade voluntariamente tende a fazer perder a holandesa – consulte advogado antes",
+      "Taxa €1.139 (1 pessoa) ou €1.454 (com parceiro) em 2026; reajuste previsto para 2027",
+      "Em discussão (não é lei em dez/2026): projeto de 10 anos (ainda não enviado à Câmara em nov/2026), naturalização após 6 anos com B1 no acordo de coalizão de jan/2026, exigência B1 em preparação, e o projeto 34.632 que acabaria com a renúncia (debate marcado para a semana de 14/12/2026). A coalizão diz que a renúncia continua sendo a regra para recém-chegados"
+    ],
+    "dual_allowed": false,
+    "source_ids": [
+      "s2",
+      "s3",
+      "s33",
+      "s36",
+      "s37",
+      "s4",
+      "s5"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Required amounts income requirements (2026)",
+      "url": "https://ind.nl/en/required-amounts-income-requirements",
+      "publisher": "IND",
+      "kind": "oficial",
+      "topic": "visto",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "HSM <30 €4.357; ≥30 €5.942; reduzido €3.122; Blue Card €5.942 (reduzido €4.754); estudo superior €1.130,77/mês; parceiro €2.337 (jul–dez 2026). Valores sem 8% de férias. Revalidação 2026-12-04: todos os valores conferem na página do IND (tabelas 2026). Valores de 2027 ainda não publicados pelo IND nesta data (saem em geral em meados de dezembro)."
+    },
+    {
+      "id": "s2",
+      "title": "Fees: costs of an application (2026)",
+      "url": "https://ind.nl/en/fees-costs-of-an-application",
+      "publisher": "IND",
+      "kind": "oficial",
+      "topic": "visto",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "HSM/Blue Card/GVVA €423; família €254; estudo €254; ano de orientação €254; residência permanente €254; naturalização €1.139 (1 pessoa) / €1.454 (com parceiro). Revalidação: €423 (HSM/Blue Card/GVVA), €254 (família, estudo, ano de orientação, residência permanente), naturalização €1.139/€1.454 conferem para 2026. Para 2027 o Staatscourant (stcrt-2026-35174) prevê reajuste (ex.: HSM/Blue Card €438), segundo escritório Arslan."
+    },
+    {
+      "id": "s3",
+      "title": "Renouncing your nationality",
+      "url": "https://ind.nl/en/renouncing-your-nationality",
+      "publisher": "IND",
+      "kind": "oficial",
+      "topic": "cidadania",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Renúncia obrigatória para maiores de 18; exceções (casado com holandês na data do decreto real etc.). A lista por país é um formulário dinâmico que não carregou; regra específica do Brasil não confirmada nessa página. Revalidação: renúncia obrigatória se o país permitir; exceções incluem ser casado/parceiro registrado com cidadão holandês na data do decreto, asilo, nascido no Reino. O Brasil permite renúncia a pedido (EC 131/2023), então o IND exige a renúncia de brasileiros. A lista por país do IND é um formulário dinâmico e não pôde ser lida."
+    },
+    {
+      "id": "s4",
+      "title": "Becoming a Dutch national through naturalisation",
+      "url": "https://ind.nl/en/dutch-citizenship/becoming-a-dutch-national-through-naturalisation",
+      "publisher": "IND",
+      "kind": "oficial",
+      "topic": "cidadania",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "5 anos contínuos, exame de integração nível A2, renúncia, declaração de solidariedade. Revalidação: 5 anos contínuos, exame de integração A2 e autorização não-temporária seguem vigentes em dez/2026 (decisão em até 12 meses)."
+    },
+    {
+      "id": "s5",
+      "title": "Dutch Nationality: Requirements, Fees and Dual Nationality (planned changes, status 26/10/2026)",
+      "url": "https://expatnetherlandshub.com/guides/legal/dutch-nationality-guide-expats-2026",
+      "publisher": "Expat Netherlands Hub",
+      "kind": "secundaria",
+      "topic": "cidadania",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "Projeto 5→10 anos ainda em preparação; orçamento 2027 fala em naturalização após 6 anos + B1; projeto 34632 que acabaria com a renúncia com debate marcado para semana de 7/12/2026. Nada disso é lei. Revalidação: não reaberta; situação atualizada em nov/2026 pela fonte s37 (projeto 10 anos não enviado; debate do 34.632 na semana de 14/12/2026, não 7/12)."
+    },
+    {
+      "id": "s6",
+      "title": "Bedragen minimumloon 2026 / Minimum wage amounts",
+      "url": "https://www.government.nl/themes/work/minimum-wage/minimum-wage-amounts",
+      "publisher": "Rijksoverheid",
+      "kind": "oficial",
+      "topic": "emprego",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "21+: €14,71/h (jan/2026) e €14,99/h (jul/2026). Revalidação: €14,71/h (jan/2026) e €14,99/h (jul/2026) para 21+ conferem."
+    },
+    {
+      "id": "s7",
+      "title": "Belastingtarieven box 1 2026",
+      "url": "https://www.belastingdienst.nl/wps/wcm/connect/nl/werk-en-inkomen/content/hoeveel-inkomstenbelasting-betalen",
+      "publisher": "Belastingdienst",
+      "kind": "oficial",
+      "topic": "impostos",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "35,75% até €38.883; 37,56% até €78.426; 49,50% acima. Revalidação: 2026 35,75% até €38.883; 37,56% até €78.426; 49,50% acima – conferem."
+    },
+    {
+      "id": "s8",
+      "title": "Arbeidskorting 2026 tabel (heffingskortingen)",
+      "url": "https://rekenmachinepro.nl/blog/arbeidskorting-2026-tabel-bedragen",
+      "publisher": "Rekenmachinepro (reproduz tabela Belastingdienst)",
+      "kind": "secundaria",
+      "topic": "impostos",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "Arbeidskorting máx. €5.685 em €45.592, afbouw 6,51%; AHK máx. €3.115 até €29.736, afbouw 6,398%. Revalidação: não reaberta; valores confirmados na fonte oficial s40 (Belastingdienst), para onde as referências foram movidas."
+    },
+    {
+      "id": "s9",
+      "title": "30%-regeling 2026: voorwaarden, salarisnorm en 27% vanaf 2027",
+      "url": "https://holdwise.nl/kennisbank/30-procent-regeling-2026",
+      "publisher": "Holdwise",
+      "kind": "secundaria",
+      "topic": "impostos",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "Salarisnorm 2026 €48.013 (ou €36.497 <30 com mestrado); 30%→27% a partir de 2027 (lei aprovada); máx. 5 anos; regra dos 150 km. Revalidação: não reaberta; valores confirmados nas fontes oficiais s38 e s39."
+    },
+    {
+      "id": "s10",
+      "title": "Pararius Huurmonitor Q3 2026",
+      "url": "https://www.pararius.nl/nieuws/duurste-huurwoningen-nu-vaakst-verkocht",
+      "publisher": "Pararius",
+      "kind": "secundaria",
+      "topic": "moradia",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Média €1.914/mês, €20,92/m²; Amsterdam €28,56/m², Rotterdam €22,92, Utrecht €22,87, Eindhoven €19,61; oferta -12,9%; renda exigida ~3x aluguel. Revalidação: €1.914, 23 reações, €/m² por cidade conferem (Huurmonitor Q3 2026, 7/10/2026). Os valores são do setor livre (acima de €1.228,07)."
+    },
+    {
+      "id": "s11",
+      "title": "Huizenprijzen in Nederland (dados CBS StatLine 85791NED/83625NED)",
+      "url": "https://wonendnederland.nl/woningmarkt/huizenprijzen",
+      "publisher": "Wonend Nederland (agrega CBS)",
+      "kind": "secundaria",
+      "topic": "moradia",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Apartamento médio Q3 2026 €412.466; Rotterdam 2025 €414.579; Eindhoven €469.870; Utrecht €549.113; Amsterdam €630.621. Revalidação: apartamento €412.466 (Q3 2026, +2,8%) e Roterdã €414.579 (2025) conferem; média nacional out/2026 €508.793; Roterdã 2026 parcial €374.000."
+    },
+    {
+      "id": "s12",
+      "title": "NHG 2026: grens, kosten en voorwaarden / hypotheekrente 2026",
+      "url": "https://wijzeroverhypotheken.nl/kennisbank/nhg-2026-voorwaarden",
+      "publisher": "Wijzer over Hypotheken",
+      "kind": "secundaria",
+      "topic": "financiamento",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "NHG €470.000; máx. 100% do valor; prazo 30 anos; juros 10 anos ~3,5–4,1%. Startersvrijstelling ITBI até €555.000 (18–35 anos). Revalidação: limite NHG 2026 €470.000 (€498.200 com melhorias energéticas), taxa 0,4% conferem. 100% de financiamento e isenção de ITBI para starters não reconfirmados nesta leitura."
+    },
+    {
+      "id": "s13",
+      "title": "Volkswagen Polo – prijs vanaf",
+      "url": "https://www.volkswagen.nl/nl/modellen/polo.html",
+      "publisher": "Volkswagen Nederland",
+      "kind": "secundaria",
+      "topic": "poder de compra",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Polo a gasolina a partir de €26.990. Revalidação: Polo a partir de €26.990 confere."
+    },
+    {
+      "id": "s14",
+      "title": "AutoScout24 – Volkswagen Golf preços médios por ano",
+      "url": "https://www.autoscout24.nl/auto/volkswagen/volkswagen-golf",
+      "publisher": "AutoScout24",
+      "kind": "secundaria",
+      "topic": "poder de compra",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "Golf 2019: média €15.835 (dez/2026). Revalidação: a página agora mostra só a faixa geral (de €498 usado a €36.131 novo); a média de €15.835 para Golf 2019 não pôde ser reconfirmada."
+    },
+    {
+      "id": "s15",
+      "title": "Travelling from third countries to the Netherlands with your cat or dog",
+      "url": "https://english.nvwa.nl/topics/animal-health/travelling-to-the-netherlands-with-your-dog-or-cat/travelling-from-third-countries-to-the-netherlands",
+      "publisher": "NVWA",
+      "kind": "oficial",
+      "topic": "pets",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Chip antes/no dia da vacina; titulação ≥0,5 UI/ml em laboratório aprovado pela UE, coleta ≥30 dias após vacina; espera de 3 meses para países de alto risco; certificado sanitário válido 10 dias. Revalidação: regras conferem (página atualizada 5/11/2026). Acrescentado: dono deve viajar até 5 dias antes/depois do animal; máx. 5 animais; entrada por pontos designados (Schiphol); declaração do dono obrigatória com certificado UE."
+    },
+    {
+      "id": "s16",
+      "title": "Pet to Brazil / return to EU (Brasil é país de alto risco de raiva para a UE)",
+      "url": "https://vertrekklaar.nl/en/kennis/huisdier-naar-brazilie",
+      "publisher": "Vertrekklaar",
+      "kind": "secundaria",
+      "topic": "pets",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "Confirma que o Brasil exige titulação + 3 meses para entrar na UE. Revalidação: não reaberta; regra equivalente confirmada na fonte oficial s15 (NVWA)."
+    },
+    {
+      "id": "s17",
+      "title": "KLM – Traveling with your pet (cabin/hold)",
+      "url": "https://www.klm.com.pe/en/information/pets/reservation",
+      "publisher": "KLM",
+      "kind": "secundaria",
+      "topic": "pets",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Cabine: até 8 kg com bolsa; porão até 75 kg; taxa €70–500 por trecho. Revalidação: cabine até 8 kg com caixa (46×28×24 cm); porão até 75 kg; €70–500 por trecho. NOVO: KLM não leva animais no porão em Boeing 787-9/787-10 e A321neo; dois gatos adultos de porte parecido podem dividir uma caixa se cada um tiver até 14 kg."
+    },
+    {
+      "id": "s18",
+      "title": "Verblijfsvergunning Working Holiday – landen",
+      "url": "https://ind.nl/nl/verblijfsvergunningen/au-pair-en-uitwisseling/verblijfsvergunning-working-holiday",
+      "publisher": "IND",
+      "kind": "oficial",
+      "topic": "visto",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Só Argentina, Austrália, Canadá, Hong Kong, Japão, Nova Zelândia, Taiwan, Uruguai e Coreia do Sul. Brasil NÃO. Revalidação: Working Holiday só para Argentina, Austrália, Canadá, Hong Kong, Japão, Nova Zelândia, Taiwan, Uruguai e Coreia do Sul (18–30 anos). Brasil não participa."
+    },
+    {
+      "id": "s19",
+      "title": "Residence permit self-employed person (DAFT / Dutch-Japanese Trade Treaty)",
+      "url": "https://ind.nl/en/residence-permits/work/residence-permit-self-employed-person",
+      "publisher": "IND",
+      "kind": "oficial",
+      "topic": "visto",
+      "checked_at": "2026-12-04",
+      "verification": "corrigido",
+      "notes": "Revalidação: antes apontava para o formulário 7531.pdf, que é do Acordo UE–Turquia (não do DAFT); corrigido para a página do IND de autônomos, que trata do DAFT/tratado com o Japão (conteúdo dinâmico; requisito de capital de €4.500 confirmado em fonte secundária holdwise.nl). DAFT continua exclusivo de americanos/japoneses."
+    },
+    {
+      "id": "s20",
+      "title": "Residence permit for orientation year (business.gov.nl, publicado pelo IND)",
+      "url": "https://business.gov.nl/coming-to-the-netherlands/permits-and-visa/residence-permit-for-orientation-year",
+      "publisher": "IND / Business.gov.nl",
+      "kind": "oficial",
+      "topic": "visto",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "1 ano sem restrição de trabalho; diploma holandês (bacharelado+) ou mestrado/PhD de instituição top-200 em 2 rankings; pedir até 3 anos após formatura. Revalidação: ano de orientação = 1 ano de trabalho livre para recém-formados, não prorrogável (business.gov.nl)."
+    },
+    {
+      "id": "s21",
+      "title": "Family reunification Netherlands 2026 (parceiro de HSM isento do exame no exterior)",
+      "url": "https://www.nlcompass.com/guides/family-reunification-netherlands",
+      "publisher": "NL Compass",
+      "kind": "secundaria",
+      "topic": "visto",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "Familiares de HSM isentos do exame de integração no exterior; brasileiros não estão na lista de isentos. Revalidação: não reaberta; o ponto (familiares de HSM isentos do exame no exterior; Brasil fora da lista) foi confirmado na fonte oficial s32."
+    },
+    {
+      "id": "s22",
+      "title": "Highly Skilled Migrant Visa Netherlands 2026",
+      "url": "https://expatsi.com/visas/netherlands/highly-skilled-migrant",
+      "publisher": "Expatsi",
+      "kind": "secundaria",
+      "topic": "visto",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Parceiro recebe 'arbeid vrij toegestaan'; sem teste de mercado; decisão ~2 semanas com patrocinador reconhecido. Revalidação: limiares 2026, parceiro com trabalho livre e decisão ~2 semanas conferem."
+    },
+    {
+      "id": "s23",
+      "title": "Netherlands Work Permit 2026: TWV vs GVVA (teste de mercado; estudante 16 h/semana)",
+      "url": "https://findlawyer.nl/netherlands-work-permit",
+      "publisher": "FindLawyer",
+      "kind": "secundaria",
+      "topic": "visto",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Vaga aberta mín. 5 semanas; UWV checa candidatos UE; estudante até 16 h/semana com TWV ou integral jun–ago. Revalidação: GVVA/TWV com teste de mercado (UWV ~5 semanas) e taxa GVVA €423 conferem; regra de 16 h/semana para estudantes não aparece no resumo lido."
+    },
+    {
+      "id": "s24",
+      "title": "Permanent Residence Netherlands 2026 / civic integration A2",
+      "url": "https://findlawyer.nl/permanent-residence-netherlands",
+      "publisher": "FindLawyer",
+      "kind": "secundaria",
+      "topic": "cidadania",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Residência permanente: 5 anos, A2, renda €1.635,90; taxa €254. Revalidação: 5 anos, A2, taxa €254 e decisão em 6 meses conferem; renda €1.635,90 é o valor mostrado pela página (secundária)."
+    },
+    {
+      "id": "s25",
+      "title": "Werkloosheid derde kwartaal 2026",
+      "url": "https://www.cbs.nl/nl-nl/nieuws/2026/44/krapte-op-de-arbeidsmarkt-neemt-iets-af",
+      "publisher": "CBS",
+      "kind": "oficial",
+      "topic": "emprego",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Desemprego 4,0% no 3º tri 2026. Revalidação: página confirma 407 mil desempregados no 3º tri/2026 (+11 mil) e 92 vagas por 100 desempregados; o percentual 4,0% não aparece no resumo lido, mas é coerente com a força de trabalho (~10 mi)."
+    },
+    {
+      "id": "s26",
+      "title": "Overledenen; moord en doodslag (84726NED)",
+      "url": "https://www.cbs.nl/nl-nl/cijfers/detail/84726NED",
+      "publisher": "CBS",
+      "kind": "oficial",
+      "topic": "segurança",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "2025: 103 vítimas, 5,7 por milhão (0,57/100 mil) – provisório. Revalidação: 103 vítimas e 5,7 por milhão em 2025 (provisório) conferem na tabela do CBS."
+    },
+    {
+      "id": "s27",
+      "title": "Global Peace Index 2026 (relatório)",
+      "url": "https://www.economicsandpeace.org/wp-content/uploads/2026/06/Global-Peace-Index-2026-Report.pdf",
+      "publisher": "Institute for Economics & Peace",
+      "kind": "secundaria",
+      "topic": "segurança",
+      "checked_at": "2026-12-04",
+      "verification": "corrigido",
+      "notes": "Revalidação: a página de mapas não mostra o ranking em texto; URL trocada para o relatório GPI 2026, que traz Holanda 17º, score 1,566 (valores mantidos)."
+    },
+    {
+      "id": "s28",
+      "title": "Wat verdient een E-Commerce Specialist? (2026)",
+      "url": "https://www.capabel.nl/veelgestelde-vragen/wat-verdient-een-e-commerce-specialist",
+      "publisher": "Capabel",
+      "kind": "secundaria",
+      "topic": "emprego",
+      "checked_at": "2026-12-04",
+      "verification": "corrigido",
+      "notes": "Revalidação: antes €2.400–3.200, corrigido para €2.700–3.750 bruto/mês (tempo integral) porque é a faixa que a página mostra hoje (perfil mbo E-Commerce Specialist)."
+    },
+    {
+      "id": "s29",
+      "title": "Wat verdient een e-commerce manager? Salaris 2026",
+      "url": "https://salarisperberoep.nl/salaris/e-commerce-manager",
+      "publisher": "SalarisPerBeroep",
+      "kind": "secundaria",
+      "topic": "emprego",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Média €4.000; início €2.833; experiente ~€5.667. Revalidação: média €4.000, início €2.833, experiente €5.667 conferem (2026)."
+    },
+    {
+      "id": "s30",
+      "title": "Basis zorgverzekering 2026 – premies",
+      "url": "https://www.keuze.nl/zorgverzekering/basisverzekering",
+      "publisher": "Keuze.nl",
+      "kind": "secundaria",
+      "topic": "saúde",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Média €159,30/mês (outra fonte: €145,67); faixa €142,40–185; franquia obrigatória €385. Revalidação: prêmio médio 2026 €159,30/mês e franquia obrigatória €385 conferem."
+    },
+    {
+      "id": "s31",
+      "title": "Huurwoningen – gemiddelde huurprijs per stad 2026",
+      "url": "https://www.hubsnap.nl/nl/blog/gemiddelde-huurprijs",
+      "publisher": "Hubsnap",
+      "kind": "secundaria",
+      "topic": "moradia",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "Teto social €932,93 e médio €1.228,07 em 2026. Revalidação: página não reaberta; os mesmos limites foram confirmados na fonte oficial s42 (Huurcommissie), para a qual as referências foram movidas."
+    },
+    {
+      "id": "s32",
+      "title": "Civic Integration Exam Abroad",
+      "url": "https://ind.nl/en/civic-integration-exam-abroad",
+      "publisher": "IND",
+      "kind": "oficial",
+      "topic": "visto",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Exame no exterior antes do MVV para quem vem morar com parceiro; isenções listadas. Revalidação: exame de integração no exterior é exigido para quem precisa de MVV e vem morar com parceiro (ex.: parceiro holandês). Isentos: quem vem com familiar de autorização com propósito temporário (ex.: HSM, estudante) e nacionalidades da lista (Brasil não está)."
+    },
+    {
+      "id": "s33",
+      "title": "Brazilian Nationality – loss and reacquisition",
+      "url": "https://www.gov.br/mre/pt-br/embaixada-helsinque/consular-services/brazilian-nationality",
+      "publisher": "Itamaraty",
+      "kind": "oficial",
+      "topic": "cidadania",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Perda da nacionalidade brasileira só a pedido e com prova de outra nacionalidade; possível readquirir depois. Revalidação: página aberta (seções de perda e reaquisição presentes); base legal confirmada na EC 131/2023 (s36)."
+    },
+    {
+      "id": "s34",
+      "title": "Polícia Federal – passaporte comum (taxa GRU)",
+      "url": "https://www.gov.br/pt-br/servicos/obter-passaporte-comum-para-brasileiro",
+      "publisher": "Polícia Federal",
+      "kind": "oficial",
+      "topic": "custos",
+      "checked_at": "2026-12-04",
+      "verification": "corrigido",
+      "notes": "Revalidação: antes 'nao-confirmado' com URL da PF que agora redireciona; corrigido para a página de serviço gov.br, que confirma a taxa de R$257,25."
+    },
+    {
+      "id": "s35",
+      "title": "MVV exemptions",
+      "url": "https://ind.nl/en/mvv-exemptions",
+      "publisher": "IND",
+      "kind": "oficial",
+      "topic": "visto",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Lista de nacionalidades isentas de MVV (atualizada em 6/5/2026): Austrália, Canadá, Japão, Mônaco, Nova Zelândia, Vaticano, Reino Unido, EUA, Coreia do Sul, Suíça e UE/EEE. Brasil NÃO está: brasileiros precisam de MVV (pedido junto com a residência, procedimento TEV)."
+    },
+    {
+      "id": "s36",
+      "title": "Emenda Constitucional nº 131, de 3 de outubro de 2023",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc131.htm",
+      "publisher": "Presidência da República (Planalto)",
+      "kind": "oficial",
+      "topic": "cidadania",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Art. 12 §4º: brasileiro só perde a nacionalidade por cancelamento judicial da naturalização ou por pedido expresso perante autoridade brasileira (salvo apatridia); §5º: quem renuncia pode readquirir a nacionalidade originária nos termos da lei. Ou seja, o brasileiro PODE renunciar e, por isso, o IND exige a renúncia."
+    },
+    {
+      "id": "s37",
+      "title": "Politiek en nationaliteit, november 2026: veel beloofd, weinig geregeld",
+      "url": "https://habsburg-legal-services.com/nl/politiek-en-nationaliteit-november-2026/",
+      "publisher": "Habsburg Legal Services",
+      "kind": "secundaria",
+      "topic": "cidadania",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Em nov/2026: projeto de 10 anos (consulta set–dez/2025) ainda não foi enviado à Câmara (meta 3º tri/2026 não cumprida) e não foi retirado; acordo de coalizão D66-VVD-CDA (30/1/2026) prevê naturalização após 6 anos com B1 para quem tem 2 autorizações temporárias (leitura do escritório: voltado a asilados) e mantém a renúncia como regra para recém-chegados; B1 em preparação sem data; projeto 34.632 (dupla nacionalidade) com debate marcado para a semana de 14/12/2026; emendas propondo 10 anos foram apresentadas a outro projeto. Regra vigente: 5 anos, A2."
+    },
+    {
+      "id": "s38",
+      "title": "Deskundigheidsvereiste (30%-regeling) – inkomensnorm 2026",
+      "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/internationaal/personeel/u_bent_niet_in_nederland_gevestigd_loonheffingen_inhouden/als_u_loonheffingen_gaat_inhouden/extraterritoriale_kosten_en_de_30procentregeling/voorwaarden_voor_de_30procentregeling1/deskundigheidsvereiste",
+      "publisher": "Belastingdienst",
+      "kind": "oficial",
+      "topic": "impostos",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "2026: salário anual tributável (excluindo a parte isenta) > €48.013; €36.497 para <30 anos com mestrado."
+    },
+    {
+      "id": "s39",
+      "title": "30% ruling: compensation for expats down to 27%",
+      "url": "https://business.gov.nl/amendments/30-percent-ruling-compensation-down-to-27-percent/",
+      "publisher": "Business.gov.nl (RVO)",
+      "kind": "oficial",
+      "topic": "impostos",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Lei aprovada: a partir de 1/1/2027 máximo 27% e norma salarial €50.436 (€38.388 <30 com mestrado), valores-base de 2024 corrigidos pela inflação."
+    },
+    {
+      "id": "s40",
+      "title": "Heffingskortingen 2026 (Fiscale informatie)",
+      "url": "https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2026/heffingskortingen",
+      "publisher": "Belastingdienst",
+      "kind": "oficial",
+      "topic": "impostos",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Algemene heffingskorting 2026: €3.115 até €29.736, menos 6,398% acima. Arbeidskorting 2026: máx. €5.685 (entre €45.592 e €132.920 cai 6,51%)."
+    },
+    {
+      "id": "s41",
+      "title": "Rules for highly skilled migrants to change",
+      "url": "https://business.gov.nl/amendments/rules-highly-skilled-migrants-change/",
+      "publisher": "Business.gov.nl (RVO)",
+      "kind": "oficial",
+      "topic": "visto",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Governo quer subir o limiar HSM (<30) para 1,1× o salário médio anual e endurecer o erkend referent; data de vigência ainda desconhecida em dez/2026."
+    },
+    {
+      "id": "s42",
+      "title": "Wettelijke wijzigingen per 1 januari 2026 (huurprijsgrenzen)",
+      "url": "https://www.huurcommissie.nl/actueel/nieuws/2025/12/23/wettelijke-wijzigingen-per-1-januari-2026",
+      "publisher": "Huurcommissie",
+      "kind": "oficial",
+      "topic": "moradia",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Contratos a partir de 1/1/2026: social até €932,93 (≤143 pontos); médio (middenhuur) de €932,93 a €1.228,07 (144–186 pontos); livre acima de €1.228,07 (187+ pontos). Reajuste máx. 2026: livre 4,4%, médio 6,1%, social 4,1% (jul/2026)."
+    },
+    {
+      "id": "s43",
+      "title": "Facts & Figures – International Bachelor in Psychology",
+      "url": "https://www.eur.nl/en/bachelor/international-bachelor-psychology/facts-figures",
+      "publisher": "Erasmus University Rotterdam",
+      "kind": "oficial",
+      "topic": "estudo",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Taxa institucional não-EEE: €13.500 (2026-27), €14.700 (2027-28); 3 anos, numerus fixus 600 vagas, prazo 15/jan; exige vwo ou equivalente."
+    }
+  ]
+}

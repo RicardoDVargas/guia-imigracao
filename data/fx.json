@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-03",
+  "base": "BRL",
+  "rates": {
+    "EUR": 6.0696,
+    "USD": 5.6065,
+    "CAD": 3.9314,
+    "NZD": 3.0258
+  },
+  "source": {
+    "title": "Banco Central do Brasil - Taxas de câmbio de fechamento PTAX (cotação de venda) de 03/12/2026",
+    "url": "https://www4.bcb.gov.br/Download/fechamento/20261203.csv"
+  },
+  "notes": "PTAX de fechamento, taxa de venda (BRL por 1 unidade da moeda). EUR/USD/CAD também conferidos na API Olinda PTAX do BCB (boletim Fechamento 03/12/2026 13:07). NZD é paridade tipo B publicada no mesmo arquivo do BCB. Revalidação 2026-12-04: CSV de fechamento do BCB de 03/12/2026 reaberto; EUR 6,0696, USD 5,6065, CAD 3,9314, NZD 3,0258 (venda) conferem; EUR também conferido na API Olinda (Fechamento 13:07:19)."
+}

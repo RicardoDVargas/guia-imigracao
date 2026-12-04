@@ -1,0 +1,2193 @@
+{
+  "code": "us",
+  "name": "Estados Unidos",
+  "currency": "USD",
+  "language": "Inglês",
+  "updated_at": "2026-12-04",
+  "summary": {
+    "verdict": "Melhor poder de compra e maior comunidade brasileira, mas é hoje o país MAIS difícil do guia para um brasileiro sem alta qualificação entrar legalmente e ficar para sempre. Não há rota rápida: DV Lottery inexistente para brasileiros (Brasil inelegível na última lista oficial, DV-2026; DV-2027 nem abriu inscrição), H-1B exige bacharelado (tecnólogo dificilmente basta) e sorteio ponderado por salário, EB-3 'other workers' tem fila de ~4,5 anos só no Visa Bulletin e é alvo de golpes, e F-1 custa caro com o cônjuge proibido de trabalhar. Política imigratória 2025-2026 muito instável (taxas novas, pausas e reversões judiciais). Recomendação: manter como plano B de longo prazo (EB-3 com empregador real ou J-1 trainee), não como plano principal.",
+    "pros": [
+      "Salários altos em dólar: mesmo um emprego simples na Flórida (US$15/h) rende ~US$2.400 líquidos/mês",
+      "Maior comunidade brasileira fora do Brasil (Orlando, Miami, Boston/Framingham)",
+      "Mercado enorme de e-commerce, marketing digital e vendas; corretor de imóveis tem licença acessível com SSN",
+      "Green card leva à cidadania em 5 anos; Brasil permite dupla cidadania; filhos nascidos lá são cidadãos (confirmado pela Suprema Corte em 30/06/2026)",
+      "Carros, eletrônicos e viagens baratos em relação à renda"
+    ],
+    "cons": [
+      "Nenhuma rota de visto realista e rápida para o perfil; vários caminhos dependem de sorteio ou de empregador",
+      "Fila EB-3 'other workers' (Brasil = resto do mundo) parada em 01/06/2022 em dez/2026; total de 5-8 anos do início ao green card",
+      "Política muito volátil em 2025-2026: taxa H-1B de US$100 mil (hoje bloqueada), pausa de vistos de imigrante para 75 países incluindo Brasil (anulada), proposta de US$70 mil para OPT",
+      "Saúde cara e ligada ao emprego; licença-maternidade federal não remunerada",
+      "Golpes comuns de agências de EB-3 e 'notários'",
+      "Cidades dependentes de carro; segurança varia muito por bairro e há armas"
+    ]
+  },
+  "scores": {
+    "poder_compra": {
+      "value": 9,
+      "why": "Salário mínimo da Flórida US$15/h (~US$2.400 líquidos/mês para um casal com uma renda) compra um Corolla 0 km (US$24.320 com frete) em ~10 meses de salário integral, ou um Corolla 2022 (US$17.050) em ~7; trabalho qualificado paga US$55-79 mil/ano. Aluguel e saúde pesam.",
+      "source_ids": [
+        "s26",
+        "s44",
+        "s75",
+        "s29",
+        "s34"
+      ]
+    },
+    "seguranca": {
+      "value": 5,
+      "why": "Homicídios 4,1/100 mil em 2025 (menor da série, ~5x menor que no Brasil), mas bem acima da Europa/Canadá; armas em circulação e grande variação entre bairros.",
+      "source_ids": [
+        "s42"
+      ]
+    },
+    "facilidade_visto": {
+      "value": 2,
+      "why": "Sem rota simples: DV Lottery fechada a brasileiros, H-1B exige bacharelado e sorteio (nível I ~15%), EB-3 'other workers' com fila de ~4,5 anos + PERM ~1,5 ano e dependência de empregador; F-1 caro e cônjuge não trabalha.",
+      "source_ids": [
+        "s5",
+        "s1",
+        "s9",
+        "s12",
+        "s7"
+      ]
+    },
+    "custo_entrada": {
+      "value": 4,
+      "why": "EB-3 é barato para o trabalhador se o empregador paga o que a lei manda (US$345+235 por pessoa + exames); F-1 em community college passa de R$ 250 mil para 2 pessoas (2 anos).",
+      "source_ids": [
+        "s4",
+        "s3",
+        "s17",
+        "s8"
+      ]
+    },
+    "tempo_cidadania": {
+      "value": 3,
+      "why": "Naturalização com 5 anos de green card, mas chegar ao green card leva 5-8 anos (EB-3) ou depende de sorteios; na prática 10-13 anos do início do processo.",
+      "source_ids": [
+        "s20",
+        "s5",
+        "s7"
+      ]
+    },
+    "emprego_perfil": {
+      "value": 7,
+      "why": "E-commerce e vendas são áreas enormes; corretor de imóveis tem mediana de US$52.830 e licença acessível; mas tudo depende de ter visto com permissão de trabalho, e inglês A1/A2 limita no início.",
+      "source_ids": [
+        "s28",
+        "s29",
+        "s30"
+      ]
+    },
+    "qualidade_vida": {
+      "value": 6,
+      "why": "Renda alta e muita oferta de serviços, mas saúde cara (família paga US$7.471/ano mesmo com plano da empresa), poucos dias de férias por lei e dependência do carro.",
+      "source_ids": [
+        "s43",
+        "s38"
+      ]
+    },
+    "clima": {
+      "value": 5,
+      "why": "Depende da cidade: Orlando/Houston quentes e úmidos com furacões; Charlotte ameno com 4 estações; Boston inverno rigoroso.",
+      "source_ids": []
+    },
+    "familia": {
+      "value": 5,
+      "why": "Filhos nascidos nos EUA são cidadãos; escolas públicas gratuitas; mas sem licença-maternidade remunerada federal (FMLA: 12 semanas sem salário) e creche cara (US$10-25 mil/ano).",
+      "source_ids": [
+        "s54",
+        "s67",
+        "s38",
+        "s41"
+      ]
+    }
+  },
+  "visa_routes": [
+    {
+      "id": "eb3-other-workers",
+      "name": "Green card EB-3 'other workers' (trabalho não qualificado com patrocínio de empregador)",
+      "type": "work",
+      "fit": "media",
+      "fit_why": "É a única rota de residência permanente que não exige diploma nem sorteio, e aceita começar em trabalho simples (limpeza, hotelaria, frigorífico, cuidador, restaurante). Mas: depende de um empregador americano real disposto a esperar anos; a fila do Brasil (resto do mundo) estava em 01/06/2022 em dez/2026 e é preciso somar ~4 meses de prevailing wage + recrutamento + ~10-12 meses de PERM antes de entrar na fila. Do início ao green card: 5-8 anos. Por lei o empregador paga a certificação (PERM) e o advogado dele; agências que cobram US$ 20-60 mil do trabalhador são sinal de alerta.",
+      "requirements": [
+        "Oferta de emprego permanente, tempo integral, de empregador nos EUA que prove não achar trabalhador americano (PERM no Department of Labor)",
+        "Empregador paga o salário de mercado (prevailing wage) e comprova capacidade financeira (I-140 no USCIS)",
+        "Menos de 2 anos de experiência/treino exigidos para a vaga ('other workers')",
+        "Esperar a data de prioridade ficar 'current' no Visa Bulletin (Brasil = 'All Chargeability')",
+        "Entrevista no consulado (São Paulo/Rio), exame médico com médico credenciado, antecedentes criminais, vacinas",
+        "Passar na análise de 'public charge' (não depender de benefícios)"
+      ],
+      "spouse": {
+        "can_join": true,
+        "can_work": true,
+        "notes": "O cônjuge entra junto como dependente (EW3) com green card próprio, livre para trabalhar e estudar."
+      },
+      "work_rights": "Green card: trabalho livre. Espera-se que fique ao menos um período razoável no emprego patrocinador.",
+      "duration": "Permanente (cartão renovável a cada 10 anos).",
+      "processing_time": "Prevailing wage ~3-4 meses + recrutamento 2-3 meses + PERM 10-12 meses (média 300-360 dias) + I-140 + fila do Visa Bulletin (~4,5 anos em dez/2026, pode piorar) + consulado. Total 5-8 anos.",
+      "costs": [
+        {
+          "item": "Taxa do visto de imigrante por emprego (DS-260)",
+          "currency": "USD",
+          "per": "pessoa",
+          "source_ids": [
+            "s4"
+          ],
+          "amount": 345
+        },
+        {
+          "item": "USCIS Immigrant Fee (para receber o green card)",
+          "currency": "USD",
+          "per": "pessoa",
+          "source_ids": [
+            "s3"
+          ],
+          "amount": 235
+        },
+        {
+          "item": "Exame médico com médico credenciado no Brasil + vacinas",
+          "currency": "BRL",
+          "per": "pessoa",
+          "source_ids": [],
+          "min": 1500,
+          "max": 3000,
+          "notes": "Estimativa; valores variam por clínica credenciada."
+        },
+        {
+          "item": "Antecedentes criminais (PF) e certidões estaduais + apostila",
+          "currency": "BRL",
+          "per": "pessoa",
+          "source_ids": [],
+          "min": 100,
+          "max": 400,
+          "notes": "Estimativa."
+        },
+        {
+          "item": "Advogado próprio do trabalhador (opcional)",
+          "currency": "USD",
+          "per": "familia",
+          "source_ids": [
+            "s8"
+          ],
+          "min": 0,
+          "max": 5000,
+          "notes": "PERM, I-140 e advogado do empregador são custos do EMPREGADOR por lei (20 CFR 656.12). Valor do advogado próprio é estimativa."
+        }
+      ],
+      "proof_of_funds": {
+        "amount": 0,
+        "currency": "USD",
+        "per": "titular",
+        "notes": "Não há valor fixo: o empregador prova que pode pagar o salário; consulado avalia 'public charge'. Leve reserva (ver itens de reserva na chegada).",
+        "source_ids": [
+          "s55"
+        ]
+      },
+      "path_to_pr": "A própria rota já dá o green card na chegada.",
+      "years_to_citizenship": 5,
+      "source_ids": [
+        "s5",
+        "s7",
+        "s8",
+        "s3",
+        "s4",
+        "s6"
+      ]
+    },
+    {
+      "id": "f1-community-college",
+      "name": "Estudante F-1 em community college + OPT",
+      "type": "study",
+      "fit": "baixa",
+      "fit_why": "Legal e previsível para entrar, mas caro (~US$ 19 mil de mensalidade em 2 anos + ~US$ 15-20 mil/ano de custo de vida) e o cônjuge F-2 NÃO pode trabalhar; o estudante só trabalha 20 h/semana no campus. Depois vem só 12 meses de OPT (há proposta de US$ 70 mil por aluno para OPT) e então é preciso ganhar o sorteio H-1B ou achar patrocínio de green card. Não leva à residência por si só. Bom apenas se houver dinheiro guardado e o objetivo for estudo (ex.: retomar Psicologia), aceitando voltar se nada der certo.",
+      "requirements": [
+        "Admissão em escola certificada pelo SEVP e Form I-20",
+        "Comprovar recursos para mensalidade e custo de vida (Valencia 2026-27: US$ 26.247/ano para o aluno, mais o dependente)",
+        "Teste de inglês exigido pela escola (TOEFL/IELTS ou equivalente)",
+        "Taxa SEVIS I-901 e entrevista consular",
+        "Mostrar vínculo com o Brasil e intenção de voltar (o F-1 é visto não-imigrante)"
+      ],
+      "spouse": {
+        "can_join": true,
+        "can_work": false,
+        "notes": "F-2 não pode trabalhar e só pode estudar meio período (para estudar em tempo integral precisa virar F-1)."
+      },
+      "work_rights": "Estudante: até 20 h/semana no campus durante as aulas; OPT de até 12 meses na área do curso (STEM tem extensão; e-commerce/marketing geralmente não).",
+      "duration": "Duração do curso (A.S. de 2 anos) + até 12 meses de OPT.",
+      "processing_time": "Admissão 1-3 meses; visto conforme agenda do consulado (entrevista obrigatória).",
+      "costs": [
+        {
+          "item": "Mensalidade e taxas Valencia College (2 anos de associado)",
+          "currency": "USD",
+          "per": "um",
+          "source_ids": [
+            "s17"
+          ],
+          "min": 19152,
+          "max": 21000,
+          "notes": "US$9.576/ano em 2026-27; reajustes possíveis."
+        },
+        {
+          "item": "Seguro saúde obrigatório do aluno (2 anos)",
+          "currency": "USD",
+          "per": "um",
+          "source_ids": [
+            "s17"
+          ],
+          "min": 2900,
+          "max": 3500
+        },
+        {
+          "item": "Seguro saúde privado do cônjuge F-2 (2 anos)",
+          "currency": "USD",
+          "per": "um",
+          "source_ids": [],
+          "min": 3000,
+          "max": 7000,
+          "notes": "Estimativa; a escola pode exigir."
+        },
+        {
+          "item": "Livros e materiais (2 anos)",
+          "currency": "USD",
+          "per": "um",
+          "source_ids": [
+            "s17"
+          ],
+          "min": 4298,
+          "max": 4500
+        },
+        {
+          "item": "Taxa SEVIS I-901 (F-1)",
+          "currency": "USD",
+          "per": "um",
+          "source_ids": [
+            "s16"
+          ],
+          "amount": 350
+        },
+        {
+          "item": "Taxa de visto F-1 e F-2 (MRV)",
+          "currency": "USD",
+          "per": "pessoa",
+          "source_ids": [
+            "s4"
+          ],
+          "amount": 185
+        },
+        {
+          "item": "Teste de inglês (TOEFL/IELTS) para admissão",
+          "currency": "BRL",
+          "per": "um",
+          "source_ids": [],
+          "min": 1100,
+          "max": 1500,
+          "notes": "Estimativa."
+        },
+        {
+          "item": "Avaliação de diploma/histórico (NACES), se for aproveitar créditos",
+          "currency": "USD",
+          "per": "um",
+          "source_ids": [],
+          "min": 0,
+          "max": 250,
+          "notes": "Estimativa."
+        },
+        {
+          "item": "Taxa de integridade de visto (cobrança ainda incerta)",
+          "currency": "USD",
+          "per": "pessoa",
+          "source_ids": [
+            "s59"
+          ],
+          "min": 0,
+          "max": 250
+        }
+      ],
+      "proof_of_funds": {
+        "amount": 15221,
+        "currency": "USD",
+        "per": "titular",
+        "notes": "Parte de custo de vida do I-20: US$15.221 do aluno (Valencia 2026-27) + estimativa de ~US$5.000 para o cônjuge (cada escola define). A mensalidade já está nos custos da rota.",
+        "source_ids": [
+          "s17"
+        ],
+        "extra_per_person": 5000
+      },
+      "path_to_pr": "Não há caminho direto: depois do OPT é preciso H-1B (sorteio ponderado) ou green card por emprego/família.",
+      "years_to_citizenship": 12,
+      "source_ids": [
+        "s17",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "s16"
+      ]
+    },
+    {
+      "id": "h2b",
+      "name": "H-2B trabalho temporário/sazonal não agrícola (hotelaria, paisagismo, parques, frutos do mar)",
+      "type": "work",
+      "fit": "baixa",
+      "fit_why": "Brasileiros podem usar (a lista de países elegíveis deixou de ser exigida em 17/01/2025 e o Brasil já estava nela). Serve para quem aceita trabalho simples e pouco inglês, e o empregador paga visto e passagem de ida. Mas é temporário (até 9-10 meses por contrato, máx. 3 anos), sujeito a teto de 66 mil vistos/ano que esgota em dias, o cônjuge H-4 NÃO pode trabalhar e não dá green card. Pode servir de vitrine para um empregador que depois abra EB-3.",
+      "requirements": [
+        "Oferta de emprego sazonal/temporária de empregador com certificação temporária do DOL",
+        "Petição I-129 aprovada dentro do teto (ou suplementar)",
+        "Entrevista consular; provar intenção de voltar",
+        "Não pagar taxa de recrutamento a agências (proibido)"
+      ],
+      "spouse": {
+        "can_join": true,
+        "can_work": false,
+        "notes": "Cônjuge H-4 não pode trabalhar."
+      },
+      "work_rights": "Só para o empregador da petição, no período certificado.",
+      "duration": "Até a validade da certificação (em geral até 9 meses), extensões até 3 anos no total; depois 60 dias fora dos EUA.",
+      "processing_time": "3-6 meses (certificação DOL + I-129 + consulado).",
+      "costs": [
+        {
+          "item": "Taxa de visto H-2B (MRV) — reembolsada pelo empregador ao trabalhador",
+          "currency": "USD",
+          "per": "um",
+          "source_ids": [
+            "s4",
+            "s73"
+          ],
+          "amount": 205
+        },
+        {
+          "item": "Taxa de visto H-4 da cônjuge (MRV)",
+          "currency": "USD",
+          "per": "um",
+          "source_ids": [
+            "s4"
+          ],
+          "amount": 205
+        },
+        {
+          "item": "Taxa de integridade de visto (lei de 2025; ainda não cobrada)",
+          "currency": "USD",
+          "per": "pessoa",
+          "source_ids": [
+            "s59"
+          ],
+          "min": 0,
+          "max": 250
+        }
+      ],
+      "proof_of_funds": {
+        "amount": 0,
+        "currency": "USD",
+        "per": "titular",
+        "notes": "Sem valor fixo; o empregador paga transporte de ida (se cumprir 50% do contrato) e garante 3/4 das horas.",
+        "source_ids": [
+          "s73"
+        ]
+      },
+      "path_to_pr": "Nenhum direto; o empregador pode iniciar PERM/EB-3 (rota eb3-other-workers).",
+      "years_to_citizenship": 12,
+      "source_ids": [
+        "s72",
+        "s73",
+        "s4"
+      ]
+    },
+    {
+      "id": "h1b",
+      "name": "H-1B (profissional com diploma) via empregador",
+      "type": "work",
+      "fit": "baixa",
+      "fit_why": "Exige bacharelado (ou equivalente) na área do cargo. O tecnólogo em Processos Gerenciais (EAD, ~2 anos) costuma ser avaliado como menos que um bacharelado americano de 4 anos; faltariam anos de faculdade, compensáveis só com 3 anos de experiência especializada para cada ano faltante (decisão do USCIS). Além disso o sorteio agora é ponderado por salário: vaga júnior (nível I) tem ~15% de chance (estimativa do DHS). A taxa de US$100 mil (Proclamação de set/2025, prorrogada até 21/09/2027) NÃO está sendo cobrada em dez/2026: duas cortes federais (Massachusetts em 08/06/2026 e Califórnia em 30/09/2026) anularam as políticas que a aplicam; há recursos pendentes e o governo diz que volta a cobrar se as decisões caírem, e há proposta de nova taxa de US$103.265. Empregadores pequenos raramente patrocinam um júnior estrangeiro nessas condições.",
+      "requirements": [
+        "Bacharelado americano ou equivalente estrangeiro diretamente relacionado ao cargo (avaliação de credencial)",
+        "Empregador registra no sorteio de março (US$215) e, se sorteado, protocola I-129 e LCA",
+        "Salário no nível OEWS da vaga (quanto maior, mais chances)",
+        "Entrevista consular obrigatória"
+      ],
+      "spouse": {
+        "can_join": true,
+        "can_work": false,
+        "notes": "H-4 em geral não trabalha; só pode pedir autorização de trabalho depois que o H-1B tiver green card em andamento avançado (I-140 aprovado)."
+      },
+      "work_rights": "Só para o empregador patrocinador.",
+      "duration": "3 anos + 3 de renovação.",
+      "processing_time": "Sorteio em março; início em 1º de outubro. Se não sorteado, espera o ano seguinte.",
+      "costs": [
+        {
+          "item": "Taxa de visto H-1B e H-4 (MRV)",
+          "currency": "USD",
+          "per": "pessoa",
+          "source_ids": [
+            "s4"
+          ],
+          "amount": 205
+        },
+        {
+          "item": "Avaliação de diploma + experiência (NACES/professor)",
+          "currency": "USD",
+          "per": "um",
+          "source_ids": [],
+          "min": 150,
+          "max": 500,
+          "notes": "Estimativa."
+        },
+        {
+          "item": "Taxa de integridade de visto (lei de 2025; cobrança ainda incerta)",
+          "currency": "USD",
+          "per": "pessoa",
+          "source_ids": [
+            "s59"
+          ],
+          "min": 0,
+          "max": 250
+        }
+      ],
+      "proof_of_funds": {
+        "amount": 0,
+        "currency": "USD",
+        "per": "titular",
+        "notes": "Sem exigência formal; o salário do H-1B sustenta.",
+        "source_ids": []
+      },
+      "path_to_pr": "Empregador pode abrir green card EB-2/EB-3 depois (fila EB-3 skilled em 15/06/2024).",
+      "years_to_citizenship": 12,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s12",
+        "s57",
+        "s58",
+        "s65"
+      ]
+    },
+    {
+      "id": "j1-trainee",
+      "name": "J-1 Trainee/Intern (estágio profissional de até 12-18 meses)",
+      "type": "other",
+      "fit": "media",
+      "fit_why": "Quem tem diploma e ~1 ano de experiência (ex.: em e-commerce) no Brasil pode se encaixar como trainee (até 18 meses) em marketing/negócios por meio de um patrocinador designado. Diferente do F-2, o cônjuge J-2 PODE pedir autorização de trabalho. Bom para ganhar experiência americana e inglês, mas é temporário, pode ter exigência de voltar 2 anos ao Brasil (depende da lista de habilidades) e não dá residência. Au pair NÃO serve para casais: a categoria não admite cônjuge J-2 (Departamento de Estado), exige 18-26 anos e inglês fluente.",
+      "requirements": [
+        "Patrocinador designado pelo Departamento de Estado e empresa anfitriã com plano de treinamento (DS-7002)",
+        "Trainee: diploma + 1 ano de experiência fora dos EUA na área, ou 5 anos de experiência; Intern: estudante ou formado há até 12 meses",
+        "Inglês suficiente para o programa (entrevista)",
+        "Seguro saúde exigido pelo programa",
+        "Taxa SEVIS e entrevista consular"
+      ],
+      "spouse": {
+        "can_join": true,
+        "can_work": true,
+        "notes": "J-2 pode pedir EAD (I-765, categoria c(5), US$520 papel/US$470 online); a renda dela não pode ser para sustentar o J-1. Atenção: au pair, camp counselor e summer work travel não admitem J-2."
+      },
+      "work_rights": "Só no treinamento aprovado.",
+      "duration": "Intern até 12 meses; trainee até 18 meses.",
+      "processing_time": "2-4 meses (patrocinador + consulado).",
+      "costs": [
+        {
+          "item": "Taxa do patrocinador do programa J-1",
+          "currency": "USD",
+          "per": "um",
+          "source_ids": [],
+          "min": 1500,
+          "max": 5000,
+          "notes": "Estimativa de mercado; varia muito."
+        },
+        {
+          "item": "Taxa SEVIS I-901 (J-1)",
+          "currency": "USD",
+          "per": "um",
+          "source_ids": [
+            "s16"
+          ],
+          "amount": 220
+        },
+        {
+          "item": "Taxa de visto J-1 e J-2 (MRV)",
+          "currency": "USD",
+          "per": "pessoa",
+          "source_ids": [
+            "s4"
+          ],
+          "amount": 185
+        },
+        {
+          "item": "Seguro saúde exigido do J-1 e J-2 (12 meses)",
+          "currency": "USD",
+          "per": "pessoa",
+          "source_ids": [],
+          "min": 1200,
+          "max": 3000,
+          "notes": "Estimativa."
+        },
+        {
+          "item": "Autorização de trabalho da J-2 (I-765)",
+          "currency": "USD",
+          "per": "um",
+          "source_ids": [
+            "s3"
+          ],
+          "notes": "G-1055 (26/10/2026): US$520 papel / US$470 online.",
+          "amount": 520
+        },
+        {
+          "item": "Taxa de integridade de visto (cobrança ainda incerta)",
+          "currency": "USD",
+          "per": "pessoa",
+          "source_ids": [
+            "s59"
+          ],
+          "min": 0,
+          "max": 250
+        }
+      ],
+      "proof_of_funds": {
+        "amount": 3000,
+        "currency": "USD",
+        "per": "titular",
+        "notes": "Estimativa; o patrocinador exige estipêndio/salário mínimo ou recursos próprios.",
+        "source_ids": []
+      },
+      "path_to_pr": "Nenhum direto; pode virar ponte para um empregador que patrocine H-1B/EB-3.",
+      "years_to_citizenship": 12,
+      "source_ids": [
+        "s16",
+        "s3",
+        "s4",
+        "s56",
+        "s70",
+        "s71"
+      ]
+    },
+    {
+      "id": "l1",
+      "name": "L-1 transferência dentro de multinacional",
+      "type": "work",
+      "fit": "baixa",
+      "fit_why": "Possível só se você trabalhar 1 ano contínuo, como gerente ou com conhecimento especializado, numa empresa com filial/afiliada nos EUA e ela quiser transferir você. Para analista júnior é raro, mas vale mirar empresas de e-commerce/marketplace com operação americana.",
+      "requirements": [
+        "1 ano contínuo nos últimos 3 trabalhando no exterior para a empresa qualificada",
+        "Cargo executivo/gerencial (L-1A) ou conhecimento especializado (L-1B)",
+        "Empresa com relação de matriz/filial/afiliada nos EUA"
+      ],
+      "spouse": {
+        "can_join": true,
+        "can_work": true,
+        "notes": "Cônjuge L-2 tem trabalho autorizado pelo próprio status."
+      },
+      "work_rights": "Só para a empresa.",
+      "duration": "L-1A até 7 anos; L-1B até 5.",
+      "processing_time": "Semanas a meses (pode ter processamento premium).",
+      "costs": [
+        {
+          "item": "Taxa de visto L-1 e L-2 (MRV)",
+          "currency": "USD",
+          "per": "pessoa",
+          "source_ids": [
+            "s4"
+          ],
+          "amount": 205
+        },
+        {
+          "item": "Taxa de integridade de visto (cobrança ainda incerta)",
+          "currency": "USD",
+          "per": "pessoa",
+          "source_ids": [
+            "s59"
+          ],
+          "min": 0,
+          "max": 250
+        }
+      ],
+      "proof_of_funds": {
+        "amount": 0,
+        "currency": "USD",
+        "per": "titular",
+        "notes": "Sem exigência; salário da empresa.",
+        "source_ids": []
+      },
+      "path_to_pr": "L-1A gerente pode ir para EB-1C; L-1B via EB-2/EB-3 com PERM.",
+      "years_to_citizenship": 10,
+      "source_ids": [
+        "s18",
+        "s4"
+      ]
+    },
+    {
+      "id": "e2",
+      "name": "E-2 investidor (só para quem tem cidadania de país com tratado, ex.: italiana)",
+      "type": "other",
+      "fit": "baixa",
+      "fit_why": "Brasil NÃO tem tratado E-1/E-2 com os EUA, então brasileiros não podem usar. Itália tem: quem tiver a cidadania italiana (ver a página de cidadania italiana por descendência) poderia abrir/comprar um negócio real com investimento 'substancial' (na prática US$100-200 mil+). Não dá green card.",
+      "requirements": [
+        "Cidadania de país com tratado (Itália, Portugal etc.)",
+        "Investimento substancial e em risco num negócio real e ativo",
+        "Controlar ao menos 50% do negócio"
+      ],
+      "spouse": {
+        "can_join": true,
+        "can_work": true,
+        "notes": "Cônjuge E tem trabalho autorizado pelo próprio status (I-94 com anotação E-2S), sem precisar de EAD."
+      },
+      "work_rights": "Só no próprio negócio.",
+      "duration": "Renovável indefinidamente enquanto o negócio existir.",
+      "processing_time": "Meses.",
+      "costs": [
+        {
+          "item": "Taxa de visto E (MRV)",
+          "currency": "USD",
+          "per": "pessoa",
+          "source_ids": [
+            "s4"
+          ],
+          "amount": 315
+        },
+        {
+          "item": "Investimento mínimo prático no negócio",
+          "currency": "USD",
+          "per": "familia",
+          "source_ids": [],
+          "min": 100000,
+          "max": 200000,
+          "notes": "Estimativa; não há mínimo legal fixo."
+        }
+      ],
+      "proof_of_funds": {
+        "amount": 0,
+        "currency": "USD",
+        "per": "titular",
+        "notes": "O investimento é a comprovação.",
+        "source_ids": []
+      },
+      "path_to_pr": "Nenhum direto.",
+      "years_to_citizenship": 15,
+      "source_ids": [
+        "s19",
+        "s4"
+      ]
+    }
+  ],
+  "costs": {
+    "pre_departure": [
+      {
+        "item": "Passaporte brasileiro (se vencer antes da viagem)",
+        "min": 257.25,
+        "max": 257.25,
+        "currency": "BRL",
+        "per": "pessoa",
+        "notes": "Taxa da PF.",
+        "source_ids": [
+          "s66"
+        ]
+      },
+      {
+        "item": "Certidão de casamento atualizada + apostila + tradução certificada para inglês",
+        "min": 300,
+        "max": 900,
+        "currency": "BRL",
+        "per": "familia",
+        "notes": "Estimativa. Os EUA aceitam tradução certificada por tradutor competente (não precisa ser juramentada).",
+        "source_ids": []
+      },
+      {
+        "item": "Fotos, DS-160, deslocamento e hospedagem para entrevista no consulado (São Paulo/Rio/Porto Alegre)",
+        "min": 800,
+        "max": 2000,
+        "currency": "BRL",
+        "per": "familia",
+        "notes": "Estimativa. Entrevista presencial obrigatória para quase todos desde 01/10/2025; cidades do interior costumam ficar longe dos consulados.",
+        "source_ids": [
+          "s11"
+        ]
+      },
+      {
+        "item": "Passagem só ida Brasil–Orlando (Azul direto VCP–MCO ou com conexão)",
+        "min": 325,
+        "max": 600,
+        "currency": "USD",
+        "per": "pessoa",
+        "notes": "Menor preço visto no KAYAK em 04/12/2026 (US$325); varia por data (dezembro e março mais caros).",
+        "source_ids": [
+          "s49"
+        ]
+      },
+      {
+        "item": "Gatos: consulta, vacina antirrábica e CVI emitido pelo Vigiagro/MAPA",
+        "min": 300,
+        "max": 900,
+        "currency": "BRL",
+        "per": "gato",
+        "notes": "CDC não exige vacina para gatos, mas a Flórida (e companhias aéreas) exigem antirrábica em dia; CVI é o documento de saída do Brasil.",
+        "source_ids": [
+          "s64",
+          "s24",
+          "s23"
+        ]
+      },
+      {
+        "item": "Gatos: microchip (recomendado, exigido por várias cias)",
+        "min": 100,
+        "max": 200,
+        "currency": "BRL",
+        "per": "gato",
+        "notes": "Estimativa.",
+        "source_ids": []
+      },
+      {
+        "item": "Gatos: caixa de transporte (bolsa de cabine ou caixa rígida IATA)",
+        "min": 250,
+        "max": 700,
+        "currency": "BRL",
+        "per": "gato",
+        "notes": "Estimativa.",
+        "source_ids": []
+      },
+      {
+        "item": "Gatos: transporte na cabine (LATAM, por trecho)",
+        "min": 200,
+        "max": 250,
+        "currency": "USD",
+        "per": "gato",
+        "notes": "Gatos de 5-8 kg + bolsa provavelmente passam do limite de cabine; confirmar com a cia.",
+        "source_ids": [
+          "s25"
+        ],
+        "alt": "transporte-gato"
+      },
+      {
+        "item": "Gatos: transporte no porão como bagagem (cia aérea)",
+        "min": 300,
+        "max": 700,
+        "currency": "USD",
+        "per": "gato",
+        "notes": "Estimativa; se a cia exigir carga com agente, pode chegar a R$ 5-10 mil por gato.",
+        "source_ids": [
+          "s25"
+        ],
+        "alt": "transporte-gato"
+      }
+    ],
+    "arrival": [
+      {
+        "item": "Caução (1 mês) + primeiro aluguel em Orlando (1 ou 2 quartos)",
+        "min": 3452,
+        "max": 3918,
+        "currency": "USD",
+        "per": "familia",
+        "notes": "Base: FMR HUD FY2027 Orlando. Sem histórico de crédito o proprietário pode pedir caução maior.",
+        "source_ids": [
+          "s34"
+        ]
+      },
+      {
+        "item": "Móveis, colchão e utensílios básicos",
+        "min": 1500,
+        "max": 4000,
+        "currency": "USD",
+        "per": "familia",
+        "notes": "Estimativa (usados/Facebook Marketplace barateiam).",
+        "source_ids": []
+      },
+      {
+        "item": "Carro usado simples (indispensável em Orlando, Houston e Charlotte)",
+        "min": 6000,
+        "max": 15000,
+        "currency": "USD",
+        "per": "familia",
+        "notes": "Sedã simples de 8-12 anos (US$6-15 mil); um Corolla LE 2022 custa ~US$17.050 no KBB. Pode ser financiado depois de criar crédito.",
+        "source_ids": [
+          "s75"
+        ]
+      },
+      {
+        "item": "Seguro do carro (primeiros 6 meses, sem histórico nos EUA)",
+        "min": 900,
+        "max": 2000,
+        "currency": "USD",
+        "per": "familia",
+        "notes": "Estimativa; na Flórida é obrigatório antes de registrar o carro.",
+        "source_ids": []
+      },
+      {
+        "item": "Carteira de motorista estadual (prova + taxa)",
+        "min": 50,
+        "max": 100,
+        "currency": "USD",
+        "per": "pessoa",
+        "notes": "Na Flórida, novo residente tem 30 dias para tirar a carteira.",
+        "source_ids": [
+          "s61"
+        ]
+      },
+      {
+        "item": "Chip de celular (primeiro mês)",
+        "min": 15,
+        "max": 60,
+        "currency": "USD",
+        "per": "pessoa",
+        "notes": "Estimativa (planos pré-pagos).",
+        "source_ids": []
+      },
+      {
+        "item": "Seguro saúde até o plano do empregador começar (1-3 meses)",
+        "min": 600,
+        "max": 2400,
+        "currency": "USD",
+        "per": "familia",
+        "notes": "Estimativa.",
+        "source_ids": [
+          "s43"
+        ],
+        "routes": [
+          "eb3-other-workers",
+          "h1b",
+          "l1",
+          "e2"
+        ]
+      },
+      {
+        "item": "Reserva: 3 meses de aluguel + custo de vida para 2 pessoas em Orlando sem salário",
+        "min": 15000,
+        "max": 15700,
+        "currency": "USD",
+        "per": "familia",
+        "notes": "(aluguel 1.726-1.959 + US$3.274 de gastos) x 3.",
+        "source_ids": [
+          "s34",
+          "s38"
+        ],
+        "reserve": true
+      }
+    ],
+    "proof_of_funds": {
+      "amount": 0,
+      "currency": "USD",
+      "per": "titular",
+      "notes": "Não há valor geral fixo; cada rota define (F-1 exige comprovação do I-20). Use a reserva de 3 meses.",
+      "source_ids": [
+        "s17"
+      ]
+    },
+    "emergency_months": 3
+  },
+  "cities": [
+    {
+      "name": "Orlando (Flórida)",
+      "why": "Grande comunidade brasileira (consulado próprio, ~190 mil na jurisdição), turismo e serviços com muitas vagas simples, salário mínimo de US$15/h e sem imposto de renda estadual. Mercado imobiliário ativo para corretora (licença com curso de 63 h).",
+      "climate": "Subtropical úmido: verão 33 °C com chuva diária, inverno ameno 10-22 °C; temporada de furacões jun-nov.",
+      "rent_1br": 1726,
+      "rent_2br": 1959,
+      "living_couple_ex_rent": 3274,
+      "currency": "USD",
+      "ratings": {
+        "custo": 6,
+        "qualidade_vida": 7,
+        "trabalho": 7,
+        "clima": 6,
+        "seguranca": 6
+      },
+      "source_ids": [
+        "s34",
+        "s38",
+        "s26",
+        "s60",
+        "s32"
+      ]
+    },
+    {
+      "name": "Houston (Texas)",
+      "why": "Aluguel mais barato das quatro, economia grande (energia, saúde, porto), sem imposto estadual de renda; mínimo estadual é só US$7,25 (o mercado paga mais).",
+      "climate": "Quente e úmido o ano todo; furacões e enchentes.",
+      "rent_1br": 1261,
+      "rent_2br": 1497,
+      "living_couple_ex_rent": 3270,
+      "currency": "USD",
+      "ratings": {
+        "custo": 8,
+        "qualidade_vida": 6,
+        "trabalho": 7,
+        "clima": 5,
+        "seguranca": 5
+      },
+      "source_ids": [
+        "s35",
+        "s39",
+        "s26"
+      ]
+    },
+    {
+      "name": "Charlotte (Carolina do Norte)",
+      "why": "Centro financeiro em crescimento, custo médio e clima mais ameno; comunidade brasileira menor.",
+      "climate": "Subtropical com 4 estações: verão 32 °C, inverno 0-12 °C.",
+      "rent_1br": 1640,
+      "rent_2br": 1785,
+      "living_couple_ex_rent": 3391,
+      "currency": "USD",
+      "ratings": {
+        "custo": 7,
+        "qualidade_vida": 7,
+        "trabalho": 7,
+        "clima": 7,
+        "seguranca": 6
+      },
+      "source_ids": [
+        "s36",
+        "s40",
+        "s26"
+      ]
+    },
+    {
+      "name": "Boston / Framingham (Massachusetts)",
+      "why": "Comunidade brasileira histórica (Framingham), salários e escolas melhores, transporte público; porém o aluguel mais caro e imposto estadual.",
+      "climate": "Continental: inverno -5 a 3 °C com neve; verão 28 °C.",
+      "rent_1br": 2518,
+      "rent_2br": 3008,
+      "living_couple_ex_rent": 3606,
+      "currency": "USD",
+      "ratings": {
+        "custo": 3,
+        "qualidade_vida": 8,
+        "trabalho": 8,
+        "clima": 4,
+        "seguranca": 7
+      },
+      "source_ids": [
+        "s37",
+        "s41",
+        "s26",
+        "s60"
+      ]
+    }
+  ],
+  "jobs": {
+    "summary": "Mercado de trabalho grande e ainda aquecido (desemprego 4,1% em out/2026), mas TODO emprego exige visto com permissão de trabalho — o gargalo é o visto, não a vaga. Com inglês A1/A2, os primeiros empregos realistas são operacionais (limpeza, hotelaria, restaurante, armazém, varejo em comunidade brasileira). E-commerce/marketing digital paga bem, mas exige inglês fluente e, para H-1B, bacharelado.",
+    "unemployment": {
+      "value": 4.1,
+      "date": "2026-10",
+      "source_ids": [
+        "s27"
+      ]
+    },
+    "minimum_wage": {
+      "amount": 15.0,
+      "period": "hora",
+      "currency": "USD",
+      "source_ids": [
+        "s26"
+      ]
+    },
+    "roles": [
+      {
+        "role": "Trabalho operacional (limpeza, hotelaria, armazém) — típico de EB-3",
+        "level": "entrada",
+        "gross_month_min": 2600,
+        "gross_month_max": 3200,
+        "net_month": 2650,
+        "currency": "USD",
+        "notes": "US$15-18,5/h x 173 h. Líquido no ponto médio (US$16,75/h = US$34.773/ano): federal ~US$257 + FICA 7,65% US$2.660 → ~US$2.650/mês (faixa US$2.400-2.900) para um casal com 1 renda, declaração conjunta, Flórida/Texas sem imposto estadual. Na Carolina do Norte tire ~US$30/mês; em Massachusetts ~US$110/mês.",
+        "source_ids": [
+          "s26",
+          "s31",
+          "s53"
+        ]
+      },
+      {
+        "role": "Vendedor(a) de varejo / atendimento em loja brasileira",
+        "level": "entrada",
+        "gross_month_min": 2600,
+        "gross_month_max": 3200,
+        "net_month": 2650,
+        "currency": "USD",
+        "notes": "Mediana nacional US$17,03/h; mais comissões em algumas lojas. Líquido no ponto médio (US$2.900 bruto) com declaração conjunta e sem imposto estadual: ~US$2.650.",
+        "source_ids": [
+          "s30",
+          "s53"
+        ]
+      },
+      {
+        "role": "Corretor(a) de imóveis (sales associate, comissão)",
+        "level": "perfil",
+        "gross_month_min": 1000,
+        "gross_month_max": 5000,
+        "net_month": 2550,
+        "currency": "USD",
+        "notes": "Mediana US$52.830/ano, mas é comissão pura e o 1º ano costuma ficar perto do mínimo da faixa (~US$900 líquidos). Líquido no ponto médio (US$3.000 bruto/mês): imposto de autônomo 15,3% sobre 92,35% (~US$424/mês) + federal quase zero após dedução de US$32.200 → ~US$2.550. Exige licença estadual e SSN.",
+        "source_ids": [
+          "s28",
+          "s32",
+          "s33",
+          "s53"
+        ]
+      },
+      {
+        "role": "Analista de e-commerce / marketing digital júnior",
+        "level": "perfil",
+        "gross_month_min": 4200,
+        "gross_month_max": 5500,
+        "net_month": 4260,
+        "currency": "USD",
+        "notes": "Faixa de entrada abaixo da mediana de US$78.760 de market research analysts; exige inglês fluente e visto que permita (H-1B pede bacharelado). Líquido no ponto médio (US$58.200/ano), declaração conjunta, 1 renda: federal ~US$2.624 + FICA US$4.452 → ~US$4.260/mês na Flórida/Texas; ~US$4.150 na Carolina do Norte (3,99%); ~US$4.050 em Massachusetts (5%).",
+        "source_ids": [
+          "s29",
+          "s53"
+        ]
+      }
+    ],
+    "tax_notes": "Imposto federal progressivo (10% até US$24.800 tributável, 12% até US$100.800, casal em declaração conjunta, 2026) após dedução padrão de US$32.200 + Social Security/Medicare (FICA) 7,65% do salário. Imposto estadual: Flórida e Texas não têm; Carolina do Norte 3,99% (dedução de US$25.500 para casal); Massachusetts 5% (isenção de US$8.800 para casal) + pequena contribuição de licença paga (PFML). Exemplo: casal com uma renda de US$35.400/ano (US$17/h) paga ~US$320 de federal + US$2.708 de FICA → líquido ~US$2.700/mês na Flórida. Estudante F-1 e J-1 não residentes fiscais costumam ser isentos de FICA nos primeiros anos; autônomo (corretor) paga 15,3%.",
+    "shortage_lists": "Não há lista de escassez que facilite visto (a antiga 'Schedule A' cobre só enfermeiros e fisioterapeutas). Setores com mais vagas de EB-3: hotelaria, frigoríficos, limpeza, cuidadores e construção."
+  },
+  "purchasing_power": {
+    "car_new": {
+      "model": "Toyota Corolla LE 2026 (sedã a gasolina, preço sugerido + frete de US$1.195)",
+      "price": 24320,
+      "currency": "USD",
+      "source_ids": [
+        "s44"
+      ]
+    },
+    "car_used": {
+      "model": "Toyota Corolla LE 2022 (4 anos, ~60 mil milhas) — KBB Fair Purchase Price nacional",
+      "price": 17050,
+      "currency": "USD",
+      "source_ids": [
+        "s75"
+      ]
+    },
+    "home": {
+      "desc": "Condomínio/townhouse (preço mediano, ~2 quartos) na região de Orlando, out/2026",
+      "city": "Orlando",
+      "price": 289680,
+      "currency": "USD",
+      "source_ids": [
+        "s47"
+      ]
+    },
+    "mortgage": {
+      "down_payment_pct": 5,
+      "rate_pct": 7.21,
+      "max_years": 30,
+      "foreigners": "Com visto temporário, o FHA (entrada 3,5%) está fechado desde 25/05/2025; o financiamento convencional (Fannie/Freddie, entrada a partir de 3-5%, 30 anos) segue possível com SSN, autorização de trabalho e histórico de crédito. Com green card, FHA volta a ser opção. Taxa média 30 anos: 7,21% na semana de 25/11/2026 (15 anos: 6,54%).",
+      "source_ids": [
+        "s46",
+        "s48"
+      ]
+    },
+    "travel": [
+      {
+        "desc": "Visita à família: ida e volta Orlando–Campinas (Azul direto), por pessoa",
+        "cost": 578,
+        "currency": "USD",
+        "source_ids": [
+          "s49"
+        ]
+      },
+      {
+        "desc": "Orlando–Cancún ida e volta por pessoa (sem hotel)",
+        "cost": 415,
+        "currency": "USD",
+        "source_ids": [
+          "s50"
+        ]
+      },
+      {
+        "desc": "Orlando–Roma ida e volta por pessoa (sem hotel)",
+        "cost": 607,
+        "currency": "USD",
+        "source_ids": [
+          "s50"
+        ]
+      }
+    ]
+  },
+  "safety": {
+    "summary": "Os EUA tiveram em 2025 a menor taxa de homicídios já medida pelo FBI (4,1 por 100 mil), cerca de cinco vezes menor que a do Brasil, mas maior que a de Europa, Canadá e Nova Zelândia. A violência é muito concentrada em alguns bairros; furtos de carro e golpes são comuns. Pesquise o bairro (mapas de crime da polícia local) antes de alugar. Armas são legais e comuns, sobretudo na Flórida e no Texas.",
+    "indicators": [
+      {
+        "name": "Homicídios por 100 mil hab. (EUA)",
+        "value": "4,1",
+        "date": "2025",
+        "source_ids": [
+          "s42"
+        ]
+      },
+      {
+        "name": "Queda dos crimes violentos 2024→2025",
+        "value": "-9,3%",
+        "date": "2025",
+        "source_ids": [
+          "s42"
+        ]
+      }
+    ]
+  },
+  "culture": [
+    {
+      "title": "Trabalho",
+      "text": "Contratação e demissão rápidas ('at will'): pode-se perder o emprego sem aviso. Pontualidade e currículo de uma página sem foto. Férias e licenças dependem do empregador (não há mínimo federal); 2 semanas é comum. Gorjeta é parte do salário em restaurantes."
+    },
+    {
+      "title": "Crédito e burocracia",
+      "text": "Tudo gira em torno do SSN e do 'credit score'. Sem histórico, aluguel e carro exigem caução maior. Abra conta, faça um cartão garantido e pague em dia desde o primeiro mês."
+    },
+    {
+      "title": "Carro",
+      "text": "Fora de Boston/NY, o carro é indispensável. Seguro é caro para quem não tem histórico; dirigir sem seguro ou carteira local após 30 dias de residência é infração."
+    },
+    {
+      "title": "Comunidade brasileira",
+      "text": "Orlando, Miami, Pompano Beach, Boston/Framingham e Newark têm igrejas, mercados, contadores e corretores brasileiros. Ajuda muito no começo, mas é também onde mais aparecem golpes de 'conterrâneos' (falsos despachantes, aluguel informal)."
+    },
+    {
+      "title": "Idioma no dia a dia",
+      "text": "Em bairros brasileiros e latinos dá para viver em português/espanhol, mas salário e carreira melhores exigem inglês fluente. Bibliotecas públicas e 'adult schools' oferecem ESL gratuito ou barato."
+    },
+    {
+      "title": "Convívio",
+      "text": "Americanos são cordiais e diretos, valorizam espaço pessoal e combinados por mensagem. Falar alto, chegar sem avisar e atrasar são mal vistos. Política e religião podem ser temas sensíveis."
+    }
+  ],
+  "laws": [
+    {
+      "title": "Status migratório e I-94",
+      "text": "Seu prazo legal é o do I-94 (consulte online), não o do visto. Ficar além do prazo gera banimento de 3 ou 10 anos. Nunca trabalhe sem autorização: arruína qualquer green card futuro.",
+      "source_ids": [
+        "s11"
+      ]
+    },
+    {
+      "title": "Social Security Number (SSN)",
+      "text": "Só quem tem permissão de trabalho recebe SSN; é exigido para trabalhar, licença de corretor na Flórida e crédito. F-2 não recebe SSN.",
+      "source_ids": [
+        "s32",
+        "s12"
+      ]
+    },
+    {
+      "title": "Imposto de renda",
+      "text": "Declaração anual (abril) obrigatória para quem tem renda; residentes fiscais declaram renda mundial, inclusive do Brasil. Dedução padrão 2026: US$32.200 casal.",
+      "source_ids": [
+        "s53"
+      ]
+    },
+    {
+      "title": "Carteira de motorista",
+      "text": "Na Flórida, quem se torna residente tem 30 dias para tirar a carteira local e 10 dias para seguro/registro do carro. A CNH brasileira serve apenas como visitante.",
+      "source_ids": [
+        "s61"
+      ]
+    },
+    {
+      "title": "Mudança de endereço",
+      "text": "Estrangeiros devem informar ao USCIS a mudança de endereço em 10 dias (formulário AR-11 online).",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    {
+      "title": "Saúde",
+      "text": "Não há SUS. Emergência atende sempre, mas cobra depois (contas de milhares de dólares). Tenha seguro desde o primeiro dia.",
+      "source_ids": [
+        "s43"
+      ]
+    },
+    {
+      "title": "Pets",
+      "text": "Vacina antirrábica obrigatória para gatos a partir de 3-4 meses em vários estados (Flórida: 4 meses), com registro no condado em alguns municípios. Prédios cobram taxa e aluguel extra por pet.",
+      "source_ids": [
+        "s24"
+      ]
+    },
+    {
+      "title": "Trabalho de corretor de imóveis",
+      "text": "Exige licença estadual (Flórida: 63 h de curso, prova, digitais, SSN; Texas: 180 h e presença legal) e atuar sob um broker.",
+      "source_ids": [
+        "s32",
+        "s33"
+      ]
+    },
+    {
+      "title": "Consultoria migratória",
+      "text": "Só advogado licenciado em estado americano ou representante credenciado pelo DOJ pode dar orientação jurídica de imigração; 'notários' e despachantes não podem.",
+      "source_ids": [
+        "s51",
+        "s52"
+      ]
+    }
+  ],
+  "health_family": {
+    "health": "Sistema privado. O plano normalmente vem do empregador: em 2026 o prêmio médio familiar é US$28.303/ano, dos quais o trabalhador paga em média US$7.471, além de franquias e coparticipações. Quem não tem plano do emprego compra no Marketplace (ACA) — subsídios dependem do status migratório e da renda.",
+    "parental_leave": "Não há licença-maternidade remunerada federal. A FMLA garante até 12 semanas não remuneradas com emprego protegido (empresa com 50+ funcionários, após 12 meses). Alguns estados (ex.: Massachusetts) têm licença paga estadual; Flórida, Texas e Carolina do Norte não.",
+    "childcare_school": "Escola pública gratuita do jardim (5 anos) ao 12º ano, inclusive para filhos de estrangeiros. Creche é cara: ~US$10-11 mil/ano em Orlando/Houston e ~US$25 mil em Boston (MIT). Filhos nascidos nos EUA são cidadãos americanos, independentemente do visto dos pais (Suprema Corte, 30/06/2026).",
+    "psychology_study": "Quem quer estudar Psicologia pode começar num community college (2 anos de créditos gerais) e transferir para bacharelado (mais 2 anos). Para atuar como psicólogo(a) é preciso doutorado + licença estadual; com mestrado é possível ser conselheiro(a) (LMHC). Como estrangeiro(a) F-1, o custo é alto (US$9,6 mil/ano no community college, ~US$22-30 mil/ano em universidade estadual); com green card paga tarifa de residente após 1 ano no estado.",
+    "source_ids": [
+      "s43",
+      "s67",
+      "s38",
+      "s41",
+      "s54",
+      "s17"
+    ]
+  },
+  "pets": {
+    "summary": "Os EUA são um dos destinos mais fáceis para gatos: o CDC não exige vacina antirrábica nem sorologia para gatos e não há quarentena; o animal só precisa chegar saudável (pode ser inspecionado). As regras rígidas de 2024 valem apenas para cães. Mesmo assim, faça vacina antirrábica (exigida pela Flórida e outros estados e pelas companhias aéreas), microchip e o CVI do Vigiagro para sair do Brasil. O certificado de bicheira (New World screwworm) do USDA exigido para quem vem do Brasil vale só para cães; gatos não precisam, mas devem chegar sem feridas/parasitas. A LATAM só aceita pets com 6+ meses em voos para os EUA.",
+    "quarantine": "Nenhuma para gatos (exceto Havaí e Guam).",
+    "steps": [
+      "Microchip e vacina antirrábica em dia (ao menos 30 dias antes, recomendado)",
+      "Atestado de saúde do veterinário (até 10 dias antes do voo, conforme a cia)",
+      "Pedir o CVI no Vigiagro/MAPA pelo gov.br",
+      "Reservar o espaço do pet com a cia aérea (cabine tem limite de peso; gatos de 5-8 kg provavelmente vão no porão)",
+      "Na chegada: inspeção visual na alfândega; depois, registrar a vacina no condado se exigido"
+    ],
+    "costs": [
+      {
+        "item": "Vacina, atestado e CVI",
+        "min": 300,
+        "max": 900,
+        "currency": "BRL",
+        "source_ids": [
+          "s64",
+          "s24"
+        ]
+      },
+      {
+        "item": "Transporte aéreo (cabine ou porão, por gato)",
+        "min": 200,
+        "max": 700,
+        "currency": "USD",
+        "source_ids": [
+          "s25"
+        ]
+      }
+    ],
+    "source_ids": [
+      "s23",
+      "s24",
+      "s25",
+      "s64",
+      "s74"
+    ]
+  },
+  "consultancies": {
+    "regulation": "Nos EUA, só podem dar orientação jurídica de imigração e representar no USCIS: (1) advogado licenciado e em situação regular na Ordem de algum estado americano; (2) representante credenciado pelo DOJ/EOIR trabalhando numa organização sem fins lucrativos reconhecida. 'Notários públicos', despachantes, 'consultores' e agências de emprego NÃO podem aconselhar sobre vistos. No Brasil, advogados americanos podem atender remotamente; agências brasileiras de 'EB-3' só podem ser intermediárias de recrutamento.",
+    "how_to_verify": [
+      "Peça o nome completo e o número de inscrição do advogado e confira no site da Ordem do estado (ex.: The Florida Bar, Massachusetts BBO)",
+      "Confira a lista de representantes credenciados e organizações reconhecidas do DOJ/EOIR",
+      "Confira a lista de profissionais punidos do DOJ",
+      "No EB-3, exija o nome do empregador, o número do caso PERM (consultável nos dados públicos do DOL) e o recibo do I-140",
+      "Desconfie de quem cobra de você custos do PERM ou do advogado do empregador (proibido por 20 CFR 656.12)"
+    ],
+    "entities": [
+      {
+        "name": "USCIS - Find Legal Services / Avoid Scams",
+        "kind": "orgao-oficial",
+        "url": "https://www.uscis.gov/scams-fraud-and-misconduct/avoid-scams/find-legal-services",
+        "notes": "Como achar representante legítimo."
+      },
+      {
+        "name": "DOJ EOIR - Recognition & Accreditation Program (listas)",
+        "kind": "registro",
+        "url": "https://www.justice.gov/eoir/recognition-and-accreditation-program",
+        "notes": "Representantes credenciados e organizações reconhecidas."
+      },
+      {
+        "name": "American Immigration Lawyers Association (AILA) - busca de advogado",
+        "kind": "associacao",
+        "url": "https://www.ailalawyer.com",
+        "notes": "Associação de advogados de imigração; filiação não garante qualidade."
+      },
+      {
+        "name": "The Florida Bar - verificação de advogados",
+        "kind": "registro",
+        "url": "https://www.floridabar.org/directories/find-mbr/",
+        "notes": "Exemplo de registro estadual."
+      },
+      {
+        "name": "DOL - Foreign Labor Certification (dados públicos de PERM)",
+        "kind": "orgao-oficial",
+        "url": "https://flag.dol.gov",
+        "notes": "Confirme se o empregador já fez PERM."
+      },
+      {
+        "name": "Escritórios com atendimento em português (ex.: AG Immigration, Toledo e Associados)",
+        "kind": "empresa",
+        "url": "https://agimmigration.law",
+        "notes": "Exemplo apenas, não é recomendação; verifique a licença do advogado responsável."
+      }
+    ],
+    "scam_alerts": [
+      "'Vaga garantida' de EB-3 com pagamento de US$ 20-60 mil pelo trabalhador: ilegal o empregador cobrar custos do PERM; muitas vezes a empresa nem existe ou desiste depois",
+      "Sites que 'inscrevem' no DV-2027/2028 ou cobram pela loteria: brasileiros não são elegíveis e a inscrição oficial custa US$1 só no dvprogram.state.gov",
+      "'Notário' ou 'consultor' que preenche formulários e dá conselho jurídico: proibido e comum em comunidades latinas/brasileiras",
+      "Promessa de 'entrar com visto de turista e arrumar o green card lá': trabalhar sem autorização ou mentir na entrevista gera banimento",
+      "Ofertas de 'sponsor' de H-1B pagas pelo candidato e taxas de US$100 mil cobradas do trabalhador"
+    ]
+  },
+  "citizenship": {
+    "years": 5,
+    "requirements": [
+      "5 anos como residente permanente (3 se casado com cidadão americano)",
+      "30 meses de presença física nos últimos 5 anos e 3 meses no estado",
+      "Inglês básico (ler, escrever, falar) e teste cívico de 2025 (12 acertos em 20 perguntas de um banco de 128)",
+      "Bom caráter moral (sem crimes, impostos em dia)",
+      "Taxa N-400: US$760 (papel) ou US$710 (online)",
+      "Juramento de lealdade"
+    ],
+    "dual_allowed": true,
+    "source_ids": [
+      "s20",
+      "s21",
+      "s3",
+      "s22"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "H-1B Cap Season",
+      "url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations/h-1b-cap-season",
+      "publisher": "USCIS",
+      "kind": "oficial",
+      "topic": "H-1B",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Registro US$215; seleção ponderada por nível salarial (OEWS) desde o ano fiscal 2027; alerta sobre a anulação judicial da taxa de US$100 mil."
+    },
+    {
+      "id": "s2",
+      "title": "G-1055, Fee Schedule (alertas)",
+      "url": "https://www.uscis.gov/g-1055",
+      "publisher": "USCIS",
+      "kind": "oficial",
+      "topic": "taxas USCIS",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Alerta: em 08/06/2026 a corte federal de Massachusetts anulou a orientação que cobrava os US$100 mil; 1º Circuito negou suspensão em 24/07/2026; DHS diz que cobrará se a ordem cair. | Revalidação 2026-12-04: G-1055 (calculadora) aberta; tabela completa no PDF s3."
+    },
+    {
+      "id": "s3",
+      "title": "Form G-1055 Fee Schedule (PDF)",
+      "url": "https://www.uscis.gov/sites/default/files/document/forms/g-1055.pdf",
+      "publisher": "USCIS",
+      "kind": "oficial",
+      "topic": "taxas USCIS",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "I-140 US$715 + Asylum Program Fee US$600 (US$300 pequena empresa); I-485 US$1.440 (papel); USCIS Immigrant Fee US$235; I-129 H-1B US$780; N-400 US$760 papel / US$710 online. | Revalidação 2026-12-04: PDF G-1055 edição 26/10/2026: I-140 US$715 papel/665 online + Asylum Program Fee US$600 (US$300 pequeno empregador); I-485 US$1.440/1.390; I-765 US$520/470; N-400 US$760/710 (US$380 reduzida); USCIS Immigrant Fee US$235."
+    },
+    {
+      "id": "s4",
+      "title": "Fees for Visa Services",
+      "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/fees-visa-services.html",
+      "publisher": "U.S. Department of State",
+      "kind": "oficial",
+      "topic": "taxas consulares",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Visto não-imigrante sem petição (B, F, J) US$185; com petição (H, L) US$205; E US$315; visto de imigrante por emprego US$345; DV US$330; inscrição DV US$1. A taxa de integridade de US$250 não aparece na tabela. | Revalidação 2026-12-04: Tabela de taxas consulares: B/F/J US$185; H/L/O/P/Q/R US$205; E US$315; imigrante por emprego US$345. Taxa de integridade de US$250 (lei 119-21) ainda NÃO consta da tabela em nov/2026."
+    },
+    {
+      "id": "s5",
+      "title": "Visa Bulletin for December 2026",
+      "url": "https://travel.state.gov/content/dam/visas/Bulletins/visabulletin_December2026_vF.pdf",
+      "publisher": "U.S. Department of State",
+      "kind": "oficial",
+      "topic": "fila green card",
+      "checked_at": "2026-12-04",
+      "verification": "corrigido",
+      "notes": "Final Action Date EB-3 Other Workers (resto do mundo, inclui Brasil): 01JUN22; EB-3 skilled: 15JUN24; EB-2: 01APR25. | Revalidação 2026-12-04: URL antiga (https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-december-2026.html) dá 404; trocada pelo PDF oficial do Visa Bulletin de dez/2026. EB-3 Other Workers \"All Chargeability\" (Brasil): Final Action 01JUN22, Dates for Filing 01JUL22 (iguais a nov/2026; out/2026 era 01JAN22). Boletim de jan/2027 ainda não publicado em 04/12/2026 (sai em meados de dez). DOS avisa que pode haver retrocesso."
+    },
+    {
+      "id": "s6",
+      "title": "Immigrant Visa Processing Updates for Nationalities at High Risk of Public Benefits Reliance",
+      "url": "https://travel.state.gov/en/newsroom/visas/2026/immigrant-visa-processing-updates-for-nationalities-at-high-risk-of-public-benefits-usage.html",
+      "publisher": "U.S. Department of State",
+      "kind": "oficial",
+      "topic": "pausa vistos de imigrante",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Pausa de 21/01/2026 para 75 países (inclui Brasil) deixou de valer em 21/08/2026 por ordem judicial (CLINIC v. Rubio); governo recorre. | Revalidação 2026-12-04: Página oficial confirma: pausa de 21/01/2026 para 75 países deixou de valer em 21/08/2026 (CLINIC v. Rubio)."
+    },
+    {
+      "id": "s7",
+      "title": "FLAG Processing Times",
+      "url": "https://flag.dol.gov/processingtimes",
+      "publisher": "U.S. Department of Labor",
+      "kind": "oficial",
+      "topic": "PERM",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Dados de 31/10/2026: PERM em análise média de 300 dias (30 dias), 315 (90 dias), 360 (180 dias); prevailing wage PERM processando pedidos de agosto/2026."
+    },
+    {
+      "id": "s8",
+      "title": "20 CFR 656.12 Improper commerce and payment",
+      "url": "https://www.ecfr.gov/current/title-20/chapter-V/part-656/subpart-B/section-656.12",
+      "publisher": "eCFR",
+      "kind": "oficial",
+      "topic": "PERM / golpes",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Empregador não pode receber pagamento do trabalhador por nenhum custo da certificação trabalhista (inclusive advogado do empregador)."
+    },
+    {
+      "id": "s9",
+      "title": "DV 2026 - Selected Entrants",
+      "url": "https://travel.state.gov/content/travel/en/us-visas/immigrate/diversity-visa-program-entry/dv-2026-selected-entrants.html",
+      "publisher": "U.S. Department of State",
+      "kind": "oficial",
+      "topic": "DV Lottery",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Texto lido no resultado de busca oficial: naturais do Brasil não eram elegíveis no DV-2026 (nem no DV-2025). | Revalidação 2026-12-04: Página oficial DV-2026 Selected Entrants: \"Natives of the following countries were not eligible to participate in DV-2026: Bangladesh, Brazil, ...\". Lista do DV-2027/2028 não publicada."
+    },
+    {
+      "id": "s10",
+      "title": "2027 Diversity Visa Lottery Remains on Hold After Ninth Circuit Stay",
+      "url": "https://www.ogletree.com/insights-resources/blog-posts/2027-diversity-visa-lottery-remains-on-hold-after-ninth-circuit-stays-injunction/",
+      "publisher": "Ogletree",
+      "kind": "secundaria",
+      "topic": "DV Lottery",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "Inscrição do DV-2027 nunca abriu; 29/10/2026 o 9º Circuito suspendeu ordem que mandava abrir. Nenhuma lista DV-2027/2028 publicada. | Revalidação 2026-12-04: Página da Ogletree dá 404; fato confirmado pela decisão oficial do 9º Circuito (s69)."
+    },
+    {
+      "id": "s11",
+      "title": "Interview Waiver Update September 18, 2025",
+      "url": "https://travel.state.gov/en/newsroom/visas/2025/interview-waiver-update-sept-18-2025.html",
+      "publisher": "U.S. Department of State",
+      "kind": "oficial",
+      "topic": "entrevista",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Desde 01/10/2025 quase todos os pedidos de visto não-imigrante exigem entrevista presencial; pedir no país de nacionalidade/residência. | Revalidação 2026-12-04: Aberta: a partir de 01/10/2025 quase todos os pedidos de visto não-imigrante exigem entrevista presencial; dispensa só para renovações B1/B2 e H-2A em até 12 meses etc."
+    },
+    {
+      "id": "s12",
+      "title": "8 CFR 214.2",
+      "url": "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-214/subpart-A/section-214.2",
+      "publisher": "eCFR",
+      "kind": "oficial",
+      "topic": "F-2 / H-1B",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "(f)(15)(i): cônjuge F-2 não pode trabalhar; pode estudar só meio período. (h)(4)(iii)(D)(5): regra 3 anos de experiência = 1 ano de faculdade. Lido em trecho do resultado de busca. | Revalidação 2026-12-04: eCFR aberto: (f)(15)(i) \"The F-2 spouse ... may not accept employment\"; F-2 só estudo em meio período; (h)(4)(iii)(D)(5) 3 anos de experiência por ano de faculdade faltante."
+    },
+    {
+      "id": "s13",
+      "title": "Optional Practical Training (OPT) for F-1 Students",
+      "url": "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students",
+      "publisher": "USCIS",
+      "kind": "oficial",
+      "topic": "OPT",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Até 12 meses de OPT por nível de estudo; 20 h/semana durante as aulas no pré-conclusão. | Revalidação 2026-12-04: Página USCIS aberta: até 12 meses de OPT por nível; pré-conclusão 20 h/semana em período letivo."
+    },
+    {
+      "id": "s14",
+      "title": "Optional Practical Training Fees (proposta, 91 FR 64566/64577)",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-08/html/2026-20660.htm",
+      "publisher": "Federal Register",
+      "kind": "oficial",
+      "topic": "OPT",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Proposta de 08/10/2026: escola pagaria US$70.000 antes do OPT inicial e US$30.000 no subsequente. Não está em vigor. | Revalidação 2026-12-04: Federal Register 08/10/2026 aberto: proposta de US$70.000 por recomendação inicial de OPT e US$30.000 subsequente (paga pela instituição). Ainda proposta."
+    },
+    {
+      "id": "s15",
+      "title": "Duration of Status Survives",
+      "url": "https://www.thompsoncoburn.com/insights/duration-of-status-survives-what-the-courts-rejection-of-dhs-fixed-admission-rule-means-for-campuses-and-employers",
+      "publisher": "Thompson Coburn",
+      "kind": "secundaria",
+      "topic": "F-1",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Regra que acabaria com 'duration of status' (prazo fixo de 4 anos) foi anulada em 16/11/2026; nunca entrou em vigor. | Revalidação 2026-12-04: Aberto: regra de prazo fixo para F/J anulada em 16/11/2026 (D. Mass.), nunca entrou em vigor; recurso esperado."
+    },
+    {
+      "id": "s16",
+      "title": "I-901 SEVIS Fee",
+      "url": "https://www.ice.gov/sevis/i901",
+      "publisher": "ICE",
+      "kind": "oficial",
+      "topic": "SEVIS",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "F-1 US$350; J-1 US$220; dependentes isentos. | Revalidação 2026-12-04: ICE: I-901 F/M US$350; J US$220; categorias J subsidiadas (au pair etc.) US$35."
+    },
+    {
+      "id": "s17",
+      "title": "International Tuition Costs and Fees",
+      "url": "https://international.valenciacollege.edu/tuition.php",
+      "publisher": "Valencia College",
+      "kind": "oficial",
+      "topic": "F-1 custo",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "2026-27: US$390,96/crédito; associado: mensalidade e taxas US$9.576/ano, custo de vida US$15.221, seguro obrigatório US$1.450; livros US$2.149. | Revalidação 2026-12-04: Valencia 2026-27 (associado): mensalidade US$9.576, custo de vida US$15.221, seguro obrigatório US$1.450, livros US$2.149/ano; total US$26.247."
+    },
+    {
+      "id": "s18",
+      "title": "L-1A Intracompany Transferee Executive or Manager",
+      "url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/l-1a-intracompany-transferee-executive-or-manager",
+      "publisher": "USCIS",
+      "kind": "oficial",
+      "topic": "L-1",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Exige 1 ano contínuo, nos 3 anteriores, trabalhando no exterior para empresa qualificada (matriz/filial/afiliada)."
+    },
+    {
+      "id": "s19",
+      "title": "Treaty Countries",
+      "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/treaty.html",
+      "publisher": "U.S. Department of State",
+      "kind": "oficial",
+      "topic": "E-2",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Brasil não está na lista de países com tratado E-1/E-2 (Argentina, Bolívia, Itália e Portugal estão)."
+    },
+    {
+      "id": "s20",
+      "title": "I am a Lawful Permanent Resident of 5 Years",
+      "url": "https://www.uscis.gov/citizenship/learn-about-citizenship/citizenship-and-naturalization/i-am-a-lawful-permanent-resident-of-5-years",
+      "publisher": "USCIS",
+      "kind": "oficial",
+      "topic": "cidadania",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "5 anos de green card, 30 meses de presença física, 3 meses no estado, inglês básico, teste cívico, bom caráter. | Revalidação 2026-12-04: Aberta: 5 anos de residente permanente, 30 meses de presença física, 3 meses no estado/distrito, 18+ anos."
+    },
+    {
+      "id": "s21",
+      "title": "2025 Civics Test",
+      "url": "https://www.uscis.gov/citizenship-resource-center/naturalization-test-and-study-resources/2025-civics-test",
+      "publisher": "USCIS",
+      "kind": "oficial",
+      "topic": "cidadania",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Para N-400 a partir de 20/10/2025: 20 perguntas orais de um banco de 128; precisa acertar 12. | Revalidação 2026-12-04: Aberta: teste cívico 2025 (N-400 a partir de 20/10/2025): 20 perguntas orais de 128; aprova com 12 acertos, reprova com 9 erros."
+    },
+    {
+      "id": "s22",
+      "title": "Emenda Constitucional nº 131/2023",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc131.htm",
+      "publisher": "Planalto",
+      "kind": "oficial",
+      "topic": "dupla cidadania",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Brasileiro não perde a nacionalidade ao adquirir outra; só por pedido expresso."
+    },
+    {
+      "id": "s23",
+      "title": "Bringing an Animal into the U.S.",
+      "url": "https://www.cdc.gov/importation/bringing-an-animal-into-the-us/index.html",
+      "publisher": "CDC",
+      "kind": "oficial",
+      "topic": "gatos",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Gatos: CDC não exige prova de vacina antirrábica; precisam chegar saudáveis; sujeitos a inspeção. Regras rígidas de 2024 valem só para cães. | Revalidação 2026-12-04: Página CDC aberta: gatos não precisam de comprovante de vacina antirrábica; devem chegar saudáveis, sujeitos a inspeção; CDC não exige atestado de saúde geral (estado/cia aérea podem exigir); Havaí e Guam têm quarentena."
+    },
+    {
+      "id": "s24",
+      "title": "Dog and Cat Movement Requirements",
+      "url": "https://www.fdacs.gov/Consumer-Resources/Animals/Animal-Movement/Dog-and-Cat-Movement-Requirements",
+      "publisher": "Florida Department of Agriculture and Consumer Services",
+      "kind": "oficial",
+      "topic": "gatos",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Na Flórida, cães e gatos com 4+ meses precisam de vacina antirrábica em dia; pet com o dono dispensa certificado interestadual. | Revalidação 2026-12-04: FDACS aberto: na Flórida todos os cães e gatos com 4+ meses precisam de vacina antirrábica aprovada pelo USDA; pet privado viajando com o dono dispensa o certificado interestadual."
+    },
+    {
+      "id": "s25",
+      "title": "LATAM - Animais de estimação: viagem de avião",
+      "url": "https://www.latamairlines.com/us/pt/central-ajuda/perguntas/animais-estimacao/transporte/viagem-aviao",
+      "publisher": "LATAM Airlines",
+      "kind": "secundaria",
+      "topic": "gatos",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "Porão em avião de dois corredores até 45 kg (pet+caixa). Cabine: limites e valores a confirmar na compra (fontes de terceiros citam 7 kg e US$200-250 por trecho). | Revalidação 2026-12-04: Página LATAM aberta: transporte só em voos operados pela LATAM; para EUA idade mínima do pet 6 meses; cabine ou porão conforme peso/tamanho. Valores (US$200-700) e limite de peso não aparecem nesta página."
+    },
+    {
+      "id": "s26",
+      "title": "State Minimum Wage Laws",
+      "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+      "publisher": "U.S. Department of Labor",
+      "kind": "oficial",
+      "topic": "salário mínimo",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Atualizado 05/11/2026: federal US$7,25; Flórida US$15,00; Texas e Carolina do Norte US$7,25; Massachusetts US$15,00."
+    },
+    {
+      "id": "s27",
+      "title": "The Employment Situation - October 2026",
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "kind": "oficial",
+      "topic": "desemprego",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Desemprego 4,1% em outubro/2026; ganho médio por hora US$38,00."
+    },
+    {
+      "id": "s28",
+      "title": "Real Estate Brokers and Sales Agents (OOH)",
+      "url": "https://www.bls.gov/ooh/sales/real-estate-brokers-and-sales-agents.htm",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "kind": "oficial",
+      "topic": "salários",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Mediana corretor (sales agent) US$52.830/ano em maio/2025; todo estado exige licença."
+    },
+    {
+      "id": "s29",
+      "title": "Market Research Analysts (OOH)",
+      "url": "https://www.bls.gov/ooh/business-and-financial/market-research-analysts.htm",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "kind": "oficial",
+      "topic": "salários",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Mediana US$78.760/ano (maio/2025); entrada típica: bacharelado."
+    },
+    {
+      "id": "s30",
+      "title": "Retail Sales Workers (OOH)",
+      "url": "https://www.bls.gov/ooh/sales/retail-sales-workers.htm",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "kind": "oficial",
+      "topic": "salários",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Vendedor de varejo: mediana US$17,03/h (maio/2025)."
+    },
+    {
+      "id": "s31",
+      "title": "Janitors and Building Cleaners (OOH)",
+      "url": "https://www.bls.gov/ooh/building-and-grounds-cleaning/janitors-and-building-cleaners.htm",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "kind": "oficial",
+      "topic": "salários",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Mediana US$17,71/h (maio/2025); ocupação típica de EB-3 'other workers'."
+    },
+    {
+      "id": "s32",
+      "title": "DBPR RE 1 Sales Associate Application",
+      "url": "https://www2.myfloridalicense.com/re/documents/DBPR_RE_1_Sales_Associate_Application.pdf",
+      "publisher": "Florida DBPR",
+      "kind": "oficial",
+      "topic": "corretor de imóveis",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Requisitos: 18 anos, ensino médio, número de Social Security, curso de 63 h e prova estadual. | Revalidação 2026-12-04: PDF DBPR aberto: 18 anos, ensino médio, Social Security obrigatório, curso de 63 h e prova estadual."
+    },
+    {
+      "id": "s33",
+      "title": "Become a Real Estate Sales Agent",
+      "url": "https://www.trec.texas.gov/become-licensed/sales-agent",
+      "publisher": "Texas Real Estate Commission",
+      "kind": "oficial",
+      "topic": "corretor de imóveis",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Texas: 180 horas de cursos; ser cidadão ou estrangeiro legalmente admitido; digitais. | Revalidação 2026-12-04: Aberta: TREC exige 180 horas de cursos, 18 anos, ser cidadão ou \"lawfully admitted alien\", patrocínio de corretor (broker)."
+    },
+    {
+      "id": "s34",
+      "title": "FY2027 FMR - Orlando-Kissimmee-Sanford, FL MSA",
+      "url": "https://www.huduser.gov/datasets/fmr/fmr2027/summary?year=2027&reporttype=hmfa&hmfa=METRO36740M36740&sa_override=1",
+      "publisher": "HUD",
+      "kind": "oficial",
+      "topic": "aluguel",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "FMR FY2027: 1 quarto US$1.726; 2 quartos US$1.959 (aluguel bruto com utilidades essenciais, percentil 40)."
+    },
+    {
+      "id": "s35",
+      "title": "FY2027 FMR - Houston-The Woodlands-Sugar Land",
+      "url": "https://www.huduser.gov/datasets/fmr/fmr2027/summary?year=2027&reporttype=county&counties=4820199999",
+      "publisher": "HUD",
+      "kind": "oficial",
+      "topic": "aluguel",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "FMR FY2027: 1 quarto US$1.261; 2 quartos US$1.497 (lido no trecho do resultado de busca da página oficial). | Revalidação 2026-12-04: Página HUD aberta: Houston FY2027 1 quarto US$1.261; 2 quartos US$1.497."
+    },
+    {
+      "id": "s36",
+      "title": "FY2027 FMR - Charlotte-Concord-Gastonia",
+      "url": "https://www.huduser.gov/datasets/fmr/fmr2027/summary?year=2027&reporttype=hmfa&hmfa=METRO16740M16740&sa_override=1",
+      "publisher": "HUD",
+      "kind": "oficial",
+      "topic": "aluguel",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "FMR FY2027: 1 quarto US$1.640; 2 quartos US$1.785."
+    },
+    {
+      "id": "s37",
+      "title": "FY2027 FMR - Boston-Cambridge-Quincy",
+      "url": "https://www.huduser.gov/datasets/fmr/fmr2027/summary?year=2027&reporttype=hmfa&hmfa=METRO14460MM1120",
+      "publisher": "HUD",
+      "kind": "oficial",
+      "topic": "aluguel",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "FMR FY2027: 1 quarto US$2.518; 2 quartos US$3.008."
+    },
+    {
+      "id": "s38",
+      "title": "Living Wage Calculator - Orlando",
+      "url": "https://livingwage.mit.edu/metros/36740",
+      "publisher": "MIT",
+      "kind": "secundaria",
+      "topic": "custo de vida",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "2 adultos sem filhos: comida 8.269, saúde 6.862, transporte 10.231, cívico 4.360, internet/celular 2.171, outros 7.395 (US$/ano)."
+    },
+    {
+      "id": "s39",
+      "title": "Living Wage Calculator - Houston",
+      "url": "https://livingwage.mit.edu/metros/26420",
+      "publisher": "MIT",
+      "kind": "secundaria",
+      "topic": "custo de vida",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "2 adultos: 7.142 + 7.866 + 10.249 + 4.360 + 2.225 + 7.395 US$/ano sem moradia."
+    },
+    {
+      "id": "s40",
+      "title": "Living Wage Calculator - Charlotte",
+      "url": "https://livingwage.mit.edu/metros/16740",
+      "publisher": "MIT",
+      "kind": "secundaria",
+      "topic": "custo de vida",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "2 adultos: 8.209 + 8.347 + 10.294 + 4.360 + 2.088 + 7.395 US$/ano sem moradia."
+    },
+    {
+      "id": "s41",
+      "title": "Living Wage Calculator - Boston",
+      "url": "https://livingwage.mit.edu/metros/14460",
+      "publisher": "MIT",
+      "kind": "secundaria",
+      "topic": "custo de vida",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "2 adultos: 9.197 + 7.445 + 9.450 + 5.834 + 2.774 + 8.573 US$/ano sem moradia; creche 1 filho US$24.957/ano."
+    },
+    {
+      "id": "s42",
+      "title": "FBI Releases 2025 Reported Crimes in the Nation Statistics",
+      "url": "https://www.fbi.gov/news/press-releases/fbi-releases-2025-reported-crimes-in-the-nation-statistics",
+      "publisher": "FBI",
+      "kind": "oficial",
+      "topic": "segurança",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "2025: homicídios 4,1 por 100 mil (menor da série); crimes violentos -9,3%; taxa ~327,6/100 mil (via Axios). | Revalidação 2026-12-04: Aberta: homicídios 4,1/100 mil em 2025 (empatado com 1955-56 como o menor); crimes violentos -9,3% de 2024 para 2025."
+    },
+    {
+      "id": "s43",
+      "title": "2026 Employer Health Benefits Survey",
+      "url": "https://www.kff.org/health-costs/2026-employer-health-benefits-survey",
+      "publisher": "KFF",
+      "kind": "secundaria",
+      "topic": "saúde",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Prêmio médio anual 2026: individual US$9.804 (trabalhador paga US$1.672); família US$28.303 (trabalhador paga US$7.471). | Revalidação 2026-12-04: Aberta: prêmio médio 2026 US$9.804 individual e US$28.303 família; trabalhador paga em média US$1.672 e US$7.471."
+    },
+    {
+      "id": "s44",
+      "title": "How Much Is the 2026 Toyota Corolla? Pricing by Trim",
+      "url": "https://www.longotoyota.com/blog/how-much-is-the-2026-toyota-corolla-pricing-by-trim",
+      "publisher": "Longo Toyota (concessionária)",
+      "kind": "secundaria",
+      "topic": "carro",
+      "checked_at": "2026-12-04",
+      "verification": "corrigido",
+      "notes": "Corolla LE 2026 a partir de US$23.125 + entrega US$1.295. | Revalidação 2026-12-04: URL antiga (toyota.com/corolla-vs-civic) não confirmou; toyota.com já mostra o modelo 2027. Várias concessionárias Toyota (Longo, Stamford, Glendale) confirmam MSRP do Corolla LE 2026 = US$23.125 + frete de destino US$1.195 (não US$1.295). car_new antes US$23.125, corrigido para US$24.320 (preço de etiqueta com frete; Edmunds sugere ~US$23.346 negociado)."
+    },
+    {
+      "id": "s45",
+      "title": "Used-Vehicle Sales and Inventory, October 2026",
+      "url": "https://www.coxautoinc.com/insights/used-vehicle-inventory-october-2026",
+      "publisher": "Cox Automotive",
+      "kind": "secundaria",
+      "topic": "carro",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "Preço médio anunciado de usado US$27.133 em outubro/2026. | Revalidação 2026-12-04: Não reaberta. O valor de US$27.133 é a média de TODOS os usados anunciados (inclusive SUVs/picapes grandes), por isso ficava acima do Corolla 0 km — erro de comparação. car_used agora usa o Corolla LE 2022 do KBB (s75). Mantida só como contexto do item de chegada."
+    },
+    {
+      "id": "s46",
+      "title": "Primary Mortgage Market Survey",
+      "url": "https://www.freddiemac.com/pmms",
+      "publisher": "Freddie Mac",
+      "kind": "secundaria",
+      "topic": "financiamento",
+      "checked_at": "2026-12-04",
+      "verification": "corrigido",
+      "notes": "03/12/2026: 30 anos fixo 7,21%; 15 anos 6,50%. | Revalidação 2026-12-04: Aberta: 7,21% (30 anos) e 6,54% (15 anos) referem-se à semana de 25/11/2026, não 03/12/2026; 15 anos era 6,50% no texto antigo."
+    },
+    {
+      "id": "s47",
+      "title": "Orlando Housing Market Update: October 2026",
+      "url": "https://lovelandreport.com/real-estate-blog/orlando-housing-market-update-october-2026",
+      "publisher": "Loveland Properties (dados ORRA)",
+      "kind": "secundaria",
+      "topic": "imóvel",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Mediana Orlando out/2026: US$398.719; casa US$436.289; condomínio/townhouse US$289.680. | Revalidação 2026-12-04: Aberta: mediana Orlando out/2026 US$398.719; casa US$436.289; condomínio/townhouse US$289.680 (dados da Orlando Regional REALTOR Association)."
+    },
+    {
+      "id": "s48",
+      "title": "Permanent vs Non-Permanent Resident Alien Mortgage Options",
+      "url": "https://mymortgageinsider.com/mortgage-for-permanent-non-permanent-resident-alien-non-citizen-green-card-work-visa-7634",
+      "publisher": "Mortgage Insider",
+      "kind": "secundaria",
+      "topic": "financiamento",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Desde 25/05/2025 (HUD Mortgagee Letter 2025-09) FHA só para cidadãos e residentes permanentes; convencional (Fannie/Freddie) segue aberto a não-permanentes com SSN e autorização de trabalho. | Revalidação 2026-12-04: Aberta: FHA limitado a cidadãos e residentes permanentes desde 25/05/2025 (HUD ML 2025-09); convencional Fannie/Freddie aberto a não-permanentes com SSN."
+    },
+    {
+      "id": "s49",
+      "title": "Cheap flights Orlando to Sao Paulo Viracopos",
+      "url": "https://www.kayak.com/flight-routes/Orlando-MCO/Sao-Paulo-Viracopos-VCP",
+      "publisher": "KAYAK",
+      "kind": "secundaria",
+      "topic": "passagens",
+      "checked_at": "2026-12-04",
+      "verification": "corrigido",
+      "notes": "Menor preço recente: US$265 só ida, US$578 ida e volta; Azul tem voo direto (melhor ida e volta US$434). | Revalidação 2026-12-04: Aberta em 04/12/2026: menor tarifa anunciada MCO-VCP US$325 (antes US$265 só ida). Preço dinâmico; ida e volta US$578 não reconfirmado."
+    },
+    {
+      "id": "s50",
+      "title": "Cheap flights from Orlando (MCO)",
+      "url": "https://www.kayak.com/flight-routes/Orlando-MCO/Worldwide-000",
+      "publisher": "KAYAK",
+      "kind": "secundaria",
+      "topic": "viagens",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Exemplos: Orlando-Cancún ida e volta ~US$412-417; Orlando-Roma ~US$607. | Revalidação 2026-12-04: Aberta (preços dinâmicos, 04/12/2026): Orlando-Cancún ida e volta US$416-462; Orlando-Roma só ida a partir de ~US$313 (ida e volta ~US$600 plausível)."
+    },
+    {
+      "id": "s51",
+      "title": "Find Legal Services",
+      "url": "https://www.uscis.gov/scams-fraud-and-misconduct/avoid-scams/find-legal-services",
+      "publisher": "USCIS",
+      "kind": "oficial",
+      "topic": "consultorias",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Só advogado licenciado em estado dos EUA ou representante credenciado pelo DOJ (em organização reconhecida) pode representar; links para verificar."
+    },
+    {
+      "id": "s52",
+      "title": "Recognition & Accreditation Program",
+      "url": "https://www.justice.gov/eoir/recognition-and-accreditation-program",
+      "publisher": "DOJ EOIR",
+      "kind": "oficial",
+      "topic": "consultorias",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Representantes credenciados só atuam por organizações sem fins lucrativos reconhecidas; listas oficiais."
+    },
+    {
+      "id": "s53",
+      "title": "IRS releases tax inflation adjustments for tax year 2026",
+      "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+      "publisher": "IRS",
+      "kind": "oficial",
+      "topic": "impostos",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Dedução padrão 2026: US$32.200 casal (declaração conjunta), US$16.100 individual. | Revalidação 2026-12-04: Página IRS aberta: dedução padrão 2026 casal conjunto US$32.200; 10% até US$24.800 (conjunto), 12% até US$100.800."
+    },
+    {
+      "id": "s54",
+      "title": "Trump v. Barbara: Supreme Court Holds Birthright Citizenship EO 14160 Unconstitutional",
+      "url": "https://www.congress.gov/crs-product/LSB11468",
+      "publisher": "Congressional Research Service",
+      "kind": "oficial",
+      "topic": "família",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "30/06/2026: Suprema Corte manteve cidadania por nascimento para filhos de pais com visto temporário. | Revalidação 2026-12-04: Aberta: Trump v. Barbara (30/06/2026) — Suprema Corte manteve cidadania por nascimento inclusive para filhos de pais com status temporário ou irregular."
+    },
+    {
+      "id": "s55",
+      "title": "Latest on Public Charge",
+      "url": "https://www.ilrc.org/public-charge/latest",
+      "publisher": "ILRC",
+      "kind": "secundaria",
+      "topic": "green card",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Nova política de 'public charge' para I-485 protocolados a partir de 18/09/2026; pausa dos 75 países anulada em 21/08/2026 (governo recorre). | Revalidação 2026-12-04: Aberta (atualizada 20/11/2026): nova política de public charge vale para I-485 protocolados a partir de 18/09/2026; considera mais benefícios (Medicaid, food stamps, moradia), inclusive de familiares."
+    },
+    {
+      "id": "s56",
+      "title": "Instructions for Form I-765",
+      "url": "https://www.uscis.gov/sites/default/files/document/forms/i-765instr.pdf",
+      "publisher": "USCIS",
+      "kind": "oficial",
+      "topic": "J-2",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Categoria (c)(5): cônjuge J-2 pode pedir autorização de trabalho. | Revalidação 2026-12-04: Instruções do I-765 (ed. 21/08/2025) abertas: categoria (c)(5) J-2; a renda não pode sustentar o J-1."
+    },
+    {
+      "id": "s57",
+      "title": "Executive Order 14431 (H-1B program integrity)",
+      "url": "https://www.presidency.ucsb.edu/documents/executive-order-14431-enhancing-program-integrity-and-interagency-coordination-the",
+      "publisher": "The American Presidency Project",
+      "kind": "secundaria",
+      "topic": "H-1B",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "18/09/2026: agências devem considerar demissões do empregador e diplomas questionáveis ('diploma mills') ao analisar H-1B. | Revalidação 2026-12-04: Texto da EO 14431 aberto: agências devem considerar demissões do empregador e diplomas de \"diploma mills\"."
+    },
+    {
+      "id": "s58",
+      "title": "DHS Proposes $103,265 Fee for H-1B Cap-Subject Petitions",
+      "url": "https://news.clinchlaw.com/en/article/dhs-proposes-unprecedented-103265-fee-for-h-1b-cap-subject-petitions-potentially-mt7wi3mu",
+      "publisher": "Clinch Law",
+      "kind": "secundaria",
+      "topic": "H-1B",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Proposta publicada em 25/08/2026 (FR 2026-17324): US$103.265 por petição H-1B do sorteio; ainda não é regra final. | Revalidação 2026-12-04: Aberto: proposta de US$103.265 (FR 2026-17324, 25/08/2026), comentários encerrados 24/09/2026, sem regra final."
+    },
+    {
+      "id": "s59",
+      "title": "Visa Integrity Fee 2026",
+      "url": "https://www.lawfirm4immigrants.com/immigration-resources/visa-integrity-fee-2026",
+      "publisher": "Herman Legal Group",
+      "kind": "secundaria",
+      "topic": "taxas consulares",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Lei de 04/07/2025 criou taxa de ≥US$250 por visto não-imigrante emitido; até nov/2026 sem data de cobrança no Federal Register (cobrança relatada como irregular por consulado). | Revalidação 2026-12-04: Confirmado por várias fontes (nov/2026): taxa de integridade de visto (8 U.S.C. 1806, mín. US$250, reajustável) foi criada pela lei de jul/2025 mas ainda não é cobrada; não está na tabela do Departamento de Estado. Mantido como faixa 0-250."
+    },
+    {
+      "id": "s60",
+      "title": "725 mil ou 2 milhões? Afinal, quantos brasileiros vivem nos EUA?",
+      "url": "https://acontece.com/725-mil-ou-2-milhoes-afinal-quantos-brasileiros-vivem-nos-eua",
+      "publisher": "Acontece",
+      "kind": "secundaria",
+      "topic": "comunidade",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Itamaraty: ~400 mil na jurisdição de Miami, ~190 mil Orlando, ~420 mil Boston; Census conta bem menos. | Revalidação 2026-12-04: Aberta: Itamaraty estima ~400 mil na jurisdição de Miami, ~190 mil Orlando, ~420 mil Boston."
+    },
+    {
+      "id": "s61",
+      "title": "New Resident - Welcome to Florida",
+      "url": "https://www.flhsmv.gov/new-resident",
+      "publisher": "FLHSMV",
+      "kind": "oficial",
+      "topic": "CNH",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Novo residente precisa de carteira da Flórida em 30 dias; seguro e registro do carro em 10 dias. | Revalidação 2026-12-04: Aberta: carteira da Flórida em 30 dias; seguro e registro do carro em 10 dias; carteira Classe E US$48 + ~US$6,25 de serviço."
+    },
+    {
+      "id": "s62",
+      "title": "US Travel Ban 2026: Proclamation 10998",
+      "url": "https://www.lawfirm4immigrants.com/trump-issues-expanded-travel-ban-effective-january-1-2026",
+      "publisher": "Herman Legal Group",
+      "kind": "secundaria",
+      "topic": "restrições",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Lista de 39 países em vigor desde 01/01/2026; Brasil não está na lista. | Revalidação 2026-12-04: Aberta: Proclamação 10998 (efetiva 01/01/2026) com 39 países (19 total, 20 parcial); Brasil não consta."
+    },
+    {
+      "id": "s63",
+      "title": "EB-3 vira isca para golpes",
+      "url": "https://toledoeassociados.com.br/eb-3-vira-isca-para-golpes-e-expoe-fragilidades-de-brasileiros-que-buscam-green-card-por-emprego",
+      "publisher": "Toledo e Associados",
+      "kind": "secundaria",
+      "topic": "golpes",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Alertas sobre agências que vendem 'vaga garantida' de EB-3. | Revalidação 2026-12-04: Aberta: alerta sobre \"vaga garantida\" de EB-3; comprar a vaga para fins migratórios pode levar à negativa e a sanções."
+    },
+    {
+      "id": "s64",
+      "title": "Certificado Veterinário Internacional (CVI)",
+      "url": "https://www.gov.br/pt-br/servicos/habilitar-medico-veterinario-para-emissao-de-certificado-veterinario-internacional",
+      "publisher": "gov.br / MAPA",
+      "kind": "oficial",
+      "topic": "gatos",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "No Brasil o documento de saída de cães e gatos é o CVI emitido pelo Vigiagro (MAPA). | Revalidação 2026-12-04: Aberta (gov.br/MAPA): documento de saída de cães e gatos é o CVI, expedido por auditores do Vigiagro."
+    },
+    {
+      "id": "s65",
+      "title": "$100,000 H-1B Fee: Court Status and Who Pays",
+      "url": "https://usvisa.com/pages/h-1b-100000-fee",
+      "publisher": "usvisa.com",
+      "kind": "secundaria",
+      "topic": "H-1B",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Proclamação 11069 (18/09/2026) estendeu a taxa até 21/09/2027; corte da Califórnia bloqueou em 30/09/2026; recurso no DC pendente; não está sendo cobrada. | Revalidação 2026-12-04: Aberto: taxa de US$100 mil não cobrada desde 08/06/2026 (D. Mass., California v. Mullin; 1º Circuito negou suspensão em 24/07/2026) e de novo em 30/09/2026 (N.D. Cal., Global Nurse Force v. Trump, cobre a prorrogação da Proclamação 11069 até 21/09/2027); governo recorreu ao 9º Circuito em 09/10/2026."
+    },
+    {
+      "id": "s66",
+      "title": "Passaporte comum - taxa",
+      "url": "https://www.gov.br/pf/pt-br/assuntos/passaporte",
+      "publisher": "Polícia Federal",
+      "kind": "oficial",
+      "topic": "passaporte",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Valor de R$257,25 usado nos demais países do projeto; não reaberto nesta pesquisa. | Revalidação 2026-12-04: Página PF aberta: taxa comum do passaporte R$ 257,25."
+    },
+    {
+      "id": "s67",
+      "title": "Family and Medical Leave Act",
+      "url": "https://www.dol.gov/agencies/whd/fmla",
+      "publisher": "U.S. Department of Labor",
+      "kind": "oficial",
+      "topic": "família",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Até 12 semanas de licença não remunerada com proteção do emprego (empregador com 50+ funcionários, após 12 meses). | Revalidação 2026-12-04: Aberta: até 12 semanas de licença não remunerada com emprego protegido."
+    },
+    {
+      "id": "s68",
+      "title": "When to File Your Adjustment of Status Application – December 2026",
+      "url": "https://www.uscis.gov/green-card/green-card-processes-and-procedures/visa-availability-priority-dates/when-to-file-your-adjustment-of-status-application-for-family-sponsored-or-employment-based-131",
+      "publisher": "USCIS",
+      "kind": "oficial",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Dez/2026: USCIS aceita o quadro Dates for Filing para emprego; Other Workers resto do mundo 01JUL22.",
+      "topic": "Visa Bulletin"
+    },
+    {
+      "id": "s69",
+      "title": "Red Eagle Law, L.C. v. Rubio, No. 26-6943 (9th Cir., 29/10/2026)",
+      "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2026/10/29/26-6943.pdf",
+      "publisher": "U.S. Court of Appeals for the Ninth Circuit",
+      "kind": "oficial",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "9º Circuito suspendeu a liminar que mandava abrir a inscrição do DV-2027 até 01/11/2026. Inscrição continua fechada.",
+      "topic": "DV Lottery"
+    },
+    {
+      "id": "s70",
+      "title": "About the J-2 Visa (BridgeUSA)",
+      "url": "https://j1visa.state.gov/basics/j2-visa",
+      "publisher": "U.S. Department of State – BridgeUSA",
+      "kind": "oficial",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Categorias au pair, camp counselor, secondary school student e summer work travel NÃO permitem J-2. J-2 pode trabalhar após obter EAD.",
+      "topic": "J-1/J-2"
+    },
+    {
+      "id": "s71",
+      "title": "22 CFR 62.31 – Au pairs",
+      "url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-H/part-62/subpart-B/section-62.31",
+      "publisher": "eCFR",
+      "kind": "oficial",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Au pair: 18 a 26 anos, ensino médio, inglês falado proficiente, entrevista em inglês.",
+      "topic": "J-1 au pair"
+    },
+    {
+      "id": "s72",
+      "title": "H-2B Temporary Non-Agricultural Workers",
+      "url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-2b-temporary-non-agricultural-workers",
+      "publisher": "USCIS",
+      "kind": "oficial",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Teto de 66.000/ano (33 mil por semestre). Desde 17/01/2025 o USCIS não exige mais que o trabalhador seja de país da lista de elegíveis (Brasil constava das listas anteriores de qualquer forma).",
+      "topic": "H-2B"
+    },
+    {
+      "id": "s73",
+      "title": "20 CFR 655.20 – Obrigações do empregador H-2B",
+      "url": "https://www.ecfr.gov/current/title-20/chapter-V/part-655/subpart-A/section-655.20",
+      "publisher": "eCFR",
+      "kind": "oficial",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Empregador reembolsa na 1ª semana taxas de visto e afins (não passaporte) e paga transporte de ida se o trabalhador cumprir 50% do contrato; garantia de 3/4 das horas.",
+      "topic": "H-2B"
+    },
+    {
+      "id": "s75",
+      "title": "2022 Toyota Corolla LE Sedan 4D – Price, Values",
+      "url": "https://www.kbb.com/toyota/corolla/2022/le-sedan-4d/",
+      "publisher": "Kelley Blue Book",
+      "kind": "secundaria",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "KBB (nov-dez/2026): 2022 Corolla LE preço de compra justo ~US$17.050 (loja); particular US$14.310-16.760; troca US$11.360-13.410.",
+      "topic": "Carro usado"
+    },
+    {
+      "id": "s74",
+      "title": "New World Screwworm: What You Need to Know Before Traveling Internationally with a Pet",
+      "url": "https://www.aphis.usda.gov/sites/default/files/nws-traveler-guidance-cats-dogs.pdf",
+      "publisher": "USDA APHIS",
+      "kind": "oficial",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Certificado de inspeção de bicheira (NWS) em até 5 dias da viagem é exigido de CÃES vindos de países afetados (Brasil). Para gatos não há exigência APHIS; gatos com suspeita de bicheira podem ter entrada negada.",
+      "topic": "Gatos"
+    },
+    {
+      "id": "s76",
+      "title": "2026 Income Tax Withholding Tables (NCDOR)",
+      "url": "https://www.ncdor.gov/income-tax-withholding-tables-and-instructions-employers/open",
+      "publisher": "North Carolina Department of Revenue",
+      "kind": "oficial",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Alíquota única do imposto de renda da Carolina do Norte em 2026: 3,99%. Dedução padrão casal conjunto US$25.500 (relatório de gastos tributários NCDOR).",
+      "topic": "Imposto estadual"
+    },
+    {
+      "id": "s77",
+      "title": "Tax Rates (Mass.gov)",
+      "url": "https://www.mass.gov/info-details/tax-rates",
+      "publisher": "Massachusetts Department of Revenue",
+      "kind": "oficial",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Imposto de renda de Massachusetts 5% (sobretaxa de 4% só acima de US$1.107.750 em 2026). Isenção pessoal casal conjunto US$8.800 (mass.gov/info-details/personal-income-tax-exemptions).",
+      "topic": "Imposto estadual"
+    }
+  ]
+}

@@ -1,0 +1,1820 @@
+{
+  "code": "nz",
+  "name": "Nova Zelândia",
+  "currency": "NZD",
+  "language": "Inglês (e te reo Māori)",
+  "updated_at": "2026-12-04",
+  "summary": {
+    "verdict": "Nova Zelândia é viável e segura, mas é o destino mais caro e lento para quem leva gatos e um dos mais difíceis para emprego qualificado em marketing. A boa notícia que muda o plano: o Brasil TEM working holiday com a NZ (300 vagas/ano, até 30 anos) — cada adulto pode ir com o seu visto e procurar um empregador credenciado lá. A residência depende de conseguir um cargo skill 1-3 pagando >= NZ$35-38,50/h por 2 anos (SMC). Os gatos precisam passar por Uruguai/Argentina/Chile (Brasil não é aprovado pelo MPI), com custo de R$34-111 mil (para 2 gatos) + R$8-40 mil de estadia; ~R$41-153 mil no total.",
+    "pros": [
+      "Brasil tem working holiday (12 meses, sem oferta de emprego) para quem tem 18 a 30 anos",
+      "2o país mais pacífico do mundo; muito boa qualidade de vida e natureza",
+      "Salário mínimo alto (NZ$23,95/h ~ R$12.500/mês bruto em 40 h)",
+      "Cidadania em 5 anos após a residência; dupla cidadania permitida",
+      "Licença parental paga de 26 semanas e escola pública gratuita"
+    ],
+    "cons": [
+      "Gatos: Brasil não é país aprovado — rota obrigatória por país de categoria 3, 7+ meses de preparo, quarentena de 10 dias e custo muito alto",
+      "Desemprego 5,7% e poucas vagas de marketing com patrocínio; inglês A1/A2 limita a trabalhos simples",
+      "Aluguel e casas caros (Auckland ~NZ$955 mil a casa mediana)",
+      "Longe de tudo: passagem ao Brasil cara e longa",
+      "Working holiday tem só 300 vagas/ano e esgota rápido; não leva direto à residência"
+    ]
+  },
+  "scores": {
+    "poder_compra": {
+      "value": 6,
+      "why": "Salário mínimo líquido ~NZ$3.440/mês (~R$10.400) e carro seminovo acessível (Corolla 2019-2020 ~NZ$19 mil ≈ 5,5 meses de salário mínimo líquido; um Aqua 2014 sai ~NZ$10,6 mil), mas aluguel 2 quartos NZ$2.100-2.600/mês e casa a NZ$700-955 mil.",
+      "source_ids": [
+        "s19",
+        "s23",
+        "s32",
+        "s49"
+      ]
+    },
+    "seguranca": {
+      "value": 9,
+      "why": "2o lugar no Global Peace Index 2026; crimes contra patrimônio existem, risco sísmico.",
+      "source_ids": [
+        "s36",
+        "s37"
+      ]
+    },
+    "facilidade_visto": {
+      "value": 6,
+      "why": "Working holiday de 12 meses para brasileiros (cota de 300) é uma porta fácil; depois depende de oferta de empregador credenciado.",
+      "source_ids": [
+        "s11",
+        "s12"
+      ]
+    },
+    "custo_entrada": {
+      "value": 3,
+      "why": "Passagens longas, reserva de NZ$15-18 mil e, principalmente, os gatos via país intermediário (R$34-111 mil + R$8-40 mil de estadia; ~R$41-153 mil no total).",
+      "source_ids": [
+        "s2",
+        "s23",
+        "s9",
+        "s53",
+        "s7"
+      ]
+    },
+    "tempo_cidadania": {
+      "value": 5,
+      "why": "Residência só após ~2-3 anos de trabalho qualificado; cidadania 5 anos depois (total ~7-8 anos).",
+      "source_ids": [
+        "s14",
+        "s20"
+      ]
+    },
+    "emprego_perfil": {
+      "value": 4,
+      "why": "E-commerce/marketing paga bem (NZ$65-90 mil) mas é concorrido, exige inglês fluente; corretagem é comissão/autônomo.",
+      "source_ids": [
+        "s27",
+        "s29",
+        "s21"
+      ]
+    },
+    "qualidade_vida": {
+      "value": 9,
+      "why": "Natureza, equilíbrio trabalho-vida, serviços públicos bons.",
+      "source_ids": [
+        "s24",
+        "s36"
+      ]
+    },
+    "clima": {
+      "value": 7,
+      "why": "Temperado/oceânico: verões amenos, invernos frescos e úmidos; Auckland o mais ameno.",
+      "source_ids": [
+        "s24"
+      ]
+    },
+    "familia": {
+      "value": 8,
+      "why": "26 semanas de licença paga, escola pública gratuita, 20 h grátis de educação infantil; creche cara.",
+      "source_ids": [
+        "s39",
+        "s24"
+      ]
+    }
+  },
+  "visa_routes": [
+    {
+      "id": "working-holiday",
+      "name": "Brazil Working Holiday Visa (12 meses, um visto para cada)",
+      "type": "work",
+      "fit": "alta",
+      "fit_why": "O Brasil TEM acordo de working holiday com a NZ: 300 vagas por ano, 18 a 30 anos. Se você (e quem for junto) ainda tiver até 30 anos na data do pedido, cada um pode pedir o seu. Não exige oferta de emprego nem inglês comprovado. É a melhor porta de entrada para conhecer o país, ganhar em NZD e procurar um empregador credenciado (AEWV). Riscos: as 300 vagas abrem uma vez por ano (em 2025 e 2026 a cota do Brasil abriu em 8 de outubro) e esgotam rápido (a de 2026 já está fechada); só se pode ter 1 WHV na vida; não leva direto à residência; máximo 3 meses por empregador.",
+      "requirements": [
+        "Cidadão brasileiro de 18 a 30 anos, passaporte válido por 3 meses além do visto",
+        "NZ$4.200 para se manter (cada um) + dinheiro ou passagem de saída",
+        "Seguro saúde completo durante toda a estadia",
+        "Boa saúde e bons antecedentes (raio-X/antecedentes se pedidos)",
+        "Pedido online, em inglês, só quando a cota do Brasil estiver aberta; nunca ter tido WHV da NZ antes",
+        "Entrar na NZ em até 12 meses após a emissão (não dá para adiar)",
+        "Pedir antes de completar 31 anos; ficar atento à data de abertura anunciada pela INZ (outubro em 2025 e 2026) e aplicar no primeiro dia"
+      ],
+      "spouse": {
+        "can_join": true,
+        "can_work": true,
+        "notes": "Não existe visto de dependente: a INZ diz que o parceiro precisa pedir o próprio visto. Cada um aplica separadamente na mesma abertura da cota (vale tentar no mesmo dia). Se só um conseguir, o outro precisa de outro visto (visitante sem trabalho, estudante...) — e o WHV não dá direito a visto de parceiro."
+      },
+      "work_rights": "Qualquer trabalho temporário legal, como empregado; no máximo 3 meses com o mesmo empregador; não pode aceitar emprego permanente nem ter negócio próprio; estudo até 6 meses.",
+      "duration": "12 meses (+3 meses se fizer 3 meses de trabalho sazonal em horticultura/viticultura)",
+      "processing_time": "80% em até 3 semanas (quando a cota abre)",
+      "costs": [
+        {
+          "item": "Taxa do visto (a partir de)",
+          "amount": 770,
+          "currency": "NZD",
+          "per": "pessoa",
+          "source_ids": [
+            "s11"
+          ]
+        }
+      ],
+      "path_to_pr": "Nenhum direto. Durante o WHV procurar empregador credenciado e trocar para AEWV (de fora ou de dentro da NZ), depois residência pelo SMC.",
+      "years_to_citizenship": 8,
+      "source_ids": [
+        "s10",
+        "s11",
+        "s48"
+      ]
+    },
+    {
+      "id": "aewv",
+      "name": "Accredited Employer Work Visa (AEWV) + Partner of a Worker",
+      "type": "work",
+      "fit": "media",
+      "fit_why": "É o visto de trabalho principal. Desde 2025 a experiência mínima caiu para 2 anos (ou qualificação nível 4+) e a exigência de pagar a mediana saiu — basta salário de mercado (e sempre >= salário mínimo). Quem tem alguns anos de experiência (ex.: e-commerce) e graduação tecnológica precisa de IQA da NZQA para o diploma contar. Problema: e-commerce/marketing júnior raramente é patrocinado de fora; o caminho realista é conseguir a oferta já estando na NZ (WHV). Para o cônjuge/parceiro(a) ganhar visto de trabalho como parceiro(a), o emprego do titular precisa ser skill level 1-3 e pagar >= NZ$28,00/h.",
+      "requirements": [
+        "Oferta de trabalho em tempo integral (>= 30 h/semana) de empregador credenciado com job check aprovado",
+        "2 anos de experiência relevante (carteira de trabalho + holerites/informe de rendimentos) OU qualificação nível 4+ (IQA da NZQA se for abaixo de bacharelado)",
+        "Salário pelo menos igual ao de mercado da função",
+        "Inglês comprovado se a função for skill level 3, 4 ou 5 (IELTS ou equivalente, válido 2 anos)",
+        "Saúde, antecedentes (antecedentes da PF traduzidos), passaporte",
+        "Empregador não pode cobrar nada pela vaga"
+      ],
+      "spouse": {
+        "can_join": true,
+        "can_work": true,
+        "notes": "Partner of a Worker Work Visa (aberto) se o titular estiver em função ANZSCO/NOL skill level 1-3 ganhando >= NZ$28,00/h, ou qualquer função ganhando >= NZ$52,50/h, ou Green List com >= NZ$35,00/h. Abaixo disso, parceiro só ganha visto de visitante. Filhos: renda >= NZ$58.240/ano."
+      },
+      "work_rights": "Só para o empregador credenciado, na função e local do visto; trocar de emprego exige Job Change ou novo visto.",
+      "duration": "Até 5 anos (skill level 1-3) ou 3 anos (skill level 4-5)",
+      "processing_time": "80% em até 5 semanas",
+      "costs": [
+        {
+          "item": "Taxa AEWV (titular)",
+          "amount": 1540,
+          "currency": "NZD",
+          "per": "um",
+          "source_ids": [
+            "s12"
+          ]
+        },
+        {
+          "item": "Partner of a Worker Work Visa (cônjuge/parceiro(a))",
+          "amount": 1630,
+          "currency": "NZD",
+          "per": "um",
+          "source_ids": [
+            "s44"
+          ]
+        }
+      ],
+      "path_to_pr": "SMC Resident Visa (pontos com renda >= 1,5x limiar + experiência na NZ, ou Skilled Work Experience com 2 anos na NZ a >= NZ$38,50/h).",
+      "years_to_citizenship": 7,
+      "source_ids": [
+        "s12",
+        "s13",
+        "s44"
+      ],
+      "proof_of_funds": {
+        "amount": 0,
+        "currency": "NZD",
+        "per": "titular",
+        "notes": "O AEWV não tem valor fixo de comprovação; o Partner of a Worker Work Visa pede \"fundos adequados\" (a INZ usa NZ$4.200 como referência no WHV/parceiro). A reserva de chegada (NZ$15-17,7 mil) cobre isso.",
+        "source_ids": [
+          "s12",
+          "s44"
+        ],
+        "extra_per_person": 4200
+      }
+    },
+    {
+      "id": "smc",
+      "name": "Skilled Migrant Category (residência — sistema de 6 pontos e novos caminhos 2025/2026)",
+      "type": "other",
+      "fit": "media",
+      "fit_why": "Não é visto de entrada, é a residência depois de trabalhar na NZ. Para quem trabalha com e-commerce/marketing os caminhos realistas: (1) Skilled Work Experience: 5 anos de experiência relevante (até 3 podem ser no Brasil) + 2 anos na NZ em função skill level 1-3 pagando >= 1,1x o limiar (NZ$38,50/h hoje ~NZ$80 mil/ano); (2) pontos: diploma estrangeiro reconhecido como bacharelado nível 7 vale 4 pontos (o tecnólogo só conta se a IQA da NZQA o reconhecer como grau nível 7 — não garantido; qualificação não-grau não pontua) + 1,5 ano de trabalho qualificado na NZ (2 pontos) pagando >= NZ$35,00/h (limiar de 09/03/2026). Inglês exigido (pontuação mínima definida pela INZ; historicamente IELTS 6.5) e o cônjuge também precisa de inglês ou compra aulas.",
+      "requirements": [
+        "Até 55 anos",
+        "Emprego/oferta em tempo integral com empregador credenciado",
+        "6 pontos (qualificação, registro ou renda + até 3 pontos de experiência na NZ) OU Skilled Work Experience OU Trades & Technician",
+        "Limiar salarial SMC NZ$35,00/h desde 09/03/2026 (fixado na data em que a experiência começa a contar)",
+        "Inglês do titular; parceiro e filhos >= 16 anos também (ou pagar aulas)",
+        "Saúde (raio-X + exame), antecedentes"
+      ],
+      "spouse": {
+        "can_join": true,
+        "can_work": true,
+        "notes": "Parceiro entra no mesmo pedido de residência e recebe residência."
+      },
+      "work_rights": "Residência: trabalho e estudo livres.",
+      "duration": "Indefinida (Resident Visa; depois Permanent Resident Visa após 2 anos com condições cumpridas)",
+      "processing_time": "Seleção por EOI; análise de meses",
+      "costs": [
+        {
+          "item": "Taxa SMC (pedido inclui cônjuge/parceiro(a) e filhos)",
+          "amount": 6450,
+          "currency": "NZD",
+          "per": "familia",
+          "source_ids": [
+            "s14"
+          ]
+        },
+        {
+          "item": "IQA da NZQA (avaliação do diploma de tecnólogo, estimativa)",
+          "min": 450,
+          "max": 800,
+          "currency": "NZD",
+          "per": "um",
+          "source_ids": [
+            "s14"
+          ]
+        }
+      ],
+      "path_to_pr": "É a própria residência. Cidadania 5 anos depois (1.350 dias presentes).",
+      "years_to_citizenship": 7,
+      "source_ids": [
+        "s14",
+        "s15",
+        "s16"
+      ],
+      "proof_of_funds": {
+        "amount": 0,
+        "currency": "NZD",
+        "per": "titular",
+        "notes": "A residência SMC não exige comprovação financeira (quem pede já trabalha na NZ). A reserva de chegada continua valendo.",
+        "source_ids": [
+          "s14"
+        ]
+      }
+    },
+    {
+      "id": "estudante",
+      "name": "Fee Paying Student Visa (+ Partner of a Student Work Visa)",
+      "type": "study",
+      "fit": "baixa",
+      "fit_why": "Estudante trabalha até 25 h/semana (aumentou de 20 h em 2025) e tempo integral nas férias. Mas é caro: anuidade internacional + NZ$20.000/ano de fundos por estudante. O cônjuge só ganha visto de trabalho aberto se o estudante fizer mestrado/doutorado (nível 9-10) ou um curso nível 7-8 da Green List / lista de Post Study Work. Curso de inglês ou diploma comum não dá trabalho ao cônjuge. Para quem tem renda média e pouca reserva é inviável salvo bolsa.",
+      "requirements": [
+        "Matrícula e pagamento de curso em instituição aprovada",
+        "Fundos NZ$20.000 por ano (ou NZ$1.667/mês se < 1 ano)",
+        "Passagem de saída ou dinheiro para ela",
+        "Seguro saúde"
+      ],
+      "spouse": {
+        "can_join": true,
+        "can_work": true,
+        "notes": "Partner of a Student Work Visa só se o estudante cursar nível 9-10 ou nível 7-8 elegível (Green List/PSWV); taxa a partir de NZ$1.630 e NZ$4.200 de fundos."
+      },
+      "work_rights": "Até 25 h/semana em período letivo; integral nas férias programadas.",
+      "duration": "Duração do curso",
+      "processing_time": "Variável (semanas a meses)",
+      "costs": [
+        {
+          "item": "Visto de estudante (quem estuda)",
+          "amount": 850,
+          "currency": "NZD",
+          "per": "um",
+          "source_ids": [
+            "s17"
+          ]
+        },
+        {
+          "item": "Visto de trabalho do parceiro de estudante",
+          "amount": 1630,
+          "currency": "NZD",
+          "per": "um",
+          "source_ids": [
+            "s18"
+          ]
+        },
+        {
+          "item": "Mensalidade internacional de pós-graduação/mestrado (1 ano, estimativa)",
+          "min": 30000,
+          "max": 45000,
+          "currency": "NZD",
+          "per": "um",
+          "source_ids": [
+            "s17"
+          ]
+        }
+      ],
+      "path_to_pr": "Post Study Work Visa (se o curso for elegível) -> emprego -> SMC.",
+      "years_to_citizenship": 9,
+      "source_ids": [
+        "s17",
+        "s18"
+      ],
+      "proof_of_funds": {
+        "amount": 20000,
+        "currency": "NZD",
+        "per": "titular",
+        "notes": "NZ$20.000 para 1 ano de quem estuda + NZ$4.200 do parceiro (Partner of a Student Work Visa). Não inclui a mensalidade, que está nos custos da rota.",
+        "source_ids": [
+          "s17",
+          "s18"
+        ],
+        "extra_per_person": 4200
+      }
+    }
+  ],
+  "costs": {
+    "pre_departure": [
+      {
+        "item": "Passaporte brasileiro (se vencer antes da viagem)",
+        "min": 257.25,
+        "max": 257.25,
+        "currency": "BRL",
+        "per": "pessoa",
+        "notes": "Taxa da PF; conferir valor no ano da emissão.",
+        "source_ids": [
+          "s47"
+        ]
+      },
+      {
+        "item": "Certidão de antecedentes da PF + tradução para o inglês",
+        "min": 100,
+        "max": 300,
+        "currency": "BRL",
+        "per": "pessoa",
+        "notes": "Certidão da PF é gratuita; tradução por tradutor aceito pela INZ. Precisa ter menos de 6 meses ao aplicar.",
+        "source_ids": [
+          "s11",
+          "s12"
+        ]
+      },
+      {
+        "item": "Traduções (certidão de casamento, carteira de trabalho, diplomas, holerites)",
+        "min": 400,
+        "max": 1500,
+        "currency": "BRL",
+        "per": "familia",
+        "notes": "Para provar relacionamento (visto de parceiro) e experiência (AEWV).",
+        "routes": [
+          "aewv",
+          "smc",
+          "estudante"
+        ],
+        "source_ids": [
+          "s12",
+          "s44"
+        ]
+      },
+      {
+        "item": "Exame médico + raio-X de tórax com médico credenciado (panel physician)",
+        "min": 600,
+        "max": 1500,
+        "currency": "BRL",
+        "per": "pessoa",
+        "notes": "Exigido para estadias > 12 meses e para residência; valor estimado.",
+        "routes": [
+          "aewv",
+          "smc",
+          "estudante"
+        ],
+        "source_ids": [
+          "s14"
+        ]
+      },
+      {
+        "item": "Teste de inglês (IELTS/PTE) para AEWV nível 3-5 e SMC",
+        "min": 1300,
+        "max": 1600,
+        "currency": "BRL",
+        "per": "pessoa",
+        "notes": "Valor estimado; o cônjuge também precisa na residência (ou paga aulas).",
+        "routes": [
+          "aewv",
+          "smc"
+        ],
+        "source_ids": [
+          "s12",
+          "s14"
+        ]
+      },
+      {
+        "item": "Seguro saúde completo (exigido no working holiday e para estudante)",
+        "min": 600,
+        "max": 1500,
+        "currency": "NZD",
+        "per": "pessoa",
+        "notes": "Estimativa para 12 meses.",
+        "routes": [
+          "working-holiday",
+          "estudante"
+        ],
+        "source_ids": [
+          "s11",
+          "s17"
+        ]
+      },
+      {
+        "item": "Passagem só ida Brasil -> Auckland (via Santiago/Buenos Aires)",
+        "min": 4500,
+        "max": 8000,
+        "currency": "BRL",
+        "per": "pessoa",
+        "notes": "Estimativa; não pode ser fonte confirmada de tarifa.",
+        "source_ids": [
+          "s45"
+        ]
+      },
+      {
+        "item": "GATOS: microchip ISO (se ainda não tiverem)",
+        "min": 80,
+        "max": 200,
+        "currency": "BRL",
+        "per": "gato",
+        "source_ids": [
+          "s9"
+        ]
+      },
+      {
+        "item": "GATOS: CVI/MAPA + atestados para levar ao país intermediário (Uruguai/Argentina/Chile)",
+        "min": 600,
+        "max": 1500,
+        "currency": "BRL",
+        "per": "gato",
+        "source_ids": [
+          "s9"
+        ]
+      },
+      {
+        "item": "GATOS: ida Brasil -> Uruguai/Argentina por terra (de uma cidade média de SC a Montevidéu ~1.400 km; combustível, pedágio, hotel pet-friendly)",
+        "min": 500,
+        "max": 1500,
+        "currency": "BRL",
+        "per": "gato",
+        "alt": "gatos-ida-pais-intermediario",
+        "notes": "Opção mais barata; precisa de CVI do MAPA e exigências do país vizinho.",
+        "source_ids": [
+          "s9"
+        ]
+      },
+      {
+        "item": "GATOS: ida Brasil -> Santiago (Chile) como carga/bagagem despachada",
+        "min": 1500,
+        "max": 3000,
+        "currency": "BRL",
+        "per": "gato",
+        "alt": "gatos-ida-pais-intermediario",
+        "notes": "Opção aérea; Santiago tem voo direto para Auckland.",
+        "source_ids": [
+          "s9"
+        ]
+      },
+      {
+        "item": "GATOS: estadia de quem acompanha os gatos no país de categoria 3 — 2 viagens curtas (ID check+vacina+coleta RNATT; depois tratamentos finais e embarque)",
+        "min": 8000,
+        "max": 15000,
+        "currency": "BRL",
+        "per": "um",
+        "alt": "gatos-estadia-intermediario",
+        "notes": "Só vale se o MPI e o órgão do país exportador (SAG/SENASA/MGAP) confirmarem por escrito que os gatos podem voltar ao Brasil entre as etapas; o checklist oficial não exige residência na categoria 3, mas também não trata disso.",
+        "source_ids": [
+          "s53"
+        ],
+        "pets": true
+      },
+      {
+        "item": "GATOS: estadia de quem acompanha os gatos no país de categoria 3 — morar ~7 meses com os gatos (cenário seguro)",
+        "min": 25000,
+        "max": 40000,
+        "currency": "BRL",
+        "per": "um",
+        "alt": "gatos-estadia-intermediario",
+        "notes": "Aluguel simples + custo de vida em Montevidéu/Buenos Aires/Santiago por ~7 meses (estimativa).",
+        "source_ids": [
+          "s53"
+        ],
+        "pets": true
+      },
+      {
+        "item": "GATOS: veterinário no país de categoria 3 (ID check oficial, vacina, sorologia RNATT, 2 vermífugos, antiparasitário, exame, certificação oficial)",
+        "min": 600,
+        "max": 1500,
+        "currency": "USD",
+        "per": "gato",
+        "source_ids": [
+          "s2",
+          "s9"
+        ]
+      },
+      {
+        "item": "GATOS: frete aéreo como carga + caixa IATA + agente exportador (América do Sul -> Auckland)",
+        "min": 1500,
+        "max": 4000,
+        "currency": "USD",
+        "per": "gato",
+        "source_ids": [
+          "s8",
+          "s9"
+        ]
+      },
+      {
+        "item": "GATOS: empresa de transporte de pets no Brasil (assessoria, opcional)",
+        "min": 0,
+        "max": 12500,
+        "currency": "BRL",
+        "per": "gato",
+        "notes": "Opcional; o mínimo considera fazer por conta própria.",
+        "source_ids": [
+          "s9"
+        ]
+      }
+    ],
+    "arrival": [
+      {
+        "item": "GATOS: permissão de importação do MPI",
+        "min": 268.24,
+        "max": 536.48,
+        "currency": "NZD",
+        "per": "familia",
+        "notes": "NZ$268,24 por pedido; máximo se precisar de 2 pedidos ou horas extras.",
+        "source_ids": [
+          "s5"
+        ],
+        "pets": true
+      },
+      {
+        "item": "GATOS: quarentena de 10 dias (Pethaven, Qualified Pet Services ou Canterbury)",
+        "min": 900,
+        "max": 2000,
+        "currency": "NZD",
+        "per": "gato",
+        "notes": "Revalidação: antes NZ$1.500-2.500 por gato; corrigido porque gatos do mesmo dono dividem a mesma unidade e a referência de mercado é ~NZ$1.000 por 10 dias para um cão pequeno. Preço só sob consulta; depósito NZ$345 por pet; inclui coleta no aeroporto e despachante. Pode haver GST alfandegário de 15% sobre o valor comercial dos gatos se você estiver com visto temporário.",
+        "source_ids": [
+          "s7",
+          "s54",
+          "s6"
+        ]
+      },
+      {
+        "item": "GATOS: veterinário oficial do MPI (inspeções na quarentena, por hora)",
+        "min": 200,
+        "max": 450,
+        "currency": "NZD",
+        "per": "gato",
+        "source_ids": [
+          "s5"
+        ],
+        "notes": "NZ$249,37/h (c/ GST); 2 inspeções (até 72 h após a chegada e no fim dos 10 dias)."
+      },
+      {
+        "item": "Caução do aluguel (até 4 semanas) — 2 quartos Hamilton a Auckland",
+        "min": 1920,
+        "max": 2400,
+        "currency": "NZD",
+        "per": "familia",
+        "source_ids": [
+          "s46",
+          "s23"
+        ]
+      },
+      {
+        "item": "Caução pet (até 2 semanas de aluguel, uma por contrato)",
+        "min": 960,
+        "max": 1200,
+        "currency": "NZD",
+        "per": "familia",
+        "source_ids": [
+          "s41"
+        ]
+      },
+      {
+        "item": "Aluguel adiantado (até 2 semanas)",
+        "min": 960,
+        "max": 1200,
+        "currency": "NZD",
+        "per": "familia",
+        "source_ids": [
+          "s23"
+        ]
+      },
+      {
+        "item": "Chip de celular + plano do 1o mês",
+        "min": 30,
+        "max": 70,
+        "currency": "NZD",
+        "per": "pessoa",
+        "source_ids": [
+          "s24"
+        ]
+      },
+      {
+        "item": "Móveis/utensílios básicos usados, roupa de cama, utilidades (ligação)",
+        "min": 1500,
+        "max": 4000,
+        "currency": "NZD",
+        "per": "familia",
+        "source_ids": [
+          "s24"
+        ]
+      },
+      {
+        "item": "Reserva: 3 meses de aluguel + custo de vida para 2 pessoas até o 1o salário (Hamilton a Auckland)",
+        "min": 15000,
+        "max": 17700,
+        "currency": "NZD",
+        "per": "familia",
+        "reserve": true,
+        "notes": "(aluguel 2 quartos + custo de vida sem aluguel) x 3 meses.",
+        "source_ids": [
+          "s23",
+          "s24"
+        ]
+      }
+    ],
+    "proof_of_funds": {
+      "amount": 4200,
+      "currency": "NZD",
+      "per": "pessoa",
+      "notes": "Working holiday: NZ$4.200 por pessoa (cada um no seu visto), mais dinheiro para a passagem de saída. Estudante, AEWV e SMC têm comprovação própria na rota. O mesmo dinheiro serve de reserva.",
+      "source_ids": [
+        "s11",
+        "s18"
+      ]
+    },
+    "emergency_months": 3
+  },
+  "cities": [
+    {
+      "name": "Auckland",
+      "why": "Maior mercado de trabalho (sede de e-commerce, varejo, agências de marketing, imobiliárias) e maior comunidade brasileira; quarentenas de pets ficam ao lado (Pokeno/Takanini).",
+      "climate": "Subtropical úmido; inverno 8-15 °C, verão 18-25 °C, chuva frequente.",
+      "rent_1br": 2080,
+      "rent_2br": 2600,
+      "living_couple_ex_rent": 3300,
+      "currency": "NZD",
+      "ratings": {
+        "custo": 3,
+        "qualidade_vida": 7,
+        "trabalho": 9,
+        "clima": 8,
+        "seguranca": 7
+      },
+      "source_ids": [
+        "s23",
+        "s24"
+      ]
+    },
+    {
+      "name": "Hamilton",
+      "why": "A 1h30 de Auckland, aluguel e casas mais baratos (Waikato), cidade universitária (Waikato University, curso de Psicologia), entrega dos gatos da Pethaven por estrada.",
+      "climate": "Temperado; inverno 3-14 °C com geada, verão 13-25 °C.",
+      "rent_1br": 1650,
+      "rent_2br": 2080,
+      "living_couple_ex_rent": 2900,
+      "currency": "NZD",
+      "ratings": {
+        "custo": 6,
+        "qualidade_vida": 7,
+        "trabalho": 6,
+        "clima": 7,
+        "seguranca": 7
+      },
+      "source_ids": [
+        "s23",
+        "s24",
+        "s32"
+      ]
+    },
+    {
+      "name": "Christchurch",
+      "why": "Segunda maior ilha/cidade do Sul, imóveis mais baratos que Auckland, reconstruída após 2011, tem quarentena (Canterbury, a única que aceita visitas) e aeroporto que recebe pets.",
+      "climate": "Temperado seco; inverno 1-11 °C, verão 12-23 °C, vento noroeste.",
+      "rent_1br": 1730,
+      "rent_2br": 2170,
+      "living_couple_ex_rent": 3000,
+      "currency": "NZD",
+      "ratings": {
+        "custo": 6,
+        "qualidade_vida": 8,
+        "trabalho": 6,
+        "clima": 6,
+        "seguranca": 7
+      },
+      "source_ids": [
+        "s23",
+        "s24"
+      ]
+    },
+    {
+      "name": "Wellington",
+      "why": "Capital: governo, tecnologia e serviços; aluguéis caíram em 2025-2026. Menos vagas de varejo/e-commerce que Auckland.",
+      "climate": "Oceânico e muito ventoso; inverno 6-11 °C, verão 13-20 °C.",
+      "rent_1br": 1950,
+      "rent_2br": 2430,
+      "living_couple_ex_rent": 3150,
+      "currency": "NZD",
+      "ratings": {
+        "custo": 4,
+        "qualidade_vida": 8,
+        "trabalho": 6,
+        "clima": 5,
+        "seguranca": 7
+      },
+      "source_ids": [
+        "s23",
+        "s24"
+      ]
+    }
+  ],
+  "jobs": {
+    "summary": "Mercado fraco em 2025-2026 (desemprego 5,7%, subutilização 13,8%). Para quem chega de working holiday, vagas simples (hotelaria, varejo, colheita, limpeza, armazéns) pagam perto do mínimo (NZ$23,95/h). E-commerce/marketing digital existe sobretudo em Auckland, pagando NZ$60-90 mil, mas pede inglês fluente e experiência local; poucos empregadores patrocinam AEWV para cargos júnior de marketing. Corretagem de imóveis exige licença da REA e quase sempre é por comissão como autônomo (contratante independente), o que NÃO serve para AEWV (autônomo excluído) nem para residência.",
+    "unemployment": {
+      "value": 5.7,
+      "date": "2026-09 (trimestre)",
+      "source_ids": [
+        "s29"
+      ]
+    },
+    "minimum_wage": {
+      "amount": 23.95,
+      "period": "hora",
+      "currency": "NZD",
+      "source_ids": [
+        "s19"
+      ]
+    },
+    "roles": [
+      {
+        "role": "Trabalho de entrada no working holiday (hospitalidade, varejo, colheita, armazém) — 40 h",
+        "level": "entrada",
+        "gross_month_min": 4151,
+        "gross_month_max": 4500,
+        "net_month": 3443,
+        "currency": "NZD",
+        "notes": "40 h x NZ$23,95 x 52/12 = NZ$4.151 bruto; IR + ACC 1,75% ~17% -> ~NZ$3.443 líquido (NZ$3.298 se entrar no KiwiSaver 3,5%).",
+        "source_ids": [
+          "s19",
+          "s25",
+          "s26"
+        ]
+      },
+      {
+        "role": "Estudante trabalhando 25 h/semana",
+        "level": "entrada",
+        "gross_month_min": 2595,
+        "gross_month_max": 2800,
+        "net_month": 2186,
+        "currency": "NZD",
+        "notes": "25 h x NZ$23,95 x 52/12; líquido ~NZ$2.186.",
+        "source_ids": [
+          "s17",
+          "s19",
+          "s25"
+        ]
+      },
+      {
+        "role": "E-commerce/marketing: E-commerce/Marketing Coordinator, Digital Marketing Specialist (Google/Meta Ads, marketplaces)",
+        "level": "perfil",
+        "gross_month_min": 5417,
+        "gross_month_max": 7500,
+        "net_month": 4800,
+        "currency": "NZD",
+        "notes": "NZ$65-90 mil/ano (SEEK: Marketing Coordinator ~73 mil; Digital Marketing Specialist 70-90 mil). Líquido calculado para NZ$73 mil: ~NZ$4.800/mês. Para dar visto de trabalho ao cônjuge/parceiro(a) precisa >= NZ$28/h (~NZ$58 mil) em função skill 1-3.",
+        "source_ids": [
+          "s27",
+          "s25",
+          "s13"
+        ]
+      },
+      {
+        "role": "Vendas/atendimento: vendedor(a) de loja / Retail Sales Associate / recepcionista",
+        "level": "entrada",
+        "gross_month_min": 4151,
+        "gross_month_max": 4583,
+        "net_month": 3600,
+        "currency": "NZD",
+        "notes": "NZ$50-55 mil/ano (SEEK: Retail Sales Associate ~55 mil). Líquido ~NZ$3.600.",
+        "source_ids": [
+          "s28",
+          "s25"
+        ]
+      },
+      {
+        "role": "Imóveis: corretor(a) de imóveis (Salesperson licenciada pela REA)",
+        "level": "perfil",
+        "gross_month_min": 0,
+        "gross_month_max": 10000,
+        "net_month": 0,
+        "currency": "NZD",
+        "notes": "Exige New Zealand Certificate in Real Estate (Salesperson) Level 4 + licença REA + ser supervisionada por agente. Renda por comissão, irregular no início (pode ser zero por meses). Algumas vagas pagam base + comissão. Só realista depois de ter visto aberto (parceira) ou residência e inglês avançado.",
+        "source_ids": [
+          "s21"
+        ]
+      }
+    ],
+    "tax_notes": "IR progressivo desde 01/04/2025: 10,5% até NZ$15.600; 17,5% até 53.500; 30% até 78.100; 33% até 180.000; 39% acima. Mais ACC (seguro acidente) 1,75% em 2026/27 e 1,83% a partir de 01/04/2027. KiwiSaver (previdência) 3,5% do empregado + 3,5% do empregador desde 01/04/2026 (4% em 2028) — opcional, mas o empregador só contribui se você entrar. Precisa de IRD number (número fiscal) antes de começar; sem ele desconta 45%.",
+    "shortage_lists": "Green List (Straight to Residence / Work to Residence) é dominada por saúde, engenharia, construção, TI sênior e ofícios — não inclui e-commerce, marketing ou vendas. Para quem trabalha nessas áreas, o caminho é SMC (Skilled Work Experience ou pontos). Red List do SMC exclui Retail Manager (General) do caminho por experiência."
+  },
+  "purchasing_power": {
+    "car_new": {
+      "model": "Toyota Corolla GX Hybrid Hatch (driveaway)",
+      "price": 37690,
+      "currency": "NZD",
+      "source_ids": [
+        "s30"
+      ]
+    },
+    "car_used": {
+      "model": "Toyota Corolla GX hatch 2019-2020 (seminovo, ~6 anos, gasolina; híbrido 2022 sai ~NZ$26 mil)",
+      "price": 19000,
+      "currency": "NZD",
+      "source_ids": [
+        "s49"
+      ]
+    },
+    "home": {
+      "desc": "Casa mediana na região de Waikato (Hamilton), out/2026 — um apartamento/townhouse de 2 quartos costuma sair abaixo disso",
+      "city": "Hamilton",
+      "price": 730000,
+      "currency": "NZD",
+      "source_ids": [
+        "s32"
+      ]
+    },
+    "mortgage": {
+      "down_payment_pct": 20,
+      "rate_pct": 5.57,
+      "max_years": 30,
+      "foreigners": "Com visto temporário NÃO pode comprar casa existente (Overseas Investment Act). Com visto de residência só depois de 12 meses morando na NZ e sendo residente fiscal (>183 dias), ou com consentimento da LINZ. Bancos pedem em regra 20% de entrada (exceções com 5-10% via First Home Loan para residentes).",
+      "source_ids": [
+        "s33",
+        "s34",
+        "s24"
+      ]
+    },
+    "travel": [
+      {
+        "desc": "Fiji (Nadi): voo ida e volta Auckland (a partir de NZ$699 por pessoa) + 3 noites em hotel simples, para 2 pessoas",
+        "cost": 2300,
+        "currency": "NZD",
+        "source_ids": [
+          "s35"
+        ]
+      },
+      {
+        "desc": "Sydney: voo ida e volta + 3 noites, para 2 pessoas (estimativa)",
+        "cost": 2000,
+        "currency": "NZD",
+        "source_ids": [
+          "s24"
+        ]
+      },
+      {
+        "desc": "Queenstown (doméstico): voo + 3 noites, para 2 pessoas (estimativa)",
+        "cost": 1600,
+        "currency": "NZD",
+        "source_ids": [
+          "s24"
+        ]
+      },
+      {
+        "desc": "Visita ao Brasil: 2 passagens ida e volta (estimativa)",
+        "cost": 6000,
+        "currency": "NZD",
+        "source_ids": [
+          "s45"
+        ]
+      }
+    ]
+  },
+  "safety": {
+    "summary": "Um dos países mais seguros do mundo (2o no Global Peace Index 2026). Crime violento caiu desde 2023; problemas típicos são furtos em lojas, roubo de carros (o Toyota Aqua é o carro mais furtado), arrombamentos e alguns pontos com moradores de rua no centro de Auckland. Risco natural real: terremotos (Wellington, Christchurch) e eventos climáticos (enchentes em Auckland em 2023).",
+    "indicators": [
+      {
+        "name": "Global Peace Index 2026",
+        "value": "2o lugar (1,343)",
+        "date": "2026-06",
+        "source_ids": [
+          "s36"
+        ]
+      },
+      {
+        "name": "NZ Crime and Victims Survey — vítimas de crime violento",
+        "value": "~46 mil a menos que a linha de base de out/2023",
+        "date": "2026-02",
+        "source_ids": [
+          "s37"
+        ]
+      }
+    ]
+  },
+  "culture": [
+    {
+      "title": "Trabalho",
+      "text": "Hierarquia leve, chefes chamados pelo primeiro nome, pontualidade e 'work-life balance' (saída às 17h é normal). Indicação (networking) pesa muito; currículo no formato local de 2 páginas e referências de empregadores neozelandeses abrem portas."
+    },
+    {
+      "title": "Jeito kiwi",
+      "text": "Gente educada e reservada, humor autodepreciativo, pouco contato físico. Evite se gabar ('tall poppy syndrome'). Muito 'sorry' e 'cheers'. Tirar os sapatos ao entrar em casa é comum."
+    },
+    {
+      "title": "Idioma no dia a dia",
+      "text": "Sotaque rápido, gírias (togs, jandals, chilly bin, sweet as). Palavras em te reo Māori aparecem em placas e no trabalho (kia ora, whānau, mahi). Com inglês A1/A2 é difícil sair dos trabalhos simples — o estudo de 4-7 h/semana precisa virar B2 antes de ir."
+    },
+    {
+      "title": "Burocracia",
+      "text": "Quase tudo online (RealMe, IRD, INZ). Ao chegar: IRD number, conta em banco (ANZ, ASB, BNZ, Westpac, Kiwibank), cadastro em um GP, matrícula do carro (WoF/rego)."
+    },
+    {
+      "title": "Comunidade brasileira",
+      "text": "Concentrada em Auckland, com grupos no Facebook/WhatsApp (vagas, aluguel, venda de carro). Ajuda muito no começo — mas cuidado com 'assessorias' informais de visto (ilegais se não forem licenciadas)."
+    },
+    {
+      "title": "Moradia",
+      "text": "Casas de madeira, frias e úmidas no inverno; aquecimento caro. Aluguel é semanal. Procure no Trade Me; leve referências e extrato bancário."
+    },
+    {
+      "title": "Natureza e lazer",
+      "text": "Vida ao ar livre, trilhas (tramping), praia, churrasco (BBQ). Biossegurança levada a sério: nada de comida, sementes ou terra na bagagem sem declarar."
+    }
+  ],
+  "laws": [
+    {
+      "title": "Condições do visto",
+      "text": "Trabalhe só dentro das condições do seu visto (WHV: máx. 3 meses por empregador; AEWV: só o empregador credenciado; estudante: 25 h/semana). Violar pode levar a deportação.",
+      "source_ids": [
+        "s11",
+        "s12",
+        "s17"
+      ]
+    },
+    {
+      "title": "IRD number e impostos",
+      "text": "Peça o IRD number logo ao chegar; sem ele o empregador desconta 45%. Imposto é retido na fonte (PAYE) e ajustado no fim do ano fiscal (31/03).",
+      "source_ids": [
+        "s25"
+      ]
+    },
+    {
+      "title": "CNH brasileira",
+      "text": "Chegando a partir de 01/11/2026 você pode dirigir 12 meses com a CNH (com tradução oficial ou permissão internacional); depois tem de converter. Brasil é país 'não isento': prova teórica e prática. Mão inglesa (dirige à esquerda).",
+      "source_ids": [
+        "s40"
+      ]
+    },
+    {
+      "title": "Aluguel e pets",
+      "text": "Caução máxima de 4 semanas de aluguel, depositada na Tenancy Services. Desde 01/12/2025 o inquilino pede consentimento para pet; o proprietário só recusa com motivo razoável e pode cobrar caução pet de até 2 semanas.",
+      "source_ids": [
+        "s41",
+        "s46"
+      ]
+    },
+    {
+      "title": "Biossegurança na chegada",
+      "text": "Declare toda comida, remédios, artigos de origem animal e equipamentos sujos de terra no NZ Traveller Declaration. Multa instantânea de NZ$400 por item não declarado (valor a confirmar).",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "title": "Importação de gatos",
+      "text": "Só de país categorizado pelo MPI, com permissão de importação, como carga, e quarentena mínima de 10 dias. Tentar entrar com pet fora do processo leva à reexportação ou eutanásia do animal.",
+      "source_ids": [
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "title": "Saúde pública",
+      "text": "Com WHV ou visto de estudante você não tem direito à saúde pública (só ACC para acidentes); seguro privado é obrigatório. Visto de trabalho de 2+ anos dá direito.",
+      "source_ids": [
+        "s38",
+        "s11"
+      ]
+    },
+    {
+      "title": "Conselho de imigração",
+      "text": "É crime receber dinheiro para dar conselho de imigração sobre a NZ sem licença da IAA (vale também para quem atua do Brasil).",
+      "source_ids": [
+        "s42"
+      ]
+    },
+    {
+      "title": "Comprar casa",
+      "text": "Estrangeiro com visto temporário não pode comprar imóvel residencial existente; residente só após 12 meses morando no país.",
+      "source_ids": [
+        "s33"
+      ]
+    },
+    {
+      "title": "Cidadania e dupla nacionalidade",
+      "text": "Cidadania após 5 anos com residência e 1.350 dias presentes. NZ aceita dupla cidadania e o Brasil não retira a nacionalidade de quem se naturaliza (EC 131/2023).",
+      "source_ids": [
+        "s20",
+        "s43"
+      ]
+    }
+  ],
+  "health_family": {
+    "health": "Sistema público (Te Whatu Ora) gratuito em hospitais para residentes e titulares de visto de trabalho de 2 anos ou mais; consulta com GP tem coparticipação (~NZ$20-80). Working holiday e estudante não são elegíveis: seguro privado obrigatório. Acidentes são cobertos pelo ACC para todos, inclusive turistas.",
+    "parental_leave": "Até 26 semanas de licença paga pelo governo (máximo NZ$811,05/semana bruto de 01/07/2026 a 30/06/2027), exige ter trabalhado ~6 meses com média de 10 h/semana; mais licença não remunerada até 52 semanas no total.",
+    "childcare_school": "Escola pública gratuita para filhos de residentes e de titulares de visto de trabalho; 20 horas grátis por semana de educação infantil a partir de 3 anos; creche privada cara (~NZ$1.500-1.900/mês).",
+    "psychology_study": "Psicologia: bacharelado (3 anos) + mestrado/PGDip e registro no Psychologists Board para atuar — 6+ anos e mensalidade internacional alta. Viável só depois da residência (taxa doméstica). Waikato (Hamilton), Auckland, Canterbury e Victoria oferecem.",
+    "source_ids": [
+      "s38",
+      "s39",
+      "s24"
+    ]
+  },
+  "pets": {
+    "summary": "O Brasil NÃO é país aprovado pelo MPI (não está nas categorias 1, 2 ou 3 da Schedule 9 do MPI-STD-SAA, versão 13/05/2026). Não é possível mandar os gatos direto do Brasil para a Nova Zelândia. A única rota legal é preparar e exportar os gatos a partir de um país de categoria 3 — na América do Sul: Argentina, Chile ou Uruguai (também servem Portugal, Espanha, Itália, EUA, Canadá etc.). Pela regra antiga (IHS 2021, válida só até 01/04/2027) os gatos tinham de RESIDIR 6 meses no país de exportação. Pela regra nova (IHS 2026, obrigatória para quem viaja de 2029 a 2031) a exigência formal de 6 meses de residência ficou só para a categoria 2; para a categoria 3 o que manda é: (a) checagem oficial do microchip por veterinário oficial de um país categorizado pelo menos 6 meses antes do embarque (ou antes da coleta da sorologia, se ela for feita 6-12 meses antes), (b) vacina antirrábica e coleta da sorologia (RNATT >= 0,5 UI/mL) feitas em país categorizado, 3 a 12 meses antes do embarque, e (c) tratamentos e certificação final no país de exportação. A orientação do próprio IHS diz que, entre um RNATT satisfatório e os tratamentos finais, o animal pode ir a um país não categorizado — ou seja, em tese os gatos poderiam voltar ao Brasil no meio. ISSO É LEITURA NOSSA DO TEXTO: confirmar por escrito com animal.imports@mpi.govt.nz e com o órgão oficial do país escolhido (MGAP no Uruguai, SENASA na Argentina, SAG no Chile) antes de planejar. Na prática, o cenário seguro é: um adulto (ou todos) mora uns 7 meses no Uruguai/Argentina/Chile com os gatos, ou faz-se uma escala longa na Europa/Portugal. Chegada só por Auckland ou Christchurch, como carga manifestada (não vão na cabine), e quarentena mínima de 10 dias em instalação privada aprovada pelo MPI. Custo para 2 gatos (câmbio de 03/12/2026, revalidado em 04/12/2026): cerca de R$34 mil a R$111 mil, mais R$8-40 mil de estadia de quem acompanha os gatos no país intermediário (total ~R$42-151 mil) — a NZ é, de longe, o destino mais caro e demorado para os gatos.",
+    "quarantine": "Mínimo de 10 dias em instalação aprovada pelo MPI (Pethaven em Pokeno e Qualified Pet Services em Takanini, região de Auckland; Canterbury Quarantine Services em Christchurch). Inspeção por veterinário oficial do MPI em até 72 h após a chegada e no fim dos 10 dias; liberação só em horário comercial (pode passar de 10 dias). É preciso reservar a quarentena ANTES de pedir a permissão de importação (o formulário de reserva assinado vai junto). Vagas esgotam em dez-fev e jun-ago (Pethaven recomenda reservar 4-6 meses antes). Gatos do mesmo dono dividem a unidade; Pethaven não permite visitas (Canterbury permite). Pode haver GST alfandegário sobre o valor dos gatos para quem tem visto temporário.",
+    "steps": [
+      "Agora (2026-2027): confirmar que os gatos têm microchip ISO 11784/11785 de 15 dígitos; manter carteira de vacinação em dia. Vacinas antirrábicas feitas no Brasil NÃO valem para a NZ (precisam ser dadas em país categorizado).",
+      "Escolher o país intermediário de categoria 3. Mais viáveis por terra/voo curto a partir de SC: Uruguai (Montevidéu) ou Argentina (Buenos Aires); Chile (Santiago) tem voo direto da LATAM para Auckland. Escrever ao MPI (animal.imports@mpi.govt.nz) e ao órgão oficial do país escolhido para confirmar o roteiro e quem são os veterinários e laboratórios aprovados.",
+      "Levar os gatos do Brasil ao país intermediário: CVI (Certificado Veterinário Internacional) do MAPA + exigências do país de destino (vacina antirrábica válida, atestado). Gatos de 5-8 kg com caixa provavelmente passam do limite de cabine (normalmente 7-10 kg incluindo a caixa) e vão no porão/carga; por terra (de uma cidade média de SC a Montevidéu ~1.400 km) é uma opção.",
+      "No país de categoria 3, pelo menos ~7 meses antes do embarque para a NZ: veterinário OFICIAL escaneia o microchip (pre-export identification check, Appendix 2B) e o órgão oficial comunica ao MPI pelo sistema APIPs.",
+      "Vacina antirrábica (gato com >= 12 semanas) em país categorizado; se for a primeira dose válida, ela precisa ter sido dada pelo menos 6 meses antes do embarque. Esperar 3-4 semanas.",
+      "Coleta de sangue para sorologia antirrábica (RNATT) em laboratório aprovado (aprovado pela autoridade local, pela UE ou de referência da OMSA), entre 3 e 12 meses antes do embarque; resultado >= 0,5 UI/mL. Se a coleta for entre 3 e 6 meses antes, são precisas 2 leituras oficiais do chip (a 1a >= 6 meses antes do embarque).",
+      "Reservar a quarentena na NZ (depósito ~NZ$345 por pet na Pethaven) e pedir a permissão de importação do MPI (NZ$268,24) online: pedir com pelo menos 8 semanas de antecedência e contar 30 dias úteis de análise.",
+      "Até 30 dias antes do embarque: 1o vermífugo (nematódeos e cestódeos); o 2o pelo menos 14 dias depois do 1o, dentro dos dias finais exigidos. Até 16 dias antes: tratamento contra pulgas e carrapatos com proteção contínua.",
+      "Nos 2 dias antes do embarque: exame clínico por veterinário (saudável, sem parasitas) e endosso oficial dos certificados (Model Veterinary Certificate da categoria 3) pelo órgão oficial do país de exportação.",
+      "Voo: só como carga manifestada (IATA LAR), escalas somente em países categorizados (ex.: Santiago-Auckland direto pela LATAM; evitar escala no Brasil). Avisar a chegada; chegada só em Auckland ou Christchurch.",
+      "Na NZ: transporte direto da área de carga para a quarentena pelo operador; 10+ dias; depois, registrar e cumprir as regras locais do conselho (algumas cidades exigem microchip e castração de gatos)."
+    ],
+    "costs": [
+      {
+        "item": "microchip ISO (se ainda não tiverem) — por gato",
+        "min": 80,
+        "max": 200,
+        "currency": "BRL",
+        "source_ids": [
+          "s9"
+        ]
+      },
+      {
+        "item": "CVI/MAPA + atestados para o país intermediário — por gato",
+        "min": 600,
+        "max": 1500,
+        "currency": "BRL",
+        "source_ids": [
+          "s9"
+        ]
+      },
+      {
+        "item": "ida ao país intermediário (por terra a Montevidéu/Buenos Aires OU aérea a Santiago) — por gato",
+        "min": 500,
+        "max": 3000,
+        "currency": "BRL",
+        "source_ids": [
+          "s9"
+        ]
+      },
+      {
+        "item": "estadia de quem acompanha (2 viagens curtas OU ~7 meses morando) — uma pessoa",
+        "min": 8000,
+        "max": 40000,
+        "currency": "BRL",
+        "source_ids": [
+          "s53"
+        ]
+      },
+      {
+        "item": "veterinário no país de categoria 3 (ID check oficial, vacina, RNATT, vermífugos, antiparasitário, exame, certificação) — por gato",
+        "min": 600,
+        "max": 1500,
+        "currency": "USD",
+        "source_ids": [
+          "s53",
+          "s9"
+        ]
+      },
+      {
+        "item": "frete aéreo como carga + caixa IATA + agente exportador (América do Sul -> Auckland) — por gato",
+        "min": 1500,
+        "max": 4000,
+        "currency": "USD",
+        "source_ids": [
+          "s9"
+        ]
+      },
+      {
+        "item": "assessoria de empresa de pets (opcional) — por gato",
+        "min": 0,
+        "max": 12500,
+        "currency": "BRL",
+        "source_ids": [
+          "s9"
+        ]
+      },
+      {
+        "item": "permissão de importação do MPI (1 pedido)",
+        "min": 268.24,
+        "max": 536.48,
+        "currency": "NZD",
+        "source_ids": [
+          "s5"
+        ]
+      },
+      {
+        "item": "quarentena de 10 dias (exemplo: 2 gatos dividindo unidade) — por gato",
+        "min": 900,
+        "max": 2000,
+        "currency": "NZD",
+        "source_ids": [
+          "s7",
+          "s54"
+        ]
+      },
+      {
+        "item": "veterinário oficial do MPI na quarentena (NZ$249,37/h) — por gato",
+        "min": 200,
+        "max": 450,
+        "currency": "NZD",
+        "source_ids": [
+          "s5"
+        ]
+      }
+    ],
+    "source_ids": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s22",
+      "s52",
+      "s53",
+      "s7",
+      "s54"
+    ]
+  },
+  "consultancies": {
+    "regulation": "Pela Immigration Advisers Licensing Act 2007, qualquer pessoa que dê conselho de imigração sobre a NZ — dentro ou fora do país, inclusive no Brasil — precisa de licença da Immigration Advisers Authority (IAA), salvo isentos (advogados com certificado prático na NZ, alguns funcionários públicos etc.). Licença é individual (empresas não são licenciadas), dura 1 ano e pode ser 'full' ou 'limited'. Agências de intercâmbio podem vender curso, mas não podem orientar o visto se não forem licenciadas.",
+    "how_to_verify": [
+      "Pedir o nome completo e o número de licença do adviser (não da empresa).",
+      "Conferir no registro online da IAA (iaa.govt.nz) se a licença está vigente e se é full ou limited.",
+      "Se for advogado, conferir no registro da New Zealand Law Society.",
+      "Exigir contrato escrito com escopo e honorários antes de pagar (exigência do Code of Conduct).",
+      "Lembrar: candidatar-se direto no site da INZ é possível e as taxas oficiais estão publicadas lá."
+    ],
+    "entities": [
+      {
+        "name": "Immigration Advisers Authority (IAA) — registro de advisers licenciados",
+        "kind": "registro",
+        "url": "https://www.iaa.govt.nz/for-migrants",
+        "notes": "Órgão regulador; recebe denúncias de advisers sem licença."
+      },
+      {
+        "name": "Immigration New Zealand (INZ)",
+        "kind": "orgao-oficial",
+        "url": "https://www.immigration.govt.nz/work/protecting-yourself-from-immigration-scams/",
+        "notes": "Taxas oficiais e alertas de golpe."
+      },
+      {
+        "name": "New Zealand Law Society — Find a lawyer",
+        "kind": "registro",
+        "url": "https://www.lawsociety.org.nz/",
+        "notes": "Advogados de imigração neozelandeses (isentos de licença IAA)."
+      },
+      {
+        "name": "New Zealand Association for Migration and Investment (NZAMI)",
+        "kind": "associacao",
+        "url": "https://www.nzami.co.nz/",
+        "notes": "Associação profissional de advisers; filiação não substitui a licença."
+      }
+    ],
+    "scam_alerts": [
+      "Ninguém pode cobrar por uma vaga de emprego: a INZ recusa o AEWV se houver pagamento ao empregador ou intermediário.",
+      "Desconfie de 'garantia de visto' ou 'vaga garantida com patrocínio' vendida por agência no Brasil.",
+      "'Consultor' brasileiro sem número de licença IAA atua ilegalmente — e você perde dinheiro e pode ter o pedido recusado.",
+      "Não existe atalho para trazer gatos direto do Brasil: quem prometer isso está errado ou mentindo.",
+      "Golpes de aluguel no Trade Me/Facebook: nunca pague caução antes de ver o imóvel; caução vai para a Tenancy Services."
+    ]
+  },
+  "citizenship": {
+    "years": 5,
+    "requirements": [
+      "Ter residência (direito de morar indefinidamente na NZ)",
+      "Presença física de pelo menos 1.350 dias como residente nos 5 anos anteriores ao pedido e pelo menos 240 dias em cada período de 12 meses (mais de 4 meses fora num ano pode reprovar)",
+      "Ter cumprido as condições da residência impostas pela INZ",
+      "Bom caráter; entender direitos e deveres de cidadão; conseguir conversar em inglês básico",
+      "Intenção de continuar morando na NZ",
+      "Taxa de NZ$641 por adulto (desde 28/08/2026; criança NZ$320)"
+    ],
+    "dual_allowed": true,
+    "source_ids": [
+      "s50",
+      "s51",
+      "s20",
+      "s43"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Bringing cats and dogs to NZ (requisitos mudaram: IHS 2026)",
+      "url": "https://www.mpi.govt.nz/bring-send-to-nz/pets-travelling-to-nz/bringing-cats-and-dogs-to-nz",
+      "publisher": "Ministry for Primary Industries (MPI)",
+      "kind": "oficial",
+      "topic": "pets",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação 04/12/2026: IHS revisado emitido 12/05/2026, em vigor 01/07/2026, transição de 9 meses; a partir de 01/04/2027 todos no IHS 2026, com checagem oficial de ID >= 6 meses antes da exportação (países cat. 2 e 3); por isso checagens exigidas desde 01/10/2026."
+    },
+    {
+      "id": "s2",
+      "title": "Import Health Standard: Cats and Dogs 2026 (CATSDOGS.GEN)",
+      "url": "https://www.mpi.govt.nz/dmsdocument/71909-Cats-and-Dogs-2026-Import-Health-Standard",
+      "publisher": "MPI",
+      "kind": "oficial",
+      "topic": "pets",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação 04/12/2026: PDF do IHS não baixável aqui (proxy), mas as regras foram confirmadas no guia passo a passo do MPI (s52) e no checklist oficial de gatos da categoria 3 (s53): só países categorizados; ID check por veterinário oficial em país categorizado >= 6 meses antes do embarque; vacina, tratamentos e coleta do RNATT em país categorizado, coleta 3-12 meses antes; 1o vermífugo nos 30 dias antes e 2o nos 5 dias antes; antipulgas nos 16 dias antes; exame nos 2 dias antes; carga no porão; quarentena >= 10 dias; chegada só Auckland/Christchurch."
+    },
+    {
+      "id": "s3",
+      "title": "MPI Specified Approvals for Animal Import Health Standards (MPI-STD-SAA), Schedule 9",
+      "url": "https://www.mpi.govt.nz/dmsdocument/2040/direct",
+      "publisher": "MPI",
+      "kind": "oficial",
+      "topic": "pets",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação 04/12/2026: MPI-STD-SAA datado de 13/05/2026, Schedule 9. Categoria 3 inclui Argentina, Chile e Uruguai (e Portugal, Espanha, Itália, EUA, Canadá...). BRASIL NÃO CONSTA em nenhuma categoria."
+    },
+    {
+      "id": "s4",
+      "title": "Cats and dogs 2021 - Import Health Standard (válido até 01/04/2027)",
+      "url": "https://www.mpi.govt.nz/dmsdocument/1574-Cats-and-dogs-2021-Import-Health-Standard",
+      "publisher": "MPI",
+      "kind": "oficial",
+      "topic": "pets",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "Não reaberto em 04/12/2026 (PDF bloqueado). Regra antiga (residência de 6 meses no país de exportação) só vale até 31/03/2027 — irrelevante para viagem em 2029-2031."
+    },
+    {
+      "id": "s5",
+      "title": "Fees and charges when bringing pets to NZ",
+      "url": "https://www.mpi.govt.nz/bring-send-to-nz/pets-travelling-to-nz/fees-and-charges-when-bringing-pets-to-nz",
+      "publisher": "MPI",
+      "kind": "oficial",
+      "topic": "pets",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação 04/12/2026: permissão de importação NZ$268,24 c/ GST (+NZ$178,83/h após 1,5 h); inspeção na fronteira NZ$374,05 (1o animal) e NZ$124,68 (adicional); veterinário do MPI em quarentena NZ$249,37/h; quarentena: contatar operadores."
+    },
+    {
+      "id": "s6",
+      "title": "Quarantine facilities for cats and dogs",
+      "url": "https://www.mpi.govt.nz/resources-and-forms/registers-and-lists/registered-quarantine-facilities",
+      "publisher": "MPI",
+      "kind": "oficial",
+      "topic": "pets",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação 04/12/2026: página aberta. Pethaven (Pokeno) e Qualified Pet Services (Takanini) em Auckland; Canterbury Quarantine Services em Christchurch; custos: contatar operadores."
+    },
+    {
+      "id": "s7",
+      "title": "Pethaven Quarantine - Help Centre (depósito por pet)",
+      "url": "https://www.pethavenquarantine.co.nz/help-centre",
+      "publisher": "Pethaven Quarantine (empresa privada)",
+      "kind": "secundaria",
+      "topic": "pets",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação 04/12/2026: depósito NZ$300 + GST (NZ$345) por pet; mínimo 10 dias; reservar 4-6 meses antes; ID check 6 meses antes da partida; gatos da mesma família dividem a unidade; sem visitas (biossegurança); despachante aduaneiro incluído; GST alfandegário pode ser cobrado sobre o valor comercial do pet, especialmente de quem tem visto temporário; entrega por estrada em Auckland/Hamilton."
+    },
+    {
+      "id": "s8",
+      "title": "Importing Pets to NZ: MPI Standards (estimativa de custo da quarentena)",
+      "url": "https://www.petrescue.org.nz/importing-pets-to-nz-mpi-standards",
+      "publisher": "Pet Rescue NZ",
+      "kind": "secundaria",
+      "topic": "pets",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "Não reaberta em 04/12/2026. Faixa de quarentena NZ$1.500-2.500 por animal não confirmada; substituída por s54 (secundária) e pelo fato de que gatos do mesmo dono dividem a unidade (s7)."
+    },
+    {
+      "id": "s9",
+      "title": "Tabela 2026: custo de levar pet para 15 países",
+      "url": "https://transporteinternacionalpet.com.br/artigos/tabela-custos-transporte-pet-por-destino",
+      "publisher": "Transporte Internacional Pet (site comercial)",
+      "kind": "secundaria",
+      "topic": "pets",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "Não reaberta em 04/12/2026 (site comercial). Faixa R$18-40 mil por pet para o processo completo coerente com a soma dos itens do arquivo (~R$18-57 mil por gato)."
+    },
+    {
+      "id": "s10",
+      "title": "Who can apply for a working holiday visa (lista de países)",
+      "url": "https://www.immigration.govt.nz/work/working-holiday-visas/who-can-apply-for-a-working-holiday-visa/",
+      "publisher": "Immigration New Zealand (INZ)",
+      "kind": "oficial",
+      "topic": "visto",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação 04/12/2026: página da lista de países com acordo de working holiday aberta (18-30 anos, até 35 para alguns); Brasil confirmado pela página própria do visto (s11)."
+    },
+    {
+      "id": "s11",
+      "title": "Brazil Working Holiday Visa",
+      "url": "https://immigration.govt.nz/visas/brazil-working-holiday-visa",
+      "publisher": "INZ",
+      "kind": "oficial",
+      "topic": "visto",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação 04/12/2026: página aberta. 18-30 anos, 300 vagas/ano, 12 meses, NZ$4.200 de fundos, taxa a partir de NZ$770, 80% em 3 semanas, máx. 3 meses por empregador, estudo até 6 meses, 'closed for 2026'. 'Se você tem parceiro... ele precisa pedir o próprio visto' (sem dependente). Só empregos temporários; pode ser empregado ou 'contract for services', mas não dono de negócio. Entrar em até 12 meses após a emissão."
+    },
+    {
+      "id": "s12",
+      "title": "Accredited Employer Work Visa (AEWV)",
+      "url": "https://www.immigration.govt.nz/visas/accredited-employer-work-visa/",
+      "publisher": "INZ",
+      "kind": "oficial",
+      "topic": "visto",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação 04/12/2026: taxa NZ$1.540, 80% em 5 semanas, até 5 anos (3 anos skill 4-5), >= 30 h/semana com empregador credenciado, salário de mercado, 2 anos de experiência OU qualificação nível 4+ na mesma área (bacharelado+ vale em qualquer área), inglês para skill 3-5. Para brasileiros a INZ pede a carteira de trabalho como prova de experiência."
+    },
+    {
+      "id": "s13",
+      "title": "Bringing family if you have an AEWV",
+      "url": "https://www.immigration.govt.nz/process-to-apply/once-you-have-a-visa/bringing-family-to-new-zealand/bringing-family-if-you-have-a-work-visa/bringing-family-if-you-have-an-accredited-employer-work-visa-aewv/",
+      "publisher": "INZ",
+      "kind": "oficial",
+      "topic": "visto",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação 04/12/2026: Partner of a Worker Work Visa se skill 1-3 (ou NOL) e >= NZ$28,00/h (80% da mediana); qualquer função >= NZ$52,50/h; Green List >= NZ$35,00/h; filhos >= NZ$58.240/ano. Abaixo de NZ$28/h, parceiro só visitante."
+    },
+    {
+      "id": "s14",
+      "title": "Skilled Migrant Category Resident Visa",
+      "url": "https://www.immigration.govt.nz/visas/skilled-migrant-category-resident-visa/",
+      "publisher": "INZ",
+      "kind": "oficial",
+      "topic": "residencia",
+      "checked_at": "2026-12-04",
+      "verification": "corrigido",
+      "notes": "Revalidação 04/12/2026: taxa NZ$6.450; até 55 anos; 3 caminhos. Pontos: diploma estrangeiro nível 7 (bacharelado) = 4 pontos, honours/pós = 4, mestrado = 5, doutorado = 6 (IQA exigida); 'não se pode pontuar qualificação não-grau de nível 7 ou abaixo'. Experiência na NZ: 1 ano = 1 pt, 1,5 ano = 2 pts, 2 anos = 3 pts. Antes o arquivo dizia que com bacharelado (4 pts) seriam precisos 2 anos na NZ (3 pts); corrigido para 1,5 ano (2 pts) — basta somar 6. Parceiro e filhos >= 16 anos também precisam de inglês ou comprar aulas. Pontuação mínima de IELTS não exibida nesta página (link para requisitos de inglês)."
+    },
+    {
+      "id": "s15",
+      "title": "The SMC wage threshold",
+      "url": "https://www.immigration.govt.nz/live/resident-visas-to-live-in-new-zealand/skilled-residence-pathways-in-new-zealand/skilled-migrant-category-pathway-to-residence/pay-rates-for-the-skilled-migrant-category-resident-visa/",
+      "publisher": "INZ",
+      "kind": "oficial",
+      "topic": "residencia",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação 04/12/2026: desde 09/03/2026 limiar SMC NZ$35,00/h (= mediana salarial usada pela INZ); 1,1x = 38,50; 1,2x (Amber) = 42,00; 1,5x = 52,50; 2x = 70,00; 3x = 105,00. O limiar fica fixado na data em que a experiência qualificada começa a contar."
+    },
+    {
+      "id": "s16",
+      "title": "Red and Amber List occupations (SMC Skilled Work Experience)",
+      "url": "https://www.immigration.govt.nz/live/resident-visas-to-live-in-new-zealand/skilled-residence-pathways-in-new-zealand/skilled-migrant-category-pathway-to-residence/red-and-amber-list-occupations/",
+      "publisher": "INZ",
+      "kind": "oficial",
+      "topic": "residencia",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação 04/12/2026: página aberta; Red List não elegível ao caminho Skilled Work Experience e Amber List exige 1,2x o limiar (NZ$42,00/h)."
+    },
+    {
+      "id": "s17",
+      "title": "Fee Paying Student Visa",
+      "url": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/",
+      "publisher": "INZ",
+      "kind": "oficial",
+      "topic": "visto",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação 04/12/2026: taxa a partir de NZ$850, 80% em ~5 semanas, até 4 anos, trabalho até 25 h/semana no período letivo e integral nas férias. Fundos de NZ$20.000/ano conferidos na revisão anterior (resumo desta vez não exibiu o número)."
+    },
+    {
+      "id": "s18",
+      "title": "Partner of a Student Work Visa",
+      "url": "https://www.immigration.govt.nz/visas/partner-of-a-student-work-visa/",
+      "publisher": "INZ",
+      "kind": "oficial",
+      "topic": "visto",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação 04/12/2026: taxa a partir de NZ$1.630, 80% em 5 semanas, fundos >= NZ$4.200; só se o estudante cursar qualificação elegível (detalhe nível 9-10 / 7-8 Green List não reexibido no resumo)."
+    },
+    {
+      "id": "s19",
+      "title": "Minimum wage rates and types",
+      "url": "https://www.employment.govt.nz/pay-and-hours/pay-and-wages/minimum-wage/minimum-wage-rates-and-types",
+      "publisher": "Employment New Zealand (MBIE)",
+      "kind": "oficial",
+      "topic": "emprego",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação 04/12/2026: adulto NZ$23,95/h; starting-out e training NZ$19,16/h."
+    },
+    {
+      "id": "s20",
+      "title": "GNT002 Application for New Zealand citizenship by grant - Adult",
+      "url": "https://www.govt.nz/assets/Documents/Passports-citizenship-and-identity/Application-for-NZ-citizenship-adult.pdf",
+      "publisher": "Department of Internal Affairs (govt.nz)",
+      "kind": "oficial",
+      "topic": "cidadania",
+      "checked_at": "2026-12-04",
+      "verification": "corrigido",
+      "notes": "Revalidação 04/12/2026: formulário antigo; a taxa NZ$560 estava desatualizada — desde 28/08/2026 a taxa adulta é NZ$641 (ver s51). Requisitos de presença confirmados em s50."
+    },
+    {
+      "id": "s21",
+      "title": "Required criteria and qualifications to work in real estate",
+      "url": "https://www.rea.govt.nz/real-estate-professionals/apply-for-your-licence/required-criteria-and-qualifications-to-work-in-real-estate",
+      "publisher": "Real Estate Authority (REA)",
+      "kind": "oficial",
+      "topic": "emprego",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação 04/12/2026: página aberta; licença exige 18+ anos, ser \"fit and proper\", antecedentes e as qualificações NZ Certificate exigidas para Salesperson (Level 4)."
+    },
+    {
+      "id": "s22",
+      "title": "Requirement documents for bringing pets to NZ",
+      "url": "https://www.mpi.govt.nz/bring-send-to-nz/pets-travelling-to-nz/requirement-documents-for-bringing-pets-to-nz",
+      "publisher": "MPI",
+      "kind": "oficial",
+      "topic": "pets",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "Não reaberta em 04/12/2026; as mesmas datas (IHS 2026 obrigatório a partir de 01/04/2027; ID checks desde 01/10/2026) estão confirmadas em s1."
+    },
+    {
+      "id": "s23",
+      "title": "Rent Prices in New Zealand 2026 — Median Rents by City (dados Tenancy Services)",
+      "url": "https://moneybalance.co.nz/personal-finance/cost-of-living/rent-prices-nz",
+      "publisher": "MoneyBalance (compila bond data da Tenancy Services)",
+      "kind": "secundaria",
+      "topic": "custo de vida",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação 04/12/2026 (atualizada 19/09/2026): jul/2026, todos os tipos: Auckland NZ$640/sem, Wellington 560, Christchurch 550; nacional NZ$590; 2 quartos nacional NZ$550. Os aluguéis de 2 quartos por cidade no arquivo são estimativas abaixo da mediana \"todos os tipos\" (coerente: 3-4 quartos puxam a mediana para cima)."
+    },
+    {
+      "id": "s24",
+      "title": "Cost of Living in Auckland (Nov 2026)",
+      "url": "https://www.numbeo.com/cost-of-living/in/Auckland",
+      "publisher": "Numbeo",
+      "kind": "secundaria",
+      "topic": "custo de vida",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação 04/12/2026 (Numbeo nov/2026): pessoa só sem aluguel NZ$1.858,8 (~US$1.008); família de 4 NZ$6.720,1 (~US$3.647); 1 quarto no centro ~NZ$2.176. Custo para 2 pessoas sem aluguel (NZ$2.900-3.300) coerente (~1,6-1,8x pessoa só)."
+    },
+    {
+      "id": "s25",
+      "title": "Tax rates for individuals (a partir de 1 de abril de 2025)",
+      "url": "https://www.ird.govt.nz/income-tax/income-tax-for-individuals/tax-codes-and-tax-rates-for-individuals/tax-rates-for-individuals",
+      "publisher": "Inland Revenue (IRD)",
+      "kind": "oficial",
+      "topic": "impostos",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação 04/12/2026: tabela desde 01/04/2025 confirmada (10,5% até 15.600; 17,5% até 53.500; 30% até 78.100; 33% até 180.000; 39% acima). Líquidos do arquivo recalculados com essa tabela + ACC 1,75%: NZ$49.816 -> 3.443/mês; 31.135 -> 2.186; 73.000 -> 4.800; 52.500 -> ~3.616. Não inclui o crédito IETC (~NZ$43/mês para renda 24-70 mil)."
+    },
+    {
+      "id": "s26",
+      "title": "ACC earners' levy rates",
+      "url": "https://www.ird.govt.nz/income-tax/income-tax-for-individuals/acc-clients-and-carers/acc-earners-levy-rates",
+      "publisher": "IRD",
+      "kind": "oficial",
+      "topic": "impostos",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação 04/12/2026: ACC earners levy 1,75% de 01/04/2026 a 31/03/2027 (teto de renda NZ$156.641); 1,83% a partir de 01/04/2027 (teto NZ$160.244)."
+    },
+    {
+      "id": "s27",
+      "title": "Digital Marketing Specialist Salary in NZ (Nov 2026)",
+      "url": "https://www.seek.co.nz/career-advice/role/digital-marketing-specialist/salary",
+      "publisher": "SEEK NZ",
+      "kind": "secundaria",
+      "topic": "emprego",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação 04/12/2026 (SEEK dez/2026): Digital Marketing Specialist NZ$70-90 mil/ano."
+    },
+    {
+      "id": "s28",
+      "title": "Sales Administrator salary (inclui Retail Sales Associate ~NZ$55 mil)",
+      "url": "https://www.seek.co.nz/career-advice/role/sales-administrator/salary",
+      "publisher": "SEEK NZ",
+      "kind": "secundaria",
+      "topic": "emprego",
+      "checked_at": "2026-12-04",
+      "verification": "corrigido",
+      "notes": "Revalidação 04/12/2026: a página é de Sales Administrator (NZ$65-75 mil; média no setor Retail & Consumer Products NZ$47.284). O \"Retail Sales Associate ~55 mil\" citado antes não está nela. Faixa de vendas no varejo (NZ$50-55 mil) mantida porque o piso é o salário mínimo (40 h = NZ$49.816) e a média do varejo fica perto disso."
+    },
+    {
+      "id": "s29",
+      "title": "Unemployment rate (indicador oficial)",
+      "url": "https://www.stats.govt.nz/indicators/unemployment-rate",
+      "publisher": "Stats NZ",
+      "kind": "oficial",
+      "topic": "emprego",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação 04/12/2026: 5,7% no trimestre de setembro de 2026 (dessazonalizado), +0,1 p.p.; 174 mil desempregados."
+    },
+    {
+      "id": "s30",
+      "title": "Corolla GX Hybrid Hatch — preço NZ",
+      "url": "https://nzautocar.co.nz/vehicles/corolla-gx-hybrid-hatch",
+      "publisher": "NZ Autocar",
+      "kind": "secundaria",
+      "topic": "poder de compra",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação 04/12/2026: página aberta (atualizada 03/12/2026): Corolla GX Hybrid Hatch NZ$37.690 RRP/driveaway. Anúncio de concessionária no Trade Me de um 2026 GX hybrid: NZ$38.990 com custos de estrada."
+    },
+    {
+      "id": "s31",
+      "title": "New Zealand Used Car Market Report 2026",
+      "url": "https://moku.nz/new-zealand-used-car-market-report-2026",
+      "publisher": "Moku NZ (dados AutoGrab)",
+      "kind": "secundaria",
+      "topic": "poder de compra",
+      "checked_at": "2026-12-04",
+      "verification": "corrigido",
+      "notes": "Revalidação: antes car_used = Toyota Aqua ~2014-2016 NZ$11.000 (fonte só lida em resumo). O preço do Aqua confere (Trade Me: mediana NZ$10.622, ano mais anunciado 2014), mas um Aqua de ~10-12 anos não é seminovo e subestima o poder de compra; referência trocada para Corolla hatch 2019-2020 (s49). Fonte não reaberta; mantida só como contexto."
+    },
+    {
+      "id": "s32",
+      "title": "REINZ NZ Property Report — October 2026",
+      "url": "https://wellingtonresidential.co.nz/wp-content/uploads/2026/11/REINZ_NZ_Property_Report_October_2026.pdf",
+      "publisher": "REINZ (republicado por imobiliária)",
+      "kind": "secundaria",
+      "topic": "poder de compra",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação 04/12/2026: relatório REINZ out/2026 aberto: mediana nacional NZ$763.000 (-3,4% a/a); Auckland -7,6% a/a. Valores regionais (Auckland NZ$955 mil, Waikato NZ$730 mil) não reexibidos no resumo."
+    },
+    {
+      "id": "s33",
+      "title": "Ordinarily resident in New Zealand (compra de imóvel residencial)",
+      "url": "https://www.linz.govt.nz/guidance/overseas-investment/who-needs-consent-invest/ordinarily-resident-new-zealand",
+      "publisher": "Land Information New Zealand (LINZ)",
+      "kind": "oficial",
+      "topic": "poder de compra",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação 04/12/2026: comprar moradia sem consentimento exige visto de residência + ter morado 12 meses na NZ + residência fiscal (>183 dias) nesse período."
+    },
+    {
+      "id": "s34",
+      "title": "Loan-to-value ratio restrictions FAQ",
+      "url": "https://www.rbnz.govt.nz/regulation-and-supervision/oversight-of-banks/standards-and-requirements-for-banks/macroprudential-policy/loan-to-value-ratio-restrictions",
+      "publisher": "Reserve Bank of New Zealand",
+      "kind": "oficial",
+      "topic": "poder de compra",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação 04/12/2026: regras LVR vigentes — no máximo 25% dos novos empréstimos a quem vai morar no imóvel podem ter LVR > 80% (entrada < 20%); investidores 10% acima de 70%. Na prática, 20% de entrada é a regra; menos que isso é exceção do banco."
+    },
+    {
+      "id": "s35",
+      "title": "Fiji Airways — tarifas Auckland-Nadi",
+      "url": "https://www.fijiairways.com/en-nz/flights-to-fiji",
+      "publisher": "Fiji Airways",
+      "kind": "secundaria",
+      "topic": "viagem",
+      "checked_at": "2026-12-04",
+      "verification": "corrigido",
+      "notes": "Revalidação 04/12/2026: Fiji Airways anuncia ida e volta a partir de NZ$699 (antes citado NZ$751). Exemplo para 2 pessoas (NZ$2.300 com 3 noites) mantido: 2 x ~NZ$700-750 + hotel simples ~NZ$200-300/noite."
+    },
+    {
+      "id": "s36",
+      "title": "Global Peace Index 2026",
+      "url": "https://www.economicsandpeace.org/wp-content/uploads/2026/06/Global-Peace-Index-2026-Report.pdf",
+      "publisher": "Institute for Economics & Peace",
+      "kind": "secundaria",
+      "topic": "seguranca",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação 04/12/2026: GPI 2026 — NZ em 2o lugar (1,343), atrás da Islândia (1,161)."
+    },
+    {
+      "id": "s37",
+      "title": "Police Quarterly Performance Report Q4 (abr-jun 2026)",
+      "url": "https://www.police.govt.nz/sites/default/files/publications/police-quarterly-performance-report-q4-1-april-30-june-2026.pdf",
+      "publisher": "New Zealand Police",
+      "kind": "oficial",
+      "topic": "seguranca",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "Não reaberto em 04/12/2026 (PDF da polícia). Mantido só como contexto."
+    },
+    {
+      "id": "s38",
+      "title": "Eligibility for publicly funded health services",
+      "url": "https://www.healthnz.govt.nz/hospitals-services/eligibility-subsidies/publicly-funded-health-services",
+      "publisher": "Health New Zealand | Te Whatu Ora",
+      "kind": "oficial",
+      "topic": "saude",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação 04/12/2026: página agora em healthnz.govt.nz; base legal nova: Healthy Futures (Pae Ora) (Eligibility) Regulations 2026; visto de trabalho válido por 2 anos ou mais continua dando elegibilidade (reg. 6)."
+    },
+    {
+      "id": "s39",
+      "title": "Parental leave payments",
+      "url": "https://www.employment.govt.nz/pay-and-hours/pay-and-wages/leave-and-holiday-pay/parental-leave-payments",
+      "publisher": "Employment New Zealand",
+      "kind": "oficial",
+      "topic": "familia",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação 04/12/2026: pagamento máximo NZ$811,05/semana; exige ser cuidador principal e ter trabalhado média de 10 h/semana no período exigido."
+    },
+    {
+      "id": "s40",
+      "title": "Time limit for driving on an overseas car licence",
+      "url": "https://www.nzta.govt.nz/travelling-on-our-roads/visitors-and-new-residents/driving-on-nz-roads/time-limit-extended-for-driving-on-an-overseas-licence",
+      "publisher": "NZ Transport Agency Waka Kotahi",
+      "kind": "oficial",
+      "topic": "leis",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação 04/12/2026: quem chega a partir de 01/11/2026 pode dirigir 12 meses com a habilitação estrangeira (antes 18); depois converter ou parar; CNH não inglesa precisa de tradução aprovada ou PID."
+    },
+    {
+      "id": "s41",
+      "title": "Charging a pet bond",
+      "url": "https://www.tenancy.govt.nz/rent-bond-and-bills/bond/charging-a-bond/charging-a-pet-bond",
+      "publisher": "Tenancy Services (MBIE)",
+      "kind": "oficial",
+      "topic": "leis",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação 04/12/2026: desde 01/12/2025 o locador pode cobrar caução pet (máximo 2 semanas de aluguel) se consentir com o pet."
+    },
+    {
+      "id": "s42",
+      "title": "For migrants — Immigration Advisers Authority",
+      "url": "https://www.iaa.govt.nz/for-migrants",
+      "publisher": "Immigration Advisers Authority (IAA)",
+      "kind": "oficial",
+      "topic": "consultorias",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação 04/12/2026: só advisers licenciados pela IAA (ou isentos) podem dar conselho de imigração; ilegal para não licenciados; registro público na IAA."
+    },
+    {
+      "id": "s43",
+      "title": "Emenda Constitucional nº 131/2023",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc131.htm",
+      "publisher": "Presidência da República (Planalto)",
+      "kind": "oficial",
+      "topic": "cidadania",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação 04/12/2026: EC 131 (03/10/2023) suprimiu a perda da nacionalidade brasileira pela aquisição de outra."
+    },
+    {
+      "id": "s44",
+      "title": "Partner of a Worker Work Visa",
+      "url": "https://www.immigration.govt.nz/visas/partner-of-a-worker-work-visa/",
+      "publisher": "INZ",
+      "kind": "oficial",
+      "topic": "visto",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação 04/12/2026: Partner of a Worker Work Visa a partir de NZ$1.630; 80% em 5 semanas; mesma duração do visto do parceiro; trabalho aberto."
+    },
+    {
+      "id": "s45",
+      "title": "Voos LATAM São Paulo-Santiago",
+      "url": "https://www.latamairlines.com/br/pt/destinos/chile/voos-de-sao-paulo-para-santiago",
+      "publisher": "LATAM",
+      "kind": "secundaria",
+      "topic": "viagem",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "Não reaberto em 04/12/2026. Tarifa GRU-SCL-AKL total não confirmada: estimativa R$4.500-8.000 só ida por pessoa."
+    },
+    {
+      "id": "s46",
+      "title": "Request to keep a pet at a rental property (formulário)",
+      "url": "https://www.tenancy.govt.nz/assets/forms-templates/request-to-keep-a-pet-at-a-rental-property-12371.pdf",
+      "publisher": "Tenancy Services",
+      "kind": "oficial",
+      "topic": "leis",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "Formulário não reaberto; regras de caução (até 4 semanas) e caução pet (até 2 semanas) conferidas na página s41 e no Residential Tenancies Act."
+    },
+    {
+      "id": "s47",
+      "title": "Obter passaporte comum para brasileiro",
+      "url": "https://www.gov.br/pt-br/servicos/obter-passaporte-comum-para-brasileiro",
+      "publisher": "Polícia Federal (gov.br)",
+      "kind": "oficial",
+      "topic": "passaporte",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação 04/12/2026: taxa do passaporte comum R$257,25; 6-10 dias úteis."
+    },
+    {
+      "id": "s48",
+      "title": "2026 opening dates for capped Working Holiday Schemes confirmed",
+      "url": "https://www.immigration.govt.nz/about-us/news-centre/2026-opening-dates-for-capped-working-holiday-schemes-confirmed/",
+      "publisher": "Immigration New Zealand",
+      "kind": "oficial",
+      "topic": "visto",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Brasil: abertura em 08/10/2026, 300 vagas (em 2025 também foi 08/10). A cota fica aberta até preencher; data de 2027+ é anunciada no início de cada ano."
+    },
+    {
+      "id": "s49",
+      "title": "Toyota Corolla for sale | New & Used | Trade Me Motors",
+      "url": "https://www.trademe.co.nz/a/motors/cars/toyota/corolla",
+      "publisher": "Trade Me",
+      "kind": "secundaria",
+      "topic": "poder_compra",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "04/12/2026: 1.599 anúncios; mediana de anúncio NZ$16.943 (todos os anos, 1970-2026); exemplos: Corolla GX 2019 NZ$18.890, Corolla WXB Hybrid 2022 NZ$34.990; GX Hybrid Hatch 2022 NZ$25.995 (anúncio). Toyota Aqua (página /toyota/aqua): mediana NZ$10.622, ano mais comum 2014."
+    },
+    {
+      "id": "s50",
+      "title": "Presence in NZ requirements",
+      "url": "https://www.govt.nz/browse/passports-citizenship-and-identity/nz-citizenship/requirements-for-nz-citizenship/presence-requirements/",
+      "publisher": "Department of Internal Affairs (govt.nz)",
+      "kind": "oficial",
+      "topic": "cidadania",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Morar como residente nos últimos 5 anos; presença física de >= 240 dias em cada período de 12 meses e 1.350 dias nos 5 anos; mais de 4 meses fora em 12 meses ou >15 meses fora no total pode reprovar; intenção de continuar na NZ."
+    },
+    {
+      "id": "s51",
+      "title": "Citizenship fees",
+      "url": "https://www.govt.nz/browse/passports-citizenship-and-identity/nz-citizenship/citizenship-fees/",
+      "publisher": "Department of Internal Affairs (govt.nz)",
+      "kind": "oficial",
+      "topic": "cidadania",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Desde 28/08/2026: cidadania por concessão adulto NZ$641; criança NZ$320."
+    },
+    {
+      "id": "s52",
+      "title": "Step-by-step guide to bringing cats and dogs to NZ (2026 process)",
+      "url": "https://www.mpi.govt.nz/bring-send-to-nz/pets-travelling-to-nz/bringing-cats-and-dogs-to-nz/bringing-cats-and-dogs-to-nz-using-the-2026-import-health-standard/step-by-step-guide-to-bringing-cats-and-dogs-to-nz-2026",
+      "publisher": "MPI",
+      "kind": "oficial",
+      "topic": "pets",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Só países categorizados (cat. 1 Austrália; 2 livres de raiva; 3 raiva ausente/controlada; lista na Schedule 9). Residência de 6 meses só para categoria 2. ID check >= 6 meses antes (cat. 2 e 3). Quarentena mínima de 10 dias em instalação aprovada (exceto Austrália); reserva acompanha o pedido de permissão. Chegada aérea só por Auckland ou Christchurch."
+    },
+    {
+      "id": "s53",
+      "title": "Bringing your cat from a category 3 country to New Zealand: Support document and checklist",
+      "url": "https://www.mpi.govt.nz/dmsdocument/72289-Bringing-your-cat-from-a-category-3-country-to-New-Zealand-Support-document-and-checklist",
+      "publisher": "MPI",
+      "kind": "oficial",
+      "topic": "pets",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Todos os tratamentos e a coleta do RNATT por veterinário em país de categoria 1, 2 ou 3; RNATT 3-12 meses antes; microchip escaneado por veterinário oficial em país categorizado (>= 6 meses antes do embarque; 2 leituras se o RNATT for 3-6 meses antes); vacinação antirrábica contínua; vermífugo nos 30 e 5 dias antes; antipulgas/carrapatos nos 16 dias antes; exame nos 2 dias antes; 21 dias sem contato com gatos doentes; viagem no porão. O checklist não fala de residência mínima para a categoria 3 nem proíbe ida a país não categorizado — confirmar com o MPI."
+    },
+    {
+      "id": "s54",
+      "title": "New Zealand Pet Quarantine & Travel Costs",
+      "url": "https://www.petrelocation.com/blog/post/new-zealand-pet-quarantine-travel-costs",
+      "publisher": "PetRelocation",
+      "kind": "secundaria",
+      "topic": "pets",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "10 dias de quarentena para um cão pequeno em canil básico ~NZ$1.000 (artigo sem data). Operadores só informam preço sob consulta."
+    }
+  ]
+}

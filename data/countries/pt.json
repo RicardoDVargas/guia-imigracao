@@ -1,0 +1,1763 @@
+{
+  "code": "pt",
+  "name": "Portugal",
+  "currency": "EUR",
+  "language": "Português",
+  "updated_at": "2026-12-04",
+  "summary": {
+    "verdict": "Portugal continua sendo o país mais fácil para brasileiros se adaptarem (mesma língua, documentos brasileiros sem tradução, voos diretos, comunidade brasileira enorme, país muito seguro), mas ficou mais difícil entrar e mais demorado virar cidadão: desde 2025 não existe mais visto de procura de trabalho para a maioria dos perfis nem 'entrar como turista e regularizar', e desde 19/05/2026 a naturalização exige 7 anos de residência legal contados pelos títulos (não pelo pedido). A rota mais realista é chegar com visto de estudo (licenciatura, ex.: Psicologia, e/ou mestrado/pós) ou com contrato de trabalho pré-acordado com empresa portuguesa. O poder de compra é o ponto fraco: salários de entrada perto de 920–1.300 € brutos com aluguéis altos em Lisboa/Porto; Braga ou Leiria equilibram melhor.",
+    "pros": [
+      "Mesma língua: sem tradução juramentada de documentos brasileiros e integração rápida no trabalho (vendas e atendimento valorizam o português).",
+      "Muito seguro: 7.º país mais pacífico do mundo no Global Peace Index 2026.",
+      "Regime CPLP ainda dá facilidades no visto (sem parecer prévio da AIMA; meios de subsistência podem ser substituídos por termo de responsabilidade).",
+      "IRS Jovem até 35 anos: isenção de 100% do IRS no 1.º ano de rendimentos e redução até o 10.º ano.",
+      "Universidades públicas cobram menos de brasileiros (CPLP): Psicologia na Universidade do Minho custa 1.900 €/ano para internacional CPLP (697 € para nacional). Quem já tiver o estatuto de igualdade ou 2 anos de residência legal (não de estudante) em 1 de janeiro do ano de ingresso paga como nacional.",
+      "Gatos entram sem quarentena se a titulação de anticorpos for feita 90 dias antes da viagem.",
+      "Passaporte português dá direito de morar e trabalhar em toda a UE; Portugal e Brasil aceitam dupla nacionalidade."
+    ],
+    "cons": [
+      "Cidadania: 7 anos de residência legal contados a partir do título (Lei Orgânica 1/2026), mais a demora de decisão do IRN — na prática 8 a 10 anos após chegar.",
+      "Não há visto de procura de trabalho para a maioria dos perfis (o novo visto 'qualificado' nem está disponível) e o visto de trabalho no Brasil exige que a empresa contate a Embaixada antes.",
+      "Salários baixos para o custo da moradia: salário mínimo 920 € brutos (×14) e T1 em Lisboa por volta de 1.065 €/mês.",
+      "Reagrupamento familiar ficou mais lento: o cônjuge só pode ser chamado após 15 meses de residência do titular (2 anos na regra geral).",
+      "Exigências novas de prova de cultura/história para a nacionalidade ainda sem regulamento publicado.",
+      "AIMA com histórico de atrasos e agendamentos difíceis."
+    ]
+  },
+  "scores": {
+    "poder_compra": {
+      "value": 4,
+      "why": "Salário mínimo de 920 € brutos e salários júnior de marketing de 950–1.300 €; um T1 em Lisboa (~1.065 €) consome quase um salário inteiro. Em Braga/Leiria (T1 ~555–585 €) a conta fecha melhor. Carro popular novo (Sandero 14.200 €) e casa (Braga ~2.200 €/m²) caros em relação à renda.",
+      "source_ids": [
+        "s6",
+        "s15",
+        "s23",
+        "s25",
+        "s26",
+        "s32",
+        "s31"
+      ]
+    },
+    "seguranca": {
+      "value": 9,
+      "why": "7.º lugar no Global Peace Index 2026 (1,427); criminalidade violenta e grave caiu 1,6% em 2025 e representa ~4% do total participado.",
+      "source_ids": [
+        "s20",
+        "s21"
+      ]
+    },
+    "facilidade_visto": {
+      "value": 5,
+      "why": "Regime CPLP facilita documentos, mas desde 23/10/2025 acabou a regularização vindo como turista e o visto de procura de trabalho não está disponível; trabalho exige empresa que contate a Embaixada. Visto de estudo é viável e reagrupamento do cônjuge após 15 meses.",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s5",
+        "s7"
+      ]
+    },
+    "custo_entrada": {
+      "value": 7,
+      "why": "Documentos em português (sem tradução), taxa de visto 110 €, voo direto do Sul do Brasil. Pesam: comprovação de meios (cerca de 14,7 mil € para 2 adultos num visto de residência de 1 ano, salvo termo de responsabilidade), cauções de aluguel e o processo dos gatos, se houver.",
+      "source_ids": [
+        "s6",
+        "s8",
+        "s17"
+      ]
+    },
+    "tempo_cidadania": {
+      "value": 6,
+      "why": "7 anos de residência legal para brasileiros (contados pelos títulos, somáveis dentro de 9 anos) + prazo de decisão; antes de 19/05/2026 eram 5 anos.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    "emprego_perfil": {
+      "value": 6,
+      "why": "Língua igual é grande vantagem para vendas, atendimento e imobiliário (consultor atua dentro de agência licenciada pelo IMPIC, sem licença própria). Vagas de e-commerce/marketing digital existem em Lisboa/Porto/Braga, mas pagam pouco no nível júnior. Desemprego 5,7% (jovens 19,3%).",
+      "source_ids": [
+        "s13",
+        "s14",
+        "s15",
+        "s16"
+      ]
+    },
+    "qualidade_vida": {
+      "value": 7,
+      "why": "País seguro, transporte público barato fora de Lisboa (passe de 20 € em Braga), SNS universal, fácil viajar pela Europa; aluguel alto e moradia apertada são o principal problema.",
+      "source_ids": [
+        "s20",
+        "s35",
+        "s22"
+      ]
+    },
+    "clima": {
+      "value": 9,
+      "why": "Clima mediterrâneo/atlântico ameno: invernos suaves e chuvosos no Norte, verões quentes e secos; sem neve nas cidades recomendadas.",
+      "source_ids": []
+    },
+    "familia": {
+      "value": 7,
+      "why": "SNS gratuito para residentes, licença parental de 120 a 180 dias, creche gratuita (programa Creche Feliz) e escola pública gratuita; quem quer cursar Psicologia pode estudar em universidade pública por 1.900 €/ano (UMinho, CPLP) ou a preço nacional se entrar já com estatuto de igualdade. Ressalva: filho nascido em Portugal só é português de origem se um dos pais já tiver 5 anos de residência legal.",
+      "source_ids": [
+        "s43",
+        "s10",
+        "s11",
+        "s46",
+        "s1",
+        "s52"
+      ]
+    }
+  },
+  "visa_routes": [
+    {
+      "id": "estudo",
+      "name": "Visto de residência para estudo no ensino superior (licenciatura, mestrado ou pós)",
+      "type": "study",
+      "fit": "alta",
+      "fit_why": "Rota mais acessível para muitos perfis: quem quer cursar ou retomar Psicologia, ou quem já tem diploma (inclusive tecnólogo) e pode candidatar-se a um mestrado ou pós em marketing digital/gestão. Estudante admitido no ensino superior é dispensado de comprovar meios no regime CPLP. Se os dois do casal forem estudantes, cada um tem o próprio visto (não depende do reagrupamento de 15 meses). Depois de concluir o 1.º ciclo, dá para pedir residência para trabalhar sem novo visto.",
+      "requirements": [
+        "Carta de admissão/matrícula em instituição de ensino superior portuguesa (concurso especial de estudante internacional; muitas aceitam ENEM).",
+        "Formulário de visto nacional, 2 fotos, passaporte válido.",
+        "Certidão de antecedentes criminais da Polícia Federal com Apostila de Haia.",
+        "Meios de subsistência — dispensados para admitidos no ensino superior no regime CPLP (MNE); levar prova de recursos mesmo assim.",
+        "Comprovativo de pagamento de propina / alojamento (recomendável).",
+        "Pedido presencial na VFS Global (Curitiba ou Porto Alegre são as mais próximas de SC); visto válido 4 meses para pedir a AR na AIMA."
+      ],
+      "spouse": {
+        "can_join": true,
+        "can_work": true,
+        "notes": "Se só um estuda, o outro entra por reagrupamento familiar após 15 meses de residência do titular (se coabitaram ≥18 meses antes) — art. 98.º; estudantes não estão na lista de exceções. Melhor estratégia: os dois com visto de estudo próprio, ou o cônjuge com visto de trabalho próprio. Custos por pessoa (taxa de visto e AIMA) assumem que cada adulto pede visto de estudo; a propina de um eventual mestrado não está incluída."
+      },
+      "work_rights": "Titular de AR de estudante do ensino superior pode trabalhar (subordinado ou independente) em regime complementar aos estudos; após concluir o 1.º ciclo pode pedir AR para trabalho (art. 122.º/1 o)).",
+      "duration": "Visto de residência 4 meses (2 entradas); AR de estudo pela duração do curso, renovável.",
+      "processing_time": "Até 60 dias para o visto (prazo legal); AIMA marca a concessão da AR no ato do visto.",
+      "costs": [
+        {
+          "item": "Taxa de visto nacional",
+          "amount": 110,
+          "currency": "EUR",
+          "per": "pessoa",
+          "source_ids": [
+            "s8"
+          ]
+        },
+        {
+          "item": "Propina Psicologia — Universidade do Minho, estudante internacional CPLP (2026/27)",
+          "amount": 1900,
+          "currency": "EUR",
+          "per": "um",
+          "alt": "propina",
+          "source_ids": [
+            "s52"
+          ]
+        },
+        {
+          "item": "Propina Psicologia — Universidade de Lisboa, estudante internacional (2026/27)",
+          "amount": 5000,
+          "currency": "EUR",
+          "per": "um",
+          "alt": "propina",
+          "source_ids": [
+            "s11"
+          ]
+        },
+        {
+          "item": "Taxas AIMA de concessão de AR temporária (receção/análise 99,80 € + concessão/emissão 85,80 €, valores com redução)",
+          "amount": 185.6,
+          "currency": "EUR",
+          "per": "pessoa",
+          "source_ids": [
+            "s50"
+          ]
+        }
+      ],
+      "path_to_pr": "AR de estudo → AR para trabalho após concluir (art. 122.º/1 o)) → renovações (2 + 3 anos) → residência permanente após 5 anos → naturalização após 7 anos de residência legal (o tempo de estudante conta como residência legal pela LO 1/2026, segundo a leitura de que vale 'qualquer título').",
+      "years_to_citizenship": 8,
+      "source_ids": [
+        "s5",
+        "s10",
+        "s11",
+        "s39",
+        "s3",
+        "s1",
+        "s2",
+        "s52"
+      ],
+      "proof_of_funds": {
+        "amount": 0,
+        "currency": "EUR",
+        "per": "titular",
+        "notes": "Admitidos no ensino superior são dispensados de meios de subsistência no regime CPLP (MNE). A reserva de 3 meses continua a contar no simulador.",
+        "source_ids": [
+          "s5"
+        ]
+      }
+    },
+    {
+      "id": "trabalho",
+      "name": "Visto de residência para trabalho subordinado (contrato com empresa portuguesa)",
+      "type": "work",
+      "fit": "media",
+      "fit_why": "Funciona se você (ex.: e-commerce/marketing, vendas/atendimento) conseguir contrato ou promessa de contrato antes. Desde 31/07/2026 a empresa em Portugal precisa pedir o agendamento à Embaixada em Brasília (certidão permanente, NIF, alojamento, situação contributiva) — empresas pequenas raramente fazem isso para júnior. Vagas que mais recrutam no Brasil: hotelaria, construção, call center, logística.",
+      "requirements": [
+        "Contrato ou promessa de contrato de trabalho.",
+        "Empresa contrata o agendamento via vistostrabalho.brasilia@mne.pt (pedidos do próprio trabalhador ou de intermediários não são aceitos).",
+        "Passaporte, fotos, antecedentes criminais apostilados, formulário, seguro/termo conforme checklist da VFS.",
+        "Na AIMA: NIF, inscrição na Segurança Social, comprovativo de morada."
+      ],
+      "spouse": {
+        "can_join": true,
+        "can_work": true,
+        "notes": "Reagrupamento após 15 meses de AR do titular (se o casal coabitou ≥18 meses antes) ou 2 anos na regra geral; com AR de 'altamente qualificado' (art. 90.º) ou Cartão Azul não há prazo. Familiar reagrupado pode trabalhar."
+      },
+      "work_rights": "Trabalho para o empregador e, depois da AR, mercado de trabalho em geral (mudança de empregador comunicada).",
+      "duration": "Visto 4 meses; AR temporária 2 anos, renovável por 3.",
+      "processing_time": "Até 60 dias para o visto; AIMA variável.",
+      "costs": [
+        {
+          "item": "Taxa de visto nacional",
+          "amount": 110,
+          "currency": "EUR",
+          "per": "pessoa",
+          "source_ids": [
+            "s8"
+          ]
+        },
+        {
+          "item": "Taxas AIMA de concessão de AR temporária (receção/análise 99,80 € + concessão/emissão 85,80 €, valores com redução)",
+          "amount": 185.6,
+          "currency": "EUR",
+          "per": "pessoa",
+          "source_ids": [
+            "s50"
+          ]
+        }
+      ],
+      "path_to_pr": "AR temporária (2 anos) → renovação (3 anos) → residência permanente/longa duração aos 5 anos → naturalização aos 7 anos de residência legal.",
+      "years_to_citizenship": 8,
+      "source_ids": [
+        "s7",
+        "s3",
+        "s1",
+        "s27"
+      ]
+    },
+    {
+      "id": "reagrupamento",
+      "name": "Reagrupamento familiar (cenário 'um vai antes')",
+      "type": "family",
+      "fit": "media",
+      "fit_why": "Serve para o cenário em que um vai antes com visto de trabalho ou estudo. O cônjuge só pode ser chamado após 15 meses de AR do titular, se o casal coabitou mais de 18 meses antes (regra geral: 2 anos). É longo demais separado; preferível cada um ter visto próprio.",
+      "requirements": [
+        "Titular com AR válida há ≥15 meses (cônjuge que coabitou ≥18 meses antes da entrada) ou ≥2 anos.",
+        "Certidão de casamento (brasileira, apostilada; sem tradução).",
+        "Prova de coabitação no Brasil (contrato de aluguel, contas, declaração) — guardar desde já.",
+        "Alojamento e meios de subsistência do titular (referência MNE: RMMG líquida 818,80 € + 50% por adulto; a Lei 61/2025 prevê portaria própria para o reagrupamento)."
+      ],
+      "spouse": {
+        "can_join": true,
+        "can_work": true,
+        "notes": "Familiar com AR por reagrupamento pode trabalhar e estudar."
+      },
+      "work_rights": "Pleno, após a AR.",
+      "duration": "AR do familiar com a mesma validade da do titular.",
+      "processing_time": "Lei prevê decisão em até 9 meses.",
+      "costs": [
+        {
+          "item": "Taxa de visto nacional (familiar reagrupado, se pedido no consulado)",
+          "amount": 110,
+          "currency": "EUR",
+          "per": "um",
+          "source_ids": [
+            "s8"
+          ]
+        },
+        {
+          "item": "Taxas AIMA da AR por reagrupamento (análise 99,80 € + concessão 85,80 €)",
+          "amount": 185.6,
+          "currency": "EUR",
+          "per": "um",
+          "source_ids": [
+            "s50"
+          ]
+        }
+      ],
+      "path_to_pr": "Igual à do titular; o prazo de 7 anos para nacionalidade conta só a partir do título do familiar.",
+      "years_to_citizenship": 9,
+      "source_ids": [
+        "s3",
+        "s6"
+      ]
+    },
+    {
+      "id": "cplp",
+      "name": "Visto de residência no regime CPLP + Autorização de Residência CPLP",
+      "type": "cplp",
+      "fit": "media",
+      "fit_why": "Não é um visto à parte: é o regime de facilidades para brasileiros em qualquer visto de residência (sem parecer prévio da AIMA, termo de responsabilidade no lugar de meios). Desde a Lei 61/2025 a AR CPLP só pode ser pedida por quem chega com visto de residência; acabou a via 'turista → AR CPLP'. Útil se tiverem um residente em Portugal disposto a assinar termo de responsabilidade, mas na prática o consulado ainda pede o motivo do visto.",
+      "requirements": [
+        "Visto de residência emitido pelo consulado (VFS).",
+        "Antecedentes criminais apostilados.",
+        "Meios de subsistência OU termo de responsabilidade de empresa/entidade de acolhimento OU de residente em Portugal (com IRS e extratos de 3 meses, assinatura reconhecida).",
+        "Na AIMA: pedido da AR CPLP com o visto."
+      ],
+      "spouse": {
+        "can_join": true,
+        "can_work": true,
+        "notes": "Cada cônjuge pode pedir o seu próprio visto no regime CPLP."
+      },
+      "work_rights": "AR CPLP permite trabalhar.",
+      "duration": "AR CPLP de 2 anos (modelo uniforme UE), renovável.",
+      "processing_time": "Visto até 60 dias; AR CPLP sem prazo publicado.",
+      "costs": [
+        {
+          "item": "Taxa de visto nacional",
+          "amount": 110,
+          "currency": "EUR",
+          "per": "pessoa",
+          "source_ids": [
+            "s8"
+          ]
+        },
+        {
+          "item": "AIMA — análise + cartão AR CPLP (com redução de 25%)",
+          "amount": 159.2,
+          "currency": "EUR",
+          "per": "pessoa",
+          "source_ids": [
+            "s8"
+          ]
+        }
+      ],
+      "path_to_pr": "AR CPLP → renovação → naturalização após 7 anos de residência legal.",
+      "years_to_citizenship": 8,
+      "source_ids": [
+        "s3",
+        "s5",
+        "s8"
+      ]
+    },
+    {
+      "id": "procura-trabalho",
+      "name": "Visto para procura de trabalho qualificado",
+      "type": "jobseek",
+      "fit": "baixa",
+      "fit_why": "O antigo visto de procura de trabalho (aberto a todos) acabou em 23/10/2025. O novo, só para 'competências técnicas especializadas', aguarda portaria e NÃO está disponível nos consulados (portal oficial, conferido em 03/12/2026). Mesmo quando abrir, um tecnólogo EAD júnior com inglês A2/B1 dificilmente se enquadrará.",
+      "requirements": [
+        "Competências técnicas especializadas a definir por portaria (não publicada).",
+        "Meios de subsistência: o regulamento do antigo visto pedia 3 RMMG (2.760 € em 2026); valor do novo visto depende da portaria."
+      ],
+      "spouse": {
+        "can_join": false,
+        "can_work": false,
+        "notes": "Visto individual; família só por reagrupamento depois da AR."
+      },
+      "work_rights": "Só atividade altamente qualificada durante o visto.",
+      "duration": "120 dias + 60 de prorrogação, uma entrada, só Portugal.",
+      "processing_time": "Indisponível.",
+      "costs": [
+        {
+          "item": "Taxa de visto nacional (quando abrir)",
+          "amount": 110,
+          "currency": "EUR",
+          "per": "um",
+          "source_ids": [
+            "s8"
+          ]
+        }
+      ],
+      "path_to_pr": "Contrato dentro dos 120 dias → AR de 2 anos → renovações → naturalização aos 7 anos.",
+      "years_to_citizenship": 8,
+      "source_ids": [
+        "s3",
+        "s4",
+        "s9",
+        "s27"
+      ],
+      "proof_of_funds": {
+        "amount": 2760,
+        "currency": "EUR",
+        "per": "titular",
+        "notes": "Regulamento do antigo visto: 3 RMMG (3 × 920 €); a portaria do novo visto pode mudar o valor.",
+        "source_ids": [
+          "s9"
+        ]
+      }
+    }
+  ],
+  "costs": {
+    "pre_departure": [
+      {
+        "item": "Passaporte brasileiro (renovação, taxa PF)",
+        "min": 257,
+        "max": 257,
+        "currency": "BRL",
+        "per": "pessoa",
+        "notes": "Valor aproximado da GRU; confirmar.",
+        "source_ids": [
+          "s44"
+        ]
+      },
+      {
+        "item": "Certidão de antecedentes criminais (PF)",
+        "min": 0,
+        "max": 0,
+        "currency": "BRL",
+        "per": "pessoa",
+        "notes": "Gratuita; pedir perto do visto (VFS aceita até 90 dias).",
+        "source_ids": [
+          "s45"
+        ]
+      },
+      {
+        "item": "Apostila de Haia em cartório (antecedentes, certidão de casamento, diplomas/históricos)",
+        "min": 300,
+        "max": 700,
+        "currency": "BRL",
+        "per": "pessoa",
+        "notes": "≈ R$ 100–150 por documento × 3–5 documentos; tabela varia por estado (estimativa).",
+        "source_ids": []
+      },
+      {
+        "item": "Tradução juramentada",
+        "min": 0,
+        "max": 0,
+        "currency": "BRL",
+        "per": "familia",
+        "notes": "Não é necessária: documentos brasileiros já estão em português.",
+        "source_ids": [
+          "s5"
+        ]
+      },
+      {
+        "item": "Deslocamento até a VFS (Curitiba ou Porto Alegre) para o pedido presencial",
+        "min": 300,
+        "max": 1200,
+        "currency": "BRL",
+        "per": "familia",
+        "notes": "Ônibus/carro + hospedagem para cada requerente ir ao pedido presencial (obrigatório); estimativa.",
+        "source_ids": [
+          "s8"
+        ]
+      },
+      {
+        "item": "Passagem aérea Brasil → Lisboa/Porto (só ida)",
+        "min": 2500,
+        "max": 5500,
+        "currency": "BRL",
+        "per": "pessoa",
+        "notes": "Estimativa de mercado (TAP/Azul/LATAM); comprar com 3–6 meses de antecedência.",
+        "source_ids": []
+      },
+      {
+        "item": "Gatos: consulta, microchip ISO e vacina antirrábica",
+        "min": 250,
+        "max": 600,
+        "currency": "BRL",
+        "per": "gato",
+        "notes": "Estimativa de clínicas.",
+        "source_ids": [
+          "s17"
+        ]
+      },
+      {
+        "item": "Gatos: sorologia/titulação de anticorpos (laboratório aprovado pela UE)",
+        "min": 600,
+        "max": 1200,
+        "currency": "BRL",
+        "per": "gato",
+        "notes": "Obrigatória para o Brasil; colheita ≥30 dias após vacina e ≥90 dias antes da viagem (estimativa de preço).",
+        "source_ids": [
+          "s17"
+        ]
+      },
+      {
+        "item": "Gatos: CVI (MAPA/Vigiagro)",
+        "min": 0,
+        "max": 0,
+        "currency": "BRL",
+        "per": "gato",
+        "notes": "Gratuito; atestado sanitário do veterinário clínico é cobrado à parte.",
+        "source_ids": [
+          "s19"
+        ]
+      },
+      {
+        "item": "Gatos: caixa de transporte rígida padrão IATA",
+        "min": 300,
+        "max": 900,
+        "currency": "BRL",
+        "per": "gato",
+        "notes": "Estimativa.",
+        "source_ids": []
+      },
+      {
+        "item": "Gatos: transporte aéreo no porão (gato de 5–8 kg + caixa excede 8 kg da cabine)",
+        "min": 227,
+        "max": 320,
+        "currency": "EUR",
+        "per": "gato",
+        "notes": "Tabela oficial da TAP (porão, voo intercontinental, por animal e por trecho): 227–250 € no escalão menor e 297–320 € no maior, conforme época e canal; reserva só por Contact Center/aeroporto. Cabine não serve (limite 8 kg com caixa).",
+        "source_ids": [
+          "s18"
+        ]
+      }
+    ],
+    "arrival": [
+      {
+        "item": "Controlo veterinário dos gatos no aeroporto",
+        "min": 86.34,
+        "max": 86.34,
+        "currency": "EUR",
+        "per": "familia",
+        "notes": "43,17 € para 1 animal; 86,34 € para 2 ou mais.",
+        "source_ids": [
+          "s17"
+        ],
+        "pets": true
+      },
+      {
+        "item": "Caução + rendas adiantadas (Braga, T1) — alternativa a Lisboa",
+        "min": 1755,
+        "max": 3510,
+        "currency": "EUR",
+        "per": "familia",
+        "notes": "3 a 6 × ~585 €.",
+        "source_ids": [
+          "s25"
+        ],
+        "alt": "caucao-aluguel"
+      },
+      {
+        "item": "Caução + rendas adiantadas (Lisboa, T1) — alternativa a Braga",
+        "min": 3195,
+        "max": 6390,
+        "currency": "EUR",
+        "per": "familia",
+        "notes": "3 a 6 × ~1.065 €.",
+        "source_ids": [
+          "s23"
+        ],
+        "alt": "caucao-aluguel"
+      },
+      {
+        "item": "Móveis/eletrodomésticos básicos (casas costumam vir sem eletrodomésticos)",
+        "min": 800,
+        "max": 2500,
+        "currency": "EUR",
+        "per": "familia",
+        "notes": "Estimativa (usados/IKEA).",
+        "source_ids": []
+      },
+      {
+        "item": "NIF, NISS e número de utente do SNS",
+        "min": 0,
+        "max": 0,
+        "currency": "EUR",
+        "per": "pessoa",
+        "notes": "Gratuitos se pedidos pessoalmente nas Finanças/Segurança Social/centro de saúde.",
+        "source_ids": []
+      },
+      {
+        "item": "Chip de celular pré-pago/pacote",
+        "min": 10,
+        "max": 20,
+        "currency": "EUR",
+        "per": "pessoa",
+        "notes": "Por mês; estimativa.",
+        "source_ids": []
+      },
+      {
+        "item": "Passe de transporte (Braga 20 €; Lisboa Navegante maior)",
+        "min": 20,
+        "max": 40,
+        "currency": "EUR",
+        "per": "pessoa",
+        "notes": "Por mês.",
+        "source_ids": [
+          "s35"
+        ]
+      },
+      {
+        "item": "Custo de vida dos primeiros 3 meses sem salário (2 pessoas, Braga, sem aluguel)",
+        "min": 3000,
+        "max": 3600,
+        "currency": "EUR",
+        "per": "familia",
+        "notes": "≈1.000–1.200 €/mês.",
+        "source_ids": [
+          "s35"
+        ],
+        "reserve": true
+      }
+    ],
+    "proof_of_funds": {
+      "amount": 9825.6,
+      "currency": "EUR",
+      "notes": "Regra do MNE: RMMG 2026 (920 €) líquida de Segurança Social = 818,80 €; 1.º adulto 100% + 2.º adulto 50% = 1.228,20 €/mês × 12 = 14.738,40 € para 2 adultos num visto de residência (cálculo próprio). No regime CPLP pode ser substituído por termo de responsabilidade; estudantes admitidos no ensino superior são dispensados. O simulador usa o maior entre este valor e a reserva de 3 meses (é o mesmo dinheiro). Revalidação: antes 16.560 € (calculado sobre o salário bruto).",
+      "source_ids": [
+        "s6",
+        "s5"
+      ],
+      "per": "titular",
+      "extra_per_person": 4912.8
+    },
+    "emergency_months": 6
+  },
+  "cities": [
+    {
+      "name": "Braga",
+      "why": "Cidade universitária (Universidade do Minho tem Psicologia, com propina de 1.900 €/ano para estudante internacional CPLP em 2026/27), jovem, com polo de tecnologia e comércio; aluguel quase metade do de Lisboa e boa ligação ao Porto (~1 h).",
+      "climate": "Atlântico: inverno fresco e muito chuvoso (5–14 °C), verão quente (até ~28 °C).",
+      "rent_1br": 585,
+      "rent_2br": 675,
+      "living_couple_ex_rent": 1100,
+      "currency": "EUR",
+      "ratings": {
+        "custo": 7,
+        "qualidade_vida": 8,
+        "trabalho": 6,
+        "clima": 7,
+        "seguranca": 9
+      },
+      "source_ids": [
+        "s25",
+        "s35",
+        "s52"
+      ]
+    },
+    {
+      "name": "Porto",
+      "why": "Segundo mercado de trabalho do país (e-commerce, agências, imobiliárias, call centers em português), universidade forte e aeroporto internacional; aluguel alto mas abaixo de Lisboa.",
+      "climate": "Atlântico: inverno chuvoso (6–14 °C), verão ameno (até ~26 °C).",
+      "rent_1br": 840,
+      "rent_2br": 980,
+      "living_couple_ex_rent": 1250,
+      "currency": "EUR",
+      "ratings": {
+        "custo": 5,
+        "qualidade_vida": 8,
+        "trabalho": 8,
+        "clima": 7,
+        "seguranca": 8
+      },
+      "source_ids": [
+        "s24",
+        "s34"
+      ]
+    },
+    {
+      "name": "Lisboa",
+      "why": "Maior mercado de trabalho (sedes de e-commerce, marketing digital, imobiliário), mais vagas para júnior e para quem fala português; porém é a cidade mais cara do país.",
+      "climate": "Mediterrâneo: inverno ameno (8–15 °C), verão quente e seco (até ~30 °C).",
+      "rent_1br": 1065,
+      "rent_2br": 1300,
+      "living_couple_ex_rent": 1350,
+      "currency": "EUR",
+      "ratings": {
+        "custo": 3,
+        "qualidade_vida": 7,
+        "trabalho": 9,
+        "clima": 9,
+        "seguranca": 8
+      },
+      "source_ids": [
+        "s23",
+        "s34"
+      ]
+    },
+    {
+      "name": "Leiria",
+      "why": "Opção de custo baixo no Centro (entre Lisboa e Porto, ~1h30 de cada), indústria e comércio, Politécnico de Leiria; boa para economizar no começo.",
+      "climate": "Mediterrâneo com influência atlântica: inverno ameno e chuvoso, verão quente.",
+      "rent_1br": 555,
+      "rent_2br": 605,
+      "living_couple_ex_rent": 1050,
+      "currency": "EUR",
+      "ratings": {
+        "custo": 8,
+        "qualidade_vida": 7,
+        "trabalho": 5,
+        "clima": 8,
+        "seguranca": 9
+      },
+      "source_ids": [
+        "s26",
+        "s35"
+      ]
+    }
+  ],
+  "jobs": {
+    "summary": "Mercado com desemprego baixo (5,7% em out/2026), mas salários de entrada baixos. Para brasileiros, a língua abre portas imediatas em vendas, atendimento ao cliente (call centers para o mercado lusófono), hotelaria e imobiliário. E-commerce e marketing digital (Google/Meta Ads, marketplaces) têm procura em Lisboa, Porto e Braga, mas júnior ganha 950–1.300 € brutos. Inglês B2 aumenta muito as opções (multinacionais e e-commerce internacional). Imobiliário: consultor trabalha dentro de agência licenciada pelo IMPIC, normalmente por comissão como trabalhador independente.",
+    "unemployment": {
+      "value": 5.7,
+      "date": "2026-10",
+      "source_ids": [
+        "s13"
+      ]
+    },
+    "minimum_wage": {
+      "amount": 920,
+      "period": "mes",
+      "currency": "EUR",
+      "source_ids": [
+        "s6"
+      ]
+    },
+    "roles": [
+      {
+        "role": "Operador(a) de loja/armazém/atendimento (porta de entrada)",
+        "level": "entrada",
+        "gross_month_min": 920,
+        "gross_month_max": 1050,
+        "net_month": 820,
+        "currency": "EUR",
+        "notes": "Salário mínimo 920 € × 14 meses; líquido ≈ 819 € (11% de Segurança Social, retenção de IRS ~0).",
+        "source_ids": [
+          "s6"
+        ]
+      },
+      {
+        "role": "Assistente/analista júnior de marketing digital ou e-commerce",
+        "level": "perfil",
+        "gross_month_min": 950,
+        "gross_month_max": 1430,
+        "net_month": 1050,
+        "currency": "EUR",
+        "notes": "Vida Económica: júnior 950–1.300 €; Adecco: Digital Marketing Specialist em Porto a partir de 20.000 €/ano (÷14 ≈ 1.430 €). Líquido estimado para ~1.250 € brutos; com IRS Jovem no 1.º ano ≈ 1.110 €.",
+        "source_ids": [
+          "s15",
+          "s14"
+        ]
+      },
+      {
+        "role": "Social media / inside sales (com experiência)",
+        "level": "perfil",
+        "gross_month_min": 1430,
+        "gross_month_max": 2570,
+        "net_month": 1185,
+        "currency": "EUR",
+        "notes": "Adecco: Inside Sales 19–36 mil €/ano; Social Media 16–42 mil (÷14). Líquido para 1.500 € brutos ≈ 1.185 €.",
+        "source_ids": [
+          "s14"
+        ]
+      },
+      {
+        "role": "Consultora imobiliária (agência licenciada IMPIC, comissões)",
+        "level": "perfil",
+        "gross_month_min": 0,
+        "gross_month_max": 2900,
+        "net_month": 1000,
+        "currency": "EUR",
+        "notes": "Adecco: Real Estate Agent 20–41 mil €/ano (÷14 ≈ 1.430–2.930 €). Na prática, começo só a comissão (recibos verdes), renda irregular nos primeiros 6–12 meses; líquido indicado é estimativa de média após o 1.º ano.",
+        "source_ids": [
+          "s14",
+          "s16"
+        ]
+      },
+      {
+        "role": "Rececionista / vendedora de loja / comercial",
+        "level": "entrada",
+        "gross_month_min": 920,
+        "gross_month_max": 2000,
+        "net_month": 870,
+        "currency": "EUR",
+        "notes": "Adecco: Comercial 17–29 mil €/ano; início perto do mínimo. Comissões comuns.",
+        "source_ids": [
+          "s14",
+          "s6"
+        ]
+      }
+    ],
+    "tax_notes": "Trabalhador desconta 11% para a Segurança Social; IRS progressivo com retenção mensal. Salário pago em 14 meses (subsídios de férias e Natal). IRS Jovem (até 35 anos): isenção de 100% no 1.º ano de rendimentos, 75% do 2.º ao 4.º, 50% do 5.º ao 7.º e 25% do 8.º ao 10.º, até 55 × IAS (29.542 € em 2026) — pede-se ao empregador ou na declaração anual. Residência fiscal: ficar mais de 183 dias ou ter habitação. Cálculos de líquido no research/raw/pt.md.",
+    "shortage_lists": "Portugal não publica lista de escassez para vistos comuns; procura alta em hotelaria/restauração, construção, saúde, TI e atendimento ao cliente multilíngue. O visto de procura de trabalho 'qualificado' dependerá de portaria (ainda não publicada)."
+  },
+  "purchasing_power": {
+    "car_new": {
+      "model": "Dacia Sandero 2026 (carro mais vendido em Portugal), versão base",
+      "price": 14200,
+      "currency": "EUR",
+      "source_ids": [
+        "s32"
+      ]
+    },
+    "car_used": {
+      "model": "Renault Clio 2020 (mediana dos anúncios)",
+      "price": 13500,
+      "currency": "EUR",
+      "source_ids": [
+        "s33"
+      ]
+    },
+    "home": {
+      "desc": "Apartamento T2 de ~70 m² (2.199 €/m² × 70 m², mediana de vendas INE nos 12 meses até jun/2026)",
+      "city": "Braga",
+      "price": 153930,
+      "currency": "EUR",
+      "source_ids": [
+        "s31",
+        "s30"
+      ]
+    },
+    "mortgage": {
+      "down_payment_pct": 10,
+      "rate_pct": 3.14,
+      "max_years": 40,
+      "foreigners": "Residentes estrangeiros têm acesso ao crédito habitação nas mesmas regras macroprudenciais: LTV máx. 90% para habitação própria permanente (entrada mínima 10% + impostos IMT/selo ~2–8%), taxa de esforço máx. 45% do rendimento líquido (desde 01/08/2026) e prazo máx. 40 anos se o mutuário mais velho tem ≤35 anos. Taxa média de novos contratos em out/2026: 3,14%. Na prática bancos pedem contrato efetivo e histórico de 1–2 anos de rendimentos em Portugal; não residentes costumam obter só 60–70%.",
+      "source_ids": [
+        "s28",
+        "s29"
+      ]
+    },
+    "travel": [
+      {
+        "desc": "Porto → Madrid ou Barcelona, ida e volta low-cost + 3 noites em hotel simples (2 pessoas)",
+        "cost": 450,
+        "currency": "EUR",
+        "source_ids": []
+      },
+      {
+        "desc": "Lisboa → Paris, ida e volta low-cost + 3 noites (2 pessoas)",
+        "cost": 650,
+        "currency": "EUR",
+        "source_ids": []
+      },
+      {
+        "desc": "Fim de semana no Algarve de comboio/carro + 2 noites fora de época (2 pessoas)",
+        "cost": 300,
+        "currency": "EUR",
+        "source_ids": []
+      },
+      {
+        "desc": "Lisboa → Roma, ida e volta low-cost + 3 noites (2 pessoas)",
+        "cost": 700,
+        "currency": "EUR",
+        "source_ids": []
+      }
+    ]
+  },
+  "safety": {
+    "summary": "Um dos países mais seguros do mundo (7.º no Global Peace Index 2026). Crimes mais comuns são furtos (bolsas e carteiras em transportes e zonas turísticas de Lisboa/Porto) e burlas online. Crime violento é raro e caiu em 2025; ponto de atenção é o aumento de violações registadas, maior da década.",
+    "indicators": [
+      {
+        "name": "Global Peace Index 2026 — posição (pontuação)",
+        "value": "7.º de 163 (1,427)",
+        "date": "2026-06",
+        "source_ids": [
+          "s20"
+        ]
+      },
+      {
+        "name": "Criminalidade geral participada (variação 2025)",
+        "value": "+3,1%",
+        "date": "2025",
+        "source_ids": [
+          "s21"
+        ]
+      },
+      {
+        "name": "Criminalidade violenta e grave participada (variação 2025)",
+        "value": "−1,6% (≈4% do total)",
+        "date": "2025",
+        "source_ids": [
+          "s21"
+        ]
+      },
+      {
+        "name": "Violência doméstica (participações 2025)",
+        "value": "29.644 (−1,9%)",
+        "date": "2025",
+        "source_ids": [
+          "s21"
+        ]
+      }
+    ]
+  },
+  "culture": [
+    {
+      "title": "Mesma língua, outro idioma do dia a dia",
+      "text": "O português europeu tem vocabulário e ritmo diferentes (autocarro = ônibus, comboio = trem, pequeno-almoço = café da manhã, 'tu' na intimidade e 'você' pode soar distante ou rude — em serviço usa-se 'o senhor/a senhora'). Nas primeiras semanas a compreensão do falado é o desafio; não force sotaque, mas adapte as palavras em entrevistas e no atendimento."
+    },
+    {
+      "title": "Trabalho",
+      "text": "Ambiente mais formal e hierárquico que no Brasil; pontualidade e e-mails formais contam. Contratos a termo (temporários) são comuns no início; período experimental de até 180 dias. Salário em 14 meses. Comissões em vendas/imobiliário são parte grande da renda."
+    },
+    {
+      "title": "Burocracia",
+      "text": "Tudo gira em torno do NIF (número fiscal), NISS (Segurança Social) e número de utente (saúde). AIMA, Finanças e Segurança Social funcionam com agendamento e filas; muitos serviços estão no gov.pt com Chave Móvel Digital. Guarde cópias e comprovativos de tudo."
+    },
+    {
+      "title": "Moradia",
+      "text": "Mercado de arrendamento apertado: senhorios pedem fiador, recibos de vencimento e várias rendas adiantadas. Casas costumam ser frias e úmidas no inverno (pouco aquecimento); orçamento para desumidificador/aquecedor."
+    },
+    {
+      "title": "Comunidade brasileira",
+      "text": "Brasileiros são a maior comunidade estrangeira; há redes de apoio, igrejas, grupos e associações, mas também relatos de xenofobia e de golpes feitos por compatriotas ('assessorias'). Misture-se com portugueses para emprego e integração."
+    },
+    {
+      "title": "Convívio e costumes",
+      "text": "Portugueses são mais reservados no início e valorizam discrição; refeições longas, café expresso ('bica' em Lisboa, 'cimbalino' no Porto). Comércio fecha cedo ao domingo em cidades menores."
+    },
+    {
+      "title": "Saúde e escola",
+      "text": "SNS gratuito ou quase (centro de saúde com médico de família, mas há falta de médicos de família em Lisboa). Escola pública gratuita e boa; creche gratuita pelo programa Creche Feliz quando há vaga."
+    }
+  ],
+  "laws": [
+    {
+      "title": "Entrada exige visto de residência",
+      "text": "Desde 23/10/2025 não é mais possível entrar como turista e pedir residência CPLP ou de trabalho em Portugal. É preciso chegar com visto de residência do consulado (VFS) e ir ao agendamento da AIMA indicado no visto.",
+      "source_ids": [
+        "s3",
+        "s8"
+      ]
+    },
+    {
+      "title": "Agendamentos da AIMA são gratuitos",
+      "text": "Ninguém vende 'vaga' na AIMA: o agendamento é marcado pelo MNE ao emitir o visto ou pelo próprio requerente (formulário, telefone 217 115 000, e-mail). E-mails oficiais vêm de @aima.gov.pt.",
+      "source_ids": [
+        "s37",
+        "s38"
+      ]
+    },
+    {
+      "title": "NIF, NISS e número de utente",
+      "text": "NIF (Finanças) é necessário para alugar, abrir conta e trabalhar; NISS (Segurança Social) para trabalhar; número de utente para o SNS. O pedido de AR exige comprovativos de inscrição.",
+      "source_ids": [
+        "s27"
+      ]
+    },
+    {
+      "title": "Direitos de trabalho conforme o título",
+      "text": "AR de estudante permite trabalho complementar; AR de trabalho e AR CPLP permitem trabalhar; o visto de procura de trabalho qualificado (quando existir) só permite atividade altamente qualificada.",
+      "source_ids": [
+        "s3",
+        "s39"
+      ]
+    },
+    {
+      "title": "Reagrupamento familiar: 15 meses / 2 anos",
+      "text": "O cônjuge só pode ser chamado após 15 meses de residência do titular se coabitaram ≥18 meses antes (senão 2 anos). Guardem desde já provas de coabitação no Brasil.",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    {
+      "title": "Nacionalidade: 7 anos de residência legal",
+      "text": "Conta só o tempo com título/visto de residência (não o tempo como turista nem o pedido pendente), somando períodos dentro de 9 anos. Exige prova de língua, cultura, história e símbolos, ausência de condenações graves e meios de subsistência. Não deixe o título caducar: lacunas atrasam o relógio.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "title": "Impostos: IRS e IRS Jovem",
+      "text": "Residente fiscal declara rendimentos mundiais no IRS (abril a junho). Até 35 anos peça o IRS Jovem ao empregador. Rendimentos que continuem no Brasil podem ter de ser declarados. O IRS Jovem conta os anos de obtenção de rendimentos; a página oficial não esclarece se anos trabalhados no Brasil (como não residente em Portugal) consomem o benefício — confirmar com a AT; em princípio só contam rendimentos tributados em Portugal.",
+      "source_ids": [
+        "s12"
+      ]
+    },
+    {
+      "title": "Carta de condução (CNH)",
+      "text": "Não residente (turista) dirige com a CNH por até 185 dias. Residente deve pedir a troca no IMT em até 2 anos após obter residência, sem exame, com declaração de autenticidade da CNH (DETRAN ou consulado), atestado médico eletrónico, AR e NIF. O Decreto n.º 4/2026 aprovou o novo acordo Brasil–Portugal de reconhecimento mútuo; confirmar no IMT se mudou algo na prática antes da mudança.",
+      "source_ids": [
+        "s53",
+        "s42"
+      ]
+    },
+    {
+      "title": "Gatos: titulação 90 dias antes e aviso de chegada",
+      "text": "Sem a titulação de anticorpos feita ≥90 dias antes, o animal é devolvido à origem (ou, em último caso, eutanasiado), com custos do dono. Avisar o ponto de entrada (aeroporto) com antecedência. Depois de chegar, registar os gatos no sistema nacional (SIAC) e fazer passaporte UE no veterinário.",
+      "source_ids": [
+        "s17",
+        "s48"
+      ]
+    },
+    {
+      "title": "Profissão de psicólogo é regulada",
+      "text": "Para exercer Psicologia é preciso formação reconhecida (licenciatura + mestrado) e inscrição na Ordem dos Psicólogos Portugueses com estágio profissional.",
+      "source_ids": [
+        "s47"
+      ]
+    },
+    {
+      "title": "Mediação imobiliária é regulada pelo IMPIC",
+      "text": "Só empresas/empresários com licença AMI do IMPIC (seguro RC ≥150.000 €) podem fazer mediação; consultor deve trabalhar dentro de agência licenciada. Exercer sem licença dá coima.",
+      "source_ids": [
+        "s16"
+      ]
+    },
+    {
+      "title": "Aconselhamento jurídico só por advogado ou solicitador",
+      "text": "A Lei 10/2024 reserva atos próprios (consulta jurídica, representação em processos) a advogados e solicitadores inscritos; 'assessorias' sem esses profissionais praticam procuradoria ilícita.",
+      "source_ids": [
+        "s36"
+      ]
+    },
+    {
+      "title": "Saúde: inscrição no SNS",
+      "text": "Com AR (e, em alguns casos, antes dela), inscreva-se no centro de saúde da área de residência para obter número de utente; o SNS cobre urgências e cuidados básicos com taxas baixas ou nulas.",
+      "source_ids": [
+        "s46"
+      ]
+    }
+  ],
+  "health_family": {
+    "health": "SNS universal: residentes estrangeiros inscrevem-se no centro de saúde da área de residência e recebem número de utente; consultas e urgências com taxas moderadoras na maioria isentas. Há falta de médicos de família em Lisboa e Algarve; muitos usam seguro privado barato (20–40 €/mês por pessoa, estimativa) para consultas rápidas.",
+    "parental_leave": "Licença parental inicial de 120 ou 150 dias, ou 150/180 dias quando partilhada entre pai e mãe (pai com 60 dias seguidos ou 2 períodos de 30), paga pela Segurança Social conforme a modalidade; exige 6 meses de descontos (Portugal ou outro sistema).",
+    "childcare_school": "Creche gratuita pelo programa Creche Feliz (sujeito a vaga), pré-escolar público a partir dos 3 anos e escola pública gratuita. Filhos nascidos em Portugal: pela LO 1/2026 (art. 1.º n.º 1 f) da Lei da Nacionalidade) só são portugueses de origem, mediante declaração, se no nascimento um dos pais tiver pelo menos 5 anos de residência legal (antes: 1 ano). Se o filho nascer antes disso, pode ser naturalizado depois, quando um dos pais completar 5 anos de residência legal e a criança frequentar a escola. Para o plano 'filhos em 5–10 anos após chegar', ter o 1.º filho a partir do 5.º ano de residência legal garante nacionalidade portuguesa de origem ao bebê.",
+    "psychology_study": "Psicologia em Portugal = licenciatura de 3 anos + mestrado de 2 anos (Bolonha) + estágio da Ordem para exercer. Quem já cursou parte no Brasil pode pedir creditação das disciplinas. Como estudante internacional paga 1.900 €/ano na Universidade do Minho (taxa CPLP, 2026/27) ou 5.000 €/ano na ULisboa. Atenção: quem entra como estudante internacional mantém esse estatuto até o fim do ciclo, mesmo que depois obtenha o estatuto de igualdade (DL 36/2014, art. 3.º n.º 5). Só paga como nacional (697 €/ano) se, em 1 de janeiro do ano de ingresso, já tiver o estatuto de igualdade de direitos (Tratado de Porto Seguro, exige residência legal) ou 2 anos de residência legal que não seja de estudante. Ingresso de internacionais: concurso especial (muitas aceitam ENEM); de \"nacionais\": concurso nacional com exames ou regimes especiais.",
+    "source_ids": [
+      "s43",
+      "s10",
+      "s11",
+      "s47",
+      "s46",
+      "s1",
+      "s52"
+    ]
+  },
+  "pets": {
+    "summary": "Brasil é considerado país com risco de raiva (não listado pela UE), então os gatos precisam de microchip, vacina antirrábica e teste de titulação de anticorpos em laboratório aprovado pela UE; só podem viajar 90 dias após a colheita de sangue. Com tudo certo não há quarentena. Um gato de 5–8 kg, com a caixa, passa do limite de 8 kg da cabine da TAP e vai no porão (AVIH) ou como carga.",
+    "quarantine": "Não há quarentena se os requisitos forem cumpridos; em caso de falha, reenvio à origem ou isolamento/eutanásia por conta do dono.",
+    "steps": [
+      "1. Microchip ISO 11784/11785 (antes ou no mesmo dia da vacina).",
+      "2. Vacina antirrábica (gato com ≥12 semanas), registrada com número do chip.",
+      "3. Pelo menos 30 dias depois: colheita de sangue para titulação (≥0,5 UI/ml) em laboratório aprovado pela UE.",
+      "4. Esperar 90 dias a partir da colheita antes de entrar na UE (planejar ≥4–5 meses antes da mudança).",
+      "5. Reservar vaga do animal na companhia aérea (porão/AVIH) e comprar caixa rígida IATA.",
+      "6. Até ~10 dias antes: atestado do veterinário + emissão do CVI no Vigiagro/MAPA (gratuito), modelo da UE.",
+      "7. Enviar aviso de chegada ao ponto de entrada da DGAV (aeroporto) com os documentos.",
+      "8. Controlo veterinário na chegada (86,34 € para 2 animais); depois registrar no SIAC e tirar passaporte europeu."
+    ],
+    "costs": [
+      {
+        "item": "Microchip + vacina + consulta",
+        "min": 250,
+        "max": 600,
+        "currency": "BRL",
+        "source_ids": [
+          "s17"
+        ]
+      },
+      {
+        "item": "Titulação de anticorpos antirrábicos",
+        "min": 600,
+        "max": 1200,
+        "currency": "BRL",
+        "source_ids": [
+          "s17"
+        ]
+      },
+      {
+        "item": "CVI (Vigiagro/MAPA)",
+        "min": 0,
+        "max": 0,
+        "currency": "BRL",
+        "source_ids": [
+          "s19"
+        ]
+      },
+      {
+        "item": "Caixa rígida IATA",
+        "min": 300,
+        "max": 900,
+        "currency": "BRL",
+        "source_ids": []
+      },
+      {
+        "item": "Transporte no porão (por gato, por trecho)",
+        "min": 227,
+        "max": 320,
+        "currency": "EUR",
+        "source_ids": [
+          "s18"
+        ]
+      },
+      {
+        "item": "Controlo veterinário DGAV (2 animais)",
+        "min": 86.34,
+        "max": 86.34,
+        "currency": "EUR",
+        "source_ids": [
+          "s17"
+        ]
+      }
+    ],
+    "source_ids": [
+      "s17",
+      "s18",
+      "s19",
+      "s48",
+      "s49"
+    ]
+  },
+  "consultancies": {
+    "regulation": "Em Portugal, consulta jurídica e representação em processos de imigração/nacionalidade são atos próprios de advogados e solicitadores inscritos nas respetivas ordens (Lei 10/2024, que substituiu a Lei 49/2004). Escritórios que não sejam compostos por esses profissionais não podem prestar esses serviços (procuradoria ilícita). O pedido online de nacionalidade só pode ser submetido por advogados ou solicitadores; o próprio interessado pode entregar no balcão ou por correio. No Brasil, advogados com OAB podem orientar, mas atos perante a AIMA/IRN exigem inscrição em Portugal ou o próprio requerente.",
+    "how_to_verify": [
+      "Pedir nome completo e número de cédula profissional e conferir na pesquisa de advogados da Ordem dos Advogados (portal.oa.pt).",
+      "Para solicitadores, conferir no diretório da Ordem dos Solicitadores e dos Agentes de Execução (osae.pt).",
+      "Exigir contrato de prestação de serviços escrito, com honorários e fatura com NIF.",
+      "Desconfiar de quem garante resultado, 'vaga' ou 'agendamento' pago: agendamentos da AIMA e do consulado são gratuitos.",
+      "Confirmar regras sempre nas fontes oficiais: vistos.mne.gov.pt, aima.gov.pt, gov.pt, diariodarepublica.pt."
+    ],
+    "entities": [
+      {
+        "name": "Ordem dos Advogados (Portugal)",
+        "kind": "registro",
+        "url": "https://portal.oa.pt/",
+        "notes": "Pesquisa pública de advogados inscritos."
+      },
+      {
+        "name": "Ordem dos Solicitadores e dos Agentes de Execução",
+        "kind": "registro",
+        "url": "https://osae.pt/",
+        "notes": "Solicitadores também podem tratar de processos de nacionalidade e registos."
+      },
+      {
+        "name": "AIMA — Agência para a Integração, Migrações e Asilo",
+        "kind": "orgao-oficial",
+        "url": "https://aima.gov.pt/",
+        "notes": "Autorizações de residência, reagrupamento; linha 217 115 000."
+      },
+      {
+        "name": "MNE — Portal de Vistos",
+        "kind": "orgao-oficial",
+        "url": "https://vistos.mne.gov.pt/",
+        "notes": "Tipos de visto, documentos e avisos oficiais."
+      },
+      {
+        "name": "Embaixada de Portugal em Brasília — Secção Consular",
+        "kind": "orgao-oficial",
+        "url": "https://brasilia.embaixadaportugal.mne.gov.pt/",
+        "notes": "Regras de vistos no Brasil; VFS Global recebe os pedidos."
+      },
+      {
+        "name": "Centros Nacionais/Locais de Apoio à Integração de Migrantes (CNAIM/CLAIM)",
+        "kind": "orgao-oficial",
+        "url": "https://aima.gov.pt/",
+        "notes": "Atendimento gratuito de orientação a imigrantes (via AIMA)."
+      },
+      {
+        "name": "Exemplos de serviços privados (não é recomendação)",
+        "kind": "empresa",
+        "url": "https://europesimple.com/portugal/pt/",
+        "notes": "Guias gratuitos com links oficiais; não substituem advogado. Qualquer empresa de 'assessoria' deve ter advogado/solicitador inscrito responsável."
+      }
+    ],
+    "scam_alerts": [
+      "Venda de 'visto de procura de trabalho' ou 'vaga' para ele: o visto não está disponível nos consulados desde 23/10/2025.",
+      "Venda de agendamentos na AIMA ou na VFS: são gratuitos e só feitos pelo Estado ou pelo próprio requerente.",
+      "E-mails falsos em nome da AIMA (ex.: remetentes que não terminam em @aima.gov.pt) com 'agendamentos'.",
+      "Pedidos de visto de trabalho por intermediários: desde 31/07/2026 a Embaixada só aceita pedido feito pela empresa portuguesa ou por advogado/solicitador mandatário.",
+      "'Assessorias' brasileiras ou portuguesas sem advogado/solicitador inscrito, que prometem cidadania em 5 anos (regra antiga) ou 'entrar como turista e regularizar' (não vale mais).",
+      "Ofertas de emprego que cobram taxa do trabalhador ou pedem dinheiro para 'contrato' — empresa séria não cobra."
+    ]
+  },
+  "citizenship": {
+    "years": 7,
+    "requirements": [
+      "7 anos de residência legal em Portugal (nacionais de países de língua oficial portuguesa), períodos somáveis dentro de 9 anos (Lei Orgânica 1/2026, em vigor desde 19/05/2026; antes: 5 anos).",
+      "Contagem só com título/visto de residência; revogada a regra antiga que contava desde o pedido de AR.",
+      "Maior de idade.",
+      "Prova (teste ou certificado) de conhecimento da língua e cultura portuguesas, história e símbolos nacionais; conhecer direitos e deveres e a organização política do Estado (regulamento aprovado em 29/10/2026, ainda não publicado em 27/11/2026).",
+      "Declaração solene de adesão aos princípios do Estado de direito democrático.",
+      "Capacidade de assegurar a própria subsistência.",
+      "Sem condenação definitiva a prisão efetiva >3 anos por crimes listados (terrorismo, crime violento/organizado etc.) e sem ameaça à segurança nacional.",
+      "Taxa de 250 € por adulto; pedido no balcão, por correio ou online via advogado/solicitador.",
+      "Dupla nacionalidade permitida por Portugal e pelo Brasil."
+    ],
+    "dual_allowed": true,
+    "source_ids": [
+      "s1",
+      "s2"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Lei Orgânica n.º 1/2026, de 18 de maio (altera a Lei da Nacionalidade)",
+      "url": "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996",
+      "publisher": "Diário da República",
+      "kind": "oficial",
+      "topic": "cidadania",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Art. 6.º n.º 1 b): 7 anos para nacionais de países de língua oficial portuguesa e UE, 10 anos para os demais; n.º 3: soma de períodos dentro de 9 anos (CPLP/UE). Art. 1.º n.º 1 f): filho de estrangeiros nascido em Portugal é português de origem se um dos pais tiver ≥5 anos de residência legal no nascimento; art. 6.º n.º 2: naturalização de menores nascidos em Portugal com 5 anos de residência legal de um dos pais. | Revalidação: o intervalo de 9 anos para somar períodos está no art. 15.º n.º 3 (não art. 6.º n.º 3); impedimento penal = prisão efetiva >3 anos (art. 6.º n.º 1 f)); norma transitória art. 7.º."
+    },
+    {
+      "id": "s2",
+      "title": "Nacionalidade portuguesa: 7 ou 10 anos de residência e 250 €",
+      "url": "https://simula.pt/noticias/nacionalidade-portuguesa-residencia-2026/",
+      "publisher": "simula.pt",
+      "kind": "secundaria",
+      "topic": "cidadania",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Resumo com links oficiais: vigência 19/05/2026, norma transitória art. 7.º (pendentes seguem lei antiga), contagem antiga desde o pedido da AR foi revogada, taxa 250 €, decreto-lei regulamentar aprovado em CM 29/10/2026 e ainda não publicado em 27/11/2026."
+    },
+    {
+      "id": "s3",
+      "title": "Lei n.º 61/2025, de 22 de outubro (altera a Lei de Estrangeiros)",
+      "url": "https://files.diariodarepublica.pt/1s/2025/10/20400/0000900017.pdf",
+      "publisher": "Diário da República",
+      "kind": "oficial",
+      "topic": "vistos",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Art. 57.º-A visto para procura de trabalho qualificado; art. 87.º-A AR CPLP só para titulares de visto de residência; art. 98.º reagrupamento após 2 anos (15 meses para cônjuge que coabitou 18 meses antes; exceções para filhos menores e para titulares de AR arts. 90.º, 90.º-A, 121.º-A)."
+    },
+    {
+      "id": "s4",
+      "title": "Procura de Trabalho Qualificado — ainda não disponível nos postos consulares",
+      "url": "https://vistos.mne.gov.pt/pt/vistos-nacionais/documentacao-instrutoria/procura-de-trabalho",
+      "publisher": "MNE — Portal de Vistos",
+      "kind": "oficial",
+      "topic": "vistos",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Página diz: 'AINDA NÃO DISPONÍVEL NOS POSTOS CONSULARES PORTUGUESES — a aguardar a regulamentação do artigo 57.º-A'."
+    },
+    {
+      "id": "s5",
+      "title": "Regime de vistos CPLP — documentação",
+      "url": "https://vistos.mne.gov.pt/pt/vistos-nacionais/documentacao-instrutoria/cplp",
+      "publisher": "MNE — Portal de Vistos",
+      "kind": "oficial",
+      "topic": "vistos",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Dispensa de meios de subsistência com termo de responsabilidade; admitidos no ensino superior dispensados de meios."
+    },
+    {
+      "id": "s6",
+      "title": "Meios de subsistência (RMMG 2026 = 920 €)",
+      "url": "https://vistos.mne.gov.pt/pt/vistos-nacionais/documentacao-instrutoria/meios-de-subsistencia",
+      "publisher": "MNE — Portal de Vistos",
+      "kind": "oficial",
+      "topic": "vistos/salário",
+      "checked_at": "2026-12-04",
+      "verification": "corrigido",
+      "notes": "RMMG 2026 de 920 € (DL 139/2025); 1.º adulto 100%, 2.º adulto 50%, menores 30%. | Revalidação: antes 16.560 € para 2 adultos (920 € brutos × 1,5 × 12), corrigido para 14.738,40 € porque a página do MNE manda usar a RMMG \"líquida de quotizações para a segurança social\" (920 × 0,89 = 818,80 €; × 1,5 = 1.228,20 €/mês; × 12)."
+    },
+    {
+      "id": "s7",
+      "title": "Vistos de trabalho — Informação (24/07/2026)",
+      "url": "https://brasilia.embaixadaportugal.mne.gov.pt/pt/a-embaixada/noticias/vistos-de-trabalho-informa%C3%A7%C3%A3o",
+      "publisher": "Embaixada de Portugal em Brasília",
+      "kind": "oficial",
+      "topic": "vistos",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Desde 31/07/2026 o agendamento do visto de trabalho subordinado no Brasil exige contato prévio da empresa em Portugal com a Secção Consular; decisão em até 60 dias; visto de residência válido 4 meses e 2 entradas."
+    },
+    {
+      "id": "s8",
+      "title": "Visto e residência CPLP (guia)",
+      "url": "https://europesimple.com/portugal/pt/guides/cplp/",
+      "publisher": "Europe Simple",
+      "kind": "secundaria",
+      "topic": "vistos",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Taxa de visto nacional 110 €; taxas AIMA para AR CPLP 159,20 € (com redução de 25%); pedidos no Brasil só presenciais na VFS (10 cidades) desde 17/04/2026."
+    },
+    {
+      "id": "s9",
+      "title": "Visto de procura de trabalho em 2026: ainda existe?",
+      "url": "https://europesimple.com/portugal/pt/guides/job-seeker/",
+      "publisher": "Europe Simple",
+      "kind": "secundaria",
+      "topic": "vistos",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Antigo visto deixou de ser aceito em 23/10/2025; o novo aguarda portaria (verificado pelo site em nov/2026). | Página diz \"Verificado a 12 out. 2026\"; regulamento antigo exigia 3 RMMG (2.760 € em 2026), sujeito a mudar com a portaria."
+    },
+    {
+      "id": "s10",
+      "title": "Decreto-Lei n.º 20/2025 (altera o Estatuto do Estudante Internacional, DL 36/2014)",
+      "url": "https://files.diariodarepublica.pt/1s/2025/03/05400/0002800030.pdf",
+      "publisher": "Diário da República",
+      "kind": "oficial",
+      "topic": "estudo",
+      "checked_at": "2026-12-04",
+      "verification": "corrigido",
+      "notes": "Não é estudante internacional quem reside legalmente há mais de 2 anos em 1 de janeiro (tempo com AR de estudo não conta) ou quem tem, nessa data, o estatuto de igualdade de direitos e deveres (Tratado de Porto Seguro). | Revalidação: art. 3.º n.º 5 do DL 36/2014 (red. DL 20/2025): quem ingressa como estudante internacional mantém esse estatuto até ao fim do ciclo, mesmo que obtenha depois o estatuto de igualdade. Antes o arquivo dizia que a propina \"some quando ela obtiver o estatuto de igualdade\"; corrigido: só paga 697 € se já tiver o estatuto (ou 2 anos de residência não-estudante) em 1 de janeiro do ano de ingresso."
+    },
+    {
+      "id": "s11",
+      "title": "ULisboa — Fixação de propinas 2025/2026 e 2026/2027",
+      "url": "https://www.ulisboa.pt/sites/default/files/documents/page/2026/deliberacaocgpropinas2025aprovada.pdf",
+      "publisher": "Universidade de Lisboa",
+      "kind": "oficial",
+      "topic": "estudo",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Licenciatura em Psicologia: 697 €/ano (nacionais) e 5.000 €/ano (internacionais, 2026/2027). | Tabela: Faculdade de Psicologia, Licenciatura: nacionais 697 €; internacionais 5.000 € (2025/26 e 2026/27)."
+    },
+    {
+      "id": "s12",
+      "title": "Pedir o IRS Jovem",
+      "url": "https://www.gov.pt/servicos/pedir-o-irs-jovem",
+      "publisher": "gov.pt / Autoridade Tributária",
+      "kind": "oficial",
+      "topic": "impostos",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Até 35 anos; 100% no 1.º ano, 75% 2.º–4.º, 50% 5.º–7.º, 25% 8.º–10.º; limite 55 × IAS (IAS 2026 = 537,13 €)."
+    },
+    {
+      "id": "s13",
+      "title": "Taxa de desemprego em outubro de 2026 (INE, estimativa provisória)",
+      "url": "https://simula.pt/noticias/desemprego-outubro-2026",
+      "publisher": "simula.pt (dados INE)",
+      "kind": "secundaria",
+      "topic": "emprego",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "5,7% em out/2026; jovens 16–24: 19,3%."
+    },
+    {
+      "id": "s14",
+      "title": "Adecco Salary Guide 2026 (Lisboa e Porto)",
+      "url": "https://www.adecco.com/pt-pt/-/media/project/adecco/adeccopt/pdfs/guia-salarial-2026-en.pdf",
+      "publisher": "Adecco Portugal",
+      "kind": "secundaria",
+      "topic": "emprego",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Valores anuais brutos (em Portugal o salário anual costuma ser pago em 14 meses)."
+    },
+    {
+      "id": "s15",
+      "title": "Quanto ganha um profissional de marketing em Portugal?",
+      "url": "https://www.grupovidaeconomica.pt/pt-pt/quanto-ganha-um-profissional-de-marketing-em-portugal-",
+      "publisher": "Vida Económica",
+      "kind": "secundaria",
+      "topic": "emprego",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Júnior 0–2 anos: 950–1.300 € brutos/mês."
+    },
+    {
+      "id": "s16",
+      "title": "IMPIC — Obter uma licença de mediação imobiliária",
+      "url": "https://www.impic.pt/impic/acesso-a-atividade-da-mediacao-imobiliaria/o-que-e-necessario-para-obter-uma-licenca-de-mediacao-imobiliaria",
+      "publisher": "IMPIC",
+      "kind": "oficial",
+      "topic": "emprego/imobiliário",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Seguro de responsabilidade civil mínimo 150.000 €; registo criminal; idoneidade."
+    },
+    {
+      "id": "s17",
+      "title": "DGAV — Entrar em Portugal com cães e gatos vindos de fora da UE",
+      "url": "https://www.dgav.pt/vaiviajar/conteudo/conteudo-animais-de-companhia/entrar-em-portugal-a-partir-de-um-pais-fora-da-ue-inclui-o-reino-unido-exceto-a-irlanda-do-norte/caes-e-gatos/",
+      "publisher": "DGAV",
+      "kind": "oficial",
+      "topic": "pets",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Brasil é país com risco de raiva (não listado): titulação de anticorpos ≥30 dias após vacina, viagem só 90 dias após a colheita; taxa de controlo 43,17 € (1 animal) / 86,34 € (2+)."
+    },
+    {
+      "id": "s18",
+      "title": "TAP — Animais de estimação",
+      "url": "https://www.flytap.com/pt-br/informacoes/viajar-com-animais/animais-estimacao",
+      "publisher": "TAP Air Portugal",
+      "kind": "secundaria",
+      "topic": "pets",
+      "checked_at": "2026-12-04",
+      "verification": "corrigido",
+      "notes": "Cabine: peso total máximo 8 kg (animal + caixa). Tabela de preços não extraída. | Revalidação: tabela oficial aberta. Porão, voos intercontinentais: 227–250 € (escalão menor, época baixa/alta) e 297–320 € (escalão maior), só por Contact Center/aeroporto; cabine intercontinental desde 170 € (limite 8 kg com caixa). Antes o arquivo usava 150–400 € de secundária."
+    },
+    {
+      "id": "s19",
+      "title": "CVI para União Europeia — gov.br",
+      "url": "https://www.gov.br/pt-br/servicos/solicitar-certificado-veterinario-internacional-para-viajar-com-seu-cao-ou-gato-para-uniao-europeia-irlanda-do-norte-noruega-e-suica-cvi",
+      "publisher": "Ministério da Agricultura e Pecuária (Brasil)",
+      "kind": "oficial",
+      "topic": "pets",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Serviço gratuito, emitido pelo Vigiagro."
+    },
+    {
+      "id": "s20",
+      "title": "Global Peace Index 2026",
+      "url": "https://www.economicsandpeace.org/wp-content/uploads/2026/06/Global-Peace-Index-2026-Report.pdf",
+      "publisher": "Institute for Economics & Peace",
+      "kind": "secundaria",
+      "topic": "segurança",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Portugal 7.º de 163, pontuação 1,427."
+    },
+    {
+      "id": "s21",
+      "title": "RASI 2025 apresentado no Conselho Superior de Segurança Interna",
+      "url": "https://portugal.gov.pt/gc25/comunicacao/noticias/relatorio-anual-de-seguranca-interna-2025-apresentado-no-conselho-superior-de-seguranca-interna",
+      "publisher": "Governo de Portugal",
+      "kind": "oficial",
+      "topic": "segurança",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Criminalidade geral +3,1%; violenta e grave −1,6% (≈4% do total)."
+    },
+    {
+      "id": "s22",
+      "title": "INE — Estatísticas de Rendas da Habitação ao nível local, 1.º trim. 2026",
+      "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770633923&DESTAQUESmodo=2&xlang=pt",
+      "publisher": "INE",
+      "kind": "oficial",
+      "topic": "custo de vida",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Portugal 9,46 €/m²; Lisboa 17,42 €/m² (1.º trim.). 2.º trim. 2026: Portugal 10,17 €/m², Lisboa 17,79 €/m². | Conferido via série INE reproduzida no RendaOK: Lisboa 17,42 €/m² (T1) e 17,79 €/m² (T2 2026); 10,17 €/m² no T2 é o Continente. Valor nacional 9,46 €/m² do T1 não reconferido."
+    },
+    {
+      "id": "s23",
+      "title": "RendaOK — Renda média em Lisboa (INE 2.º trim. 2026 por tipologia)",
+      "url": "https://rendaok.com/rendas/lisboa",
+      "publisher": "RendaOK (dados INE)",
+      "kind": "secundaria",
+      "topic": "custo de vida",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "T0/T1 21,26 €/m²; T2 17,33 €/m²."
+    },
+    {
+      "id": "s24",
+      "title": "RendaOK — Renda média no Porto",
+      "url": "https://rendaok.com/rendas/porto",
+      "publisher": "RendaOK (dados INE)",
+      "kind": "secundaria",
+      "topic": "custo de vida",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "T0/T1 16,77 €/m²; T2 13,05 €/m²."
+    },
+    {
+      "id": "s25",
+      "title": "RendaOK — Renda média em Braga",
+      "url": "https://rendaok.com/rendas/braga",
+      "publisher": "RendaOK (dados INE)",
+      "kind": "secundaria",
+      "topic": "custo de vida",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "T0/T1 11,74 €/m²; T2 9,01 €/m²."
+    },
+    {
+      "id": "s26",
+      "title": "RendaOK — Renda média em Leiria",
+      "url": "https://rendaok.com/rendas/leiria",
+      "publisher": "RendaOK (dados INE)",
+      "kind": "secundaria",
+      "topic": "custo de vida",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "T0/T1 11,09 €/m²; T2 8,05 €/m²."
+    },
+    {
+      "id": "s27",
+      "title": "Visto de procura de trabalho qualificado: 120 dias, ainda sem pedidos",
+      "url": "https://simula.pt/noticias/visto-procura-trabalho-qualificado-2026/",
+      "publisher": "simula.pt",
+      "kind": "secundaria",
+      "topic": "vistos",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Confirma em 28/11/2026 que o visto não está disponível; AR com o visto: 2 anos, renovável por 3."
+    },
+    {
+      "id": "s28",
+      "title": "Recomendação Macroprudencial n.º 1/2026",
+      "url": "https://www.bportugal.pt/sites/default/files/documents/2026-07/Recomendacao_Macroprudencial_n.1-2026.pdf",
+      "publisher": "Banco de Portugal",
+      "kind": "oficial",
+      "topic": "crédito habitação",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "LTV máx. 90% (habitação própria permanente); DSTI máx. 45% (era 50%) para avaliações a partir de 01/08/2026; maturidade máx. 40 anos se mutuário mais velho tem ≤35 anos, 35 anos se >35."
+    },
+    {
+      "id": "s29",
+      "title": "Taxas de juro de novos empréstimos — nota de informação estatística de outubro de 2026",
+      "url": "https://www.bportugal.pt/comunicado/taxas-de-juro-e-montantes-de-novos-emprestimos-e-depositos-nota-de-informacao-63",
+      "publisher": "Banco de Portugal (BPstat)",
+      "kind": "oficial",
+      "topic": "crédito habitação",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Out/2026: taxa média novas operações habitação 3,12%; novos contratos 3,14%; taxa mista 2,98%; variável 3,46%; prestação média 455 €."
+    },
+    {
+      "id": "s30",
+      "title": "INE — Preços da habitação aceleram em 10 dos 24 municípios mais populosos (2.º trim. 2026)",
+      "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770630562&DESTAQUESmodo=2&xlang=pt",
+      "publisher": "INE",
+      "kind": "oficial",
+      "topic": "habitação",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Portugal 2.445 €/m² (2.º trim. 2026, +18,4%); Lisboa 5.299 €/m²."
+    },
+    {
+      "id": "s31",
+      "title": "Mercado imobiliário em Portugal 2026 (dados INE, 12 meses até 2.º trim. 2026)",
+      "url": "https://imobigest.pt/blog/mercado-imobiliario-portugal-2026",
+      "publisher": "Imobigest (dados INE)",
+      "kind": "secundaria",
+      "topic": "habitação",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "Braga 2.199 €/m² (+21,6%), Leiria 1.990 €/m², Porto 3.631 €/m², Lisboa 5.192 €/m² (vendas, 12 meses). Valor lido no snippet da busca. | Revalidação: não reaberto nesta sessão."
+    },
+    {
+      "id": "s32",
+      "title": "Dacia Sandero — preço novo (Caetano)",
+      "url": "https://caetano.pt/dacia/carros-novos/sandero",
+      "publisher": "Caetano (concessionário)",
+      "kind": "secundaria",
+      "topic": "poder de compra",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "'Dacia Sandero 2026 o carro mais vendido em Portugal'; Novo Sandero a partir de 14.200 € (lido no snippet). | Revalidação: não reaberto nesta sessão."
+    },
+    {
+      "id": "s33",
+      "title": "Preço de Renault Clio usado (estatísticas de anúncios, 31/10/2026)",
+      "url": "https://encontracarros.pt/estatisticas/renault/clio",
+      "publisher": "Encontra Carros",
+      "kind": "secundaria",
+      "topic": "poder de compra",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "Clio 2020: mediana 13.500 € (1.647 carros à venda); lido no snippet. | Revalidação: não reaberto nesta sessão."
+    },
+    {
+      "id": "s34",
+      "title": "Numbeo — Cost of Living in Lisbon (dez/2026)",
+      "url": "https://www.numbeo.com/cost-of-living/in/Lisbon",
+      "publisher": "Numbeo",
+      "kind": "secundaria",
+      "topic": "custo de vida",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Pessoa sozinha ≈ US$ 813/mês sem aluguel; família de 4 ≈ US$ 2.960."
+    },
+    {
+      "id": "s35",
+      "title": "Numbeo — Cost of Living in Braga (dez/2026)",
+      "url": "https://www.numbeo.com/cost-of-living/in/Braga",
+      "publisher": "Numbeo",
+      "kind": "secundaria",
+      "topic": "custo de vida",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Pessoa sozinha ≈ 633,60 €/mês sem aluguel; família de 4 ≈ 2.287,80 €; passe mensal 20 €."
+    },
+    {
+      "id": "s36",
+      "title": "Lei n.º 10/2024 — regime dos atos próprios de advogados e solicitadores",
+      "url": "https://diariodarepublica.pt/dr/detalhe/lei/10-2024-837135330",
+      "publisher": "Diário da República",
+      "kind": "oficial",
+      "topic": "consultorias",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Revoga a Lei 49/2004; proíbe escritórios que prestem atos próprios de advogados/solicitadores sem serem compostos por esses profissionais; prevê combate à procuradoria ilícita."
+    },
+    {
+      "id": "s37",
+      "title": "AIMA — Agendamento na AIMA (gratuito)",
+      "url": "https://aima.gov.pt/pt/noticias/jhgh",
+      "publisher": "AIMA",
+      "kind": "oficial",
+      "topic": "consultorias",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Agendamento é gratuito e feito só por entidades estatais ou pelo próprio requerente; e-mails oficiais vêm de @aima.gov.pt."
+    },
+    {
+      "id": "s38",
+      "title": "AIMA — Circulação de e-mails fraudulentos",
+      "url": "https://aima.gov.pt/pt/noticias/circulacao-de-e-mails-fraudulentos",
+      "publisher": "AIMA",
+      "kind": "oficial",
+      "topic": "consultorias",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": ""
+    },
+    {
+      "id": "s39",
+      "title": "AIMA — AR após conclusão de estudos (art. 122.º/1 o))",
+      "url": "https://aima.gov.pt/pt/trabalhar/tendo-beneficiado-de-ar-para-estudantes-do-ensino-secundario-ou-de-ar-para-estudantes-do-1-o-ciclo-do-ensino-superior-e-concluid",
+      "publisher": "AIMA",
+      "kind": "oficial",
+      "topic": "vistos",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Quem teve AR de estudante do 1.º ciclo e concluiu pode pedir AR para trabalhar (subordinado ou independente) sem novo visto."
+    },
+    {
+      "id": "s40",
+      "title": "Ordem dos Advogados — pesquisa de advogados",
+      "url": "https://portal.oa.pt/advogados/pesquisa-de-advogados/",
+      "publisher": "Ordem dos Advogados",
+      "kind": "oficial",
+      "topic": "consultorias",
+      "checked_at": "2026-12-03",
+      "verification": "nao-confirmado",
+      "notes": ""
+    },
+    {
+      "id": "s41",
+      "title": "Ordem dos Solicitadores e dos Agentes de Execução",
+      "url": "https://osae.pt/",
+      "publisher": "OSAE",
+      "kind": "oficial",
+      "topic": "consultorias",
+      "checked_at": "2026-12-03",
+      "verification": "nao-confirmado",
+      "notes": ""
+    },
+    {
+      "id": "s42",
+      "title": "CNH brasileira em Portugal: prazo, troca e custos 2026",
+      "url": "https://www.cidadaniaevisto.com.br/blog/cnh-brasileira-vale-em-portugal",
+      "publisher": "Cidadania e Visto (blog de advogado)",
+      "kind": "secundaria",
+      "topic": "leis",
+      "checked_at": "2026-12-04",
+      "verification": "corrigido",
+      "notes": "Visitante: até 185 dias; residente: pedir troca no IMT em até 2 anos da fixação de residência; lido no snippet. Confirmar no IMT. | Revalidação: substituída como fonte principal pela página oficial gov.pt (s53). Regra confirmada: não residente conduz 185 dias; residente troca em até 2 anos. A afirmação \"CNH digital não é aceita\" não foi confirmada e foi retirada."
+    },
+    {
+      "id": "s43",
+      "title": "Segurança Social — Subsídio parental (guia)",
+      "url": "https://www.seg-social.pt/ptss/pssd/documento/cmc4xm8xi033akl2yxo8pzytn",
+      "publisher": "Segurança Social",
+      "kind": "oficial",
+      "topic": "família",
+      "checked_at": "2026-12-03",
+      "verification": "nao-confirmado",
+      "notes": "Licença parental inicial de 120, 150, 150 (120+30 por partilha) ou 180 dias; lido no snippet."
+    },
+    {
+      "id": "s44",
+      "title": "Passaporte comum — Polícia Federal",
+      "url": "https://www.gov.br/pf/pt-br/assuntos/passaporte",
+      "publisher": "Polícia Federal (Brasil)",
+      "kind": "oficial",
+      "topic": "custos Brasil",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "Taxa do passaporte comum (GRU) ≈ R$ 257,25 — valor de memória, não confirmado nesta sessão. | Revalidação: não reaberto; valor da GRU segue a confirmar no site da PF."
+    },
+    {
+      "id": "s45",
+      "title": "Certidão de antecedentes criminais — Polícia Federal",
+      "url": "https://www.gov.br/pt-br/servicos/emitir-certidao-de-antecedentes-criminais",
+      "publisher": "gov.br",
+      "kind": "oficial",
+      "topic": "custos Brasil",
+      "checked_at": "2026-12-03",
+      "verification": "nao-confirmado",
+      "notes": "Emissão gratuita online; precisa de apostila para Portugal (validade aceita pela VFS: 90 dias, segundo secundárias)."
+    },
+    {
+      "id": "s46",
+      "title": "SNS 24 — Inscrição no Serviço Nacional de Saúde (cidadãos estrangeiros)",
+      "url": "https://www.sns24.gov.pt/guia/inscricao-no-servico-nacional-de-saude/",
+      "publisher": "SNS 24",
+      "kind": "oficial",
+      "topic": "saúde",
+      "checked_at": "2026-12-03",
+      "verification": "nao-confirmado",
+      "notes": ""
+    },
+    {
+      "id": "s47",
+      "title": "Ordem dos Psicólogos Portugueses — acesso à profissão",
+      "url": "https://www.ordemdospsicologos.pt/pt/acesso_profissao",
+      "publisher": "OPP",
+      "kind": "oficial",
+      "topic": "estudo",
+      "checked_at": "2026-12-03",
+      "verification": "nao-confirmado",
+      "notes": "Exercício exige mestrado (ou pré-Bolonha) em Psicologia e estágio profissional (Ano Profissional Júnior) — não aberto nesta sessão."
+    },
+    {
+      "id": "s48",
+      "title": "DGAV — Prospeto cães, gatos e furões (nov/2026)",
+      "url": "https://www.dgav.pt/wp-content/uploads/2026/11/caes_gatos_furoes.pdf",
+      "publisher": "DGAV",
+      "kind": "oficial",
+      "topic": "pets",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "Revalidação: o link do prospeto (nov/2026) consta da página oficial da DGAV (s17), mas o PDF não foi aberto."
+    },
+    {
+      "id": "s49",
+      "title": "TAP pet 2026: cabine, porão, peso e documentos",
+      "url": "https://petviajante.com.br/tap-portugal-pet-regras-2026",
+      "publisher": "Pet Viajante",
+      "kind": "secundaria",
+      "topic": "pets",
+      "checked_at": "2026-12-04",
+      "verification": "corrigido",
+      "notes": "Porão (AVIH) até 45 kg em voos intercontinentais; cabine Brasil–Portugal ~150–185 € por trecho; lido no snippet. | Revalidação: secundária dava porão 180–275 € / 150–400 €; substituída pela tabela oficial da TAP (s18): 227–320 €."
+    },
+    {
+      "id": "s51",
+      "title": "Universidade do Minho: guia (propinas de estudante internacional)",
+      "url": "https://www.eurodicas.com.br/universidade-do-minho",
+      "publisher": "Euro Dicas",
+      "kind": "secundaria",
+      "topic": "estudo",
+      "checked_at": "2026-12-04",
+      "verification": "corrigido",
+      "notes": "Psicologia (licenciatura) para estudante internacional: 6.500 €/ano; nacional 697 €. Lido no snippet; confirmar no site da UMinho. | Revalidação: antes 6.500 €/ano (secundária, valor da coluna \"outros países\" de outros cursos); o despacho oficial RT-91/2026 (s52) fixa Psicologia em 697 € nacional, 1.900 € internacional CPLP e 4.500 € outros países (2026/27)."
+    },
+    {
+      "id": "s50",
+      "title": "Tabela de taxas e encargos da AIMA (fev/2026)",
+      "url": "https://aima.gov.pt/documents/tabela-de-taxas-e-demais-encargos-a-cobrar-pelos-procedimentos-administrativos.pdf",
+      "publisher": "AIMA",
+      "kind": "oficial",
+      "topic": "vistos",
+      "checked_at": "2026-12-04",
+      "verification": "corrigido",
+      "notes": "Valores citados via s8; PDF não aberto nesta sessão. | Revalidação: PDF aberto (Portaria 307/2023, valores com redução p/ atendimento presencial e digital). AR temporária: receção e análise 99,80 € + concessão/emissão art. 75.º n.º 1 85,80 € = 185,60 € (cheio 247,30 €). Antes estimado em 160 €. AR CPLP: 159,20 € (análise 99,80 + cartão 59,40, isenta de concessão) segundo s8."
+    },
+    {
+      "id": "s52",
+      "title": "Despacho RT-91/2026 — Fixação do valor das propinas para 2026/2027",
+      "url": "https://alunos.uminho.pt/PT/candidatos/Documents/Despacho_RT-91_2026.pdf",
+      "publisher": "Universidade do Minho",
+      "kind": "oficial",
+      "topic": "estudo",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Licenciatura em Psicologia: 697 € (nacional), 1.900 € (internacional de país da CPLP), 4.500 € (internacional de outros países), ano letivo 2026/2027; pagamento em 10 prestações. Despacho de 19/05/2026 aberto (pp. 1–3); a linha da Psicologia está no anexo 1 (lida no excerto do mesmo PDF)."
+    },
+    {
+      "id": "s53",
+      "title": "Trocar carta de condução estrangeira por portuguesa",
+      "url": "https://www.gov.pt/servicos/trocar-carta-de-conducao-estrangeira-por-portuguesa",
+      "publisher": "gov.pt / IMT",
+      "kind": "oficial",
+      "topic": "leis",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Atualizado em 19/10/2026: carta de país com acordo bilateral (Brasil) vale 185 dias para não residente; residente deve trocar em até 2 anos; troca exige declaração de autenticidade do emissor/consulado, atestado médico eletrónico, AR e NIF; carta portuguesa em ~60 dias com guia provisória. O Decreto n.º 4/2026 aprovou o novo acordo Brasil–Portugal de reconhecimento mútuo (de 2023); a página do gov.pt ainda não reflete mudança prática."
+    }
+  ]
+}

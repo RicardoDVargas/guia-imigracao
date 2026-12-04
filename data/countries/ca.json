@@ -1,0 +1,1923 @@
+{
+  "code": "ca",
+  "name": "Canadá",
+  "currency": "CAD",
+  "language": "Inglês e francês",
+  "updated_at": "2026-12-04",
+  "summary": {
+    "verdict": "Destino excelente para morar e ter filhos (salários altos, segurança, licença parental longa, cidadania em 3 anos de residência), mas em 2025-2026 o Canadá está FECHANDO portas para temporários: estudantes novos caíram de 305.900 (meta 2025) para 155.000 (2026) e 150.000 (2027), o cônjuge de aluno de college não ganha mais permissão de trabalho, e o Express Entry pede inglês forte (CLB 7 para entrar no pool; cortes de 507-523 na classe CEC). Com inglês A1-B1, hoje praticamente ninguém se qualifica para uma rota de residência direta. É viável só com plano de 3-5 anos: levar o inglês a CLB 9 (IELTS ~7) e/ou aprender francês até NCLC 7, ou financiar um college/mestrado caro. Rota mais realista para quem não tem inglês avançado: francês forte (NCLC 8-9, ou NCLC 7 + inglês CLB 9) para a rodada francófona do Express Entry (cortes 382-435 em 2026; NCLC 7 + CLB 5 dá só ~340-370) ou Mobilité francophone com oferta de emprego.",
+    "pros": [
+      "Poder de compra alto: marketing digital paga mediana de CAD 31-38/h (≈R$ 120-150/h)",
+      "Muito seguro e estável; sociedade acostumada com imigrantes e grande comunidade brasileira (Toronto, Calgary, Vancouver, Montreal)",
+      "Cidadania com 3 anos (1.095 dias) de presença física em 5 anos após o PR; dupla cidadania permitida",
+      "Família: licença parental paga até 18 meses, creche a ~CAD 10/dia em expansão, benefício mensal por filho (CCB)",
+      "Rota francófona é uma vantagem real e pouco disputada por brasileiros: rodadas só para francês com corte bem mais baixo",
+      "E-commerce (CIP 52.0208) e marketing digital (52.1404) estão na lista de áreas que dão PGWP em college"
+    ],
+    "cons": [
+      "Política de redução de temporários: cap de study permits, PAL, cortes de metas e exigências novas a cada ano",
+      "Cônjuge de aluno de college/graduação NÃO tem permissão de trabalho desde 21/01/2025 — só mestrado >=16 meses/doutorado",
+      "Express Entry exige CLB 7 (FSW) e o corte geral na prática fica acima de 500 pontos; um perfil jovem com diploma de tecnólogo e inglês básico faria hoje ~217-238 (recalculado na tabela oficial)",
+      "Estudar é caro: college ~CAD 14.700/ano (NSCC) + comprovação de CAD 29.192 para 2 pessoas; total da rota de estudo passa de R$ 250 mil",
+      "Frio extremo (Winnipeg −20 °C a −30 °C), moradia cara em Toronto/Vancouver, saúde pública com filas",
+      "Muitas fraudes de 'job offer'/LMIA vendida a brasileiros"
+    ]
+  },
+  "scores": {
+    "poder_compra": {
+      "value": 7,
+      "why": "Salário de marketing digital CAD 31-38/h e mínimo CAD 15-18/h; carro e viagens baratos em relação à renda; moradia e aluguel pesam (CAD 1.500-2.000 por 2 quartos fora de Toronto/Vancouver).",
+      "source_ids": [
+        "s13",
+        "s14"
+      ]
+    },
+    "seguranca": {
+      "value": 8,
+      "why": "Baixa criminalidade violenta em comparação com o Brasil; furtos de carro e de propriedade em alta em algumas cidades (Winnipeg tem o índice mais alto entre as grandes).",
+      "source_ids": []
+    },
+    "facilidade_visto": {
+      "value": 3,
+      "why": "Sem inglês CLB 7+ ou francês NCLC 7 não há rota de residência direta; estudo é caro e o cônjuge de college não trabalha; ofertas com LMIA para vagas de entrada são raras e alvo de golpe.",
+      "source_ids": [
+        "s5",
+        "s7",
+        "s8",
+        "s11"
+      ]
+    },
+    "custo_entrada": {
+      "value": 3,
+      "why": "Rota de estudo (college 2 anos + comprovação + gatos + chegada) fica em ~R$ 250-330 mil para 2 pessoas; rota Express Entry direta é mais barata (~R$ 60-110 mil incl. reserva) mas exige idioma alto.",
+      "source_ids": [
+        "s10",
+        "s12",
+        "s17"
+      ]
+    },
+    "tempo_cidadania": {
+      "value": 6,
+      "why": "3 anos de presença após o PR (tempo temporário vale meio dia, até 1 ano); pela rota de estudo: 2 anos college + 1-2 anos de trabalho + 6-12 meses de PR + 3 anos ≈ 6-8 anos da chegada.",
+      "source_ids": [
+        "s22"
+      ]
+    },
+    "emprego_perfil": {
+      "value": 6,
+      "why": "E-commerce/marketing digital tem mercado, mas sem experiência canadense e com inglês intermediário a entrada é em varejo/serviços (CAD 17-18/h). Corretagem exige licença provincial e é por comissão.",
+      "source_ids": [
+        "s14",
+        "s15",
+        "s16"
+      ]
+    },
+    "qualidade_vida": {
+      "value": 8,
+      "why": "Serviços públicos, natureza, segurança e estabilidade; custo de moradia e filas na saúde reduzem a nota.",
+      "source_ids": []
+    },
+    "clima": {
+      "value": 2,
+      "why": "Invernos longos e muito frios (Calgary/Winnipeg −15 a −30 °C; Halifax mais ameno, ~−5 °C, porém úmido e com neve).",
+      "source_ids": []
+    },
+    "familia": {
+      "value": 8,
+      "why": "Licença parental via seguro-emprego (até 12 meses padrão ou 18 estendida), creche subsidiada e CCB mensal por filho; escola pública gratuita.",
+      "source_ids": []
+    }
+  },
+  "visa_routes": [
+    {
+      "id": "college-pgwp",
+      "name": "Estudo em college público (diploma 2 anos) + PGWP + residência via CEC/PNP",
+      "type": "study",
+      "fit": "baixa",
+      "fit_why": "Possível, mas cara e com o cônjuge sem permissão de trabalho: desde 21/01/2025 o open work permit do cônjuge só vale para mestrado >=16 meses/doutorado. Se só um estudar, a família vive 2 anos com 20-24 h/semana de trabalho de um só. O curso precisa estar na lista de áreas do PGWP (ex.: 52.0208 E-commerce ou 52.1404 Digital marketing) e é preciso CLB 5 no fim. Depois, para o PR, o corte CEC está em 507-523 — difícil sem CLB 9; a saída costuma ser PNP da província onde estudou.",
+      "requirements": [
+        "Carta de aceite de DLI público + PAL/TAL da província (vagas limitadas: NS 8.480, MB 11.196 aplicações em 2027)",
+        "Comprovação: mensalidade do 1º ano + CAD 29.192 de custo de vida para 2 pessoas (pedidos a partir de 01/09/2026; antes 28.502) + passagens",
+        "IELTS Academic ~6.0 para admissão (o college define)",
+        "Para o PGWP: área do CIP elegível (lista congelada em 2026) e CLB/NCLC 5 nas 4 habilidades",
+        "Trabalho durante o curso: até 24 h/semana fora do campus no período letivo e tempo integral nas férias programadas"
+      ],
+      "spouse": {
+        "can_join": true,
+        "can_work": false,
+        "notes": "Cônjuge entra como visitante (ou com o próprio study permit). Open work permit do cônjuge de aluno de college NÃO é mais concedido desde 21/01/2025. Depois que o estudante tiver PGWP em ocupação TEER 0/1 ou TEER 2/3 selecionada, o cônjuge pode pedir open work permit. Exceção: graduações profissionais listadas pelo IRCC (Enfermagem BScN/BN, Educação BEd, Engenharia BEng, Direito, Farmácia etc.) também dão open work permit ao cônjuge — Psicologia não está na lista."
+      },
+      "work_rights": "Estudante: meio período em aulas e integral nas férias; PGWP aberto após formar (diploma de 2 anos = até 3 anos de PGWP).",
+      "duration": "2 anos de curso + até 3 anos de PGWP",
+      "processing_time": "Study permit: semanas a ~3 meses fora do Canadá (varia); PGWP: meses",
+      "costs": [
+        {
+          "item": "Mensalidade + taxas de college internacional, 2 anos (NSCC 2026-27: 13.505 + 1.000 + 200 por ano)",
+          "min": 29410,
+          "max": 38000,
+          "currency": "CAD",
+          "per": "um",
+          "source_ids": [
+            "s17"
+          ]
+        },
+        {
+          "item": "Plano de saúde estudantil (2 anos; NSCC CAD 1.024/ano)",
+          "min": 2048,
+          "max": 2400,
+          "currency": "CAD",
+          "per": "um",
+          "source_ids": [
+            "s17"
+          ]
+        },
+        {
+          "item": "Seguro saúde privado do cônjuge visitante (2 anos, estimativa)",
+          "min": 1500,
+          "max": 3500,
+          "currency": "CAD",
+          "per": "um",
+          "source_ids": []
+        },
+        {
+          "item": "Taxa de inscrição no college",
+          "amount": 100,
+          "currency": "CAD",
+          "per": "um",
+          "source_ids": [
+            "s17"
+          ]
+        },
+        {
+          "item": "Study permit",
+          "amount": 150,
+          "currency": "CAD",
+          "per": "um",
+          "source_ids": [
+            "s12"
+          ]
+        },
+        {
+          "item": "Visto de visitante do cônjuge",
+          "amount": 100,
+          "currency": "CAD",
+          "per": "um",
+          "source_ids": [
+            "s12"
+          ]
+        },
+        {
+          "item": "Biometria (família)",
+          "amount": 170,
+          "currency": "CAD",
+          "per": "familia",
+          "source_ids": [
+            "s12"
+          ]
+        },
+        {
+          "item": "PGWP (work permit 155 + open 100)",
+          "amount": 255,
+          "currency": "CAD",
+          "per": "um",
+          "source_ids": [
+            "s12"
+          ]
+        },
+        {
+          "item": "Taxas de PR (processamento + RPRF) quando chegar a hora",
+          "amount": 1590,
+          "currency": "CAD",
+          "per": "pessoa",
+          "source_ids": [
+            "s12"
+          ]
+        }
+      ],
+      "path_to_pr": "Trabalhar 1 ano em TEER 0-3 com PGWP → Express Entry CEC (corte 507-523 em 2026) ou, mais provável, PNP da província (ex.: Nova Scotia Graduate, Skilled Worker in Manitoba com prioridade a formados locais). Saskatchewan limita varejo a 5% das nomeações.",
+      "years_to_citizenship": 7,
+      "source_ids": [
+        "s2",
+        "s8",
+        "s9",
+        "s10",
+        "s11",
+        "s17",
+        "s18",
+        "s19",
+        "s43",
+        "s56"
+      ],
+      "proof_of_funds": {
+        "amount": 23448,
+        "currency": "CAD",
+        "per": "titular",
+        "notes": "Custo de vida do 1º ano para 2 pessoas (estudante + cônjuge) em pedidos a partir de 01/09/2026 (antes: 28.502; 1 pessoa 23.448, antes 22.895). É ALÉM da mensalidade do 1º ano e das passagens, que também precisam ser comprovadas. Valor atualizado todo ano. Generalização: cada pessoa a mais ≈ CAD 5.744 (diferença 1→2 da tabela).",
+        "source_ids": [
+          "s10"
+        ],
+        "extra_per_person": 5744
+      }
+    },
+    {
+      "id": "mestrado-sowp",
+      "name": "Mestrado de 16+ meses com open work permit para o cônjuge ou parceiro(a)",
+      "type": "study",
+      "fit": "baixa",
+      "fit_why": "É a única rota de estudo em que o cônjuge trabalha em tempo integral e o mestrado é isento de PAL desde 2026; dá PGWP de 3 anos sem exigência de área. Mas exige IELTS ~6.5, mensalidade de CAD 20-45 mil/ano e um diploma aceito para pós — tecnólogo EAD de ~2-3 anos pode não ser aceito para mestrado (dúvida a confirmar com cada universidade/WES).",
+      "requirements": [
+        "Admissão em mestrado >=16 meses em universidade pública (isento de PAL)",
+        "IELTS Academic ~6.5 (varia)",
+        "Comprovação: mensalidade do 1º ano + CAD 29.192 (2 pessoas)",
+        "PGWP depois: CLB 7 nas 4 habilidades"
+      ],
+      "spouse": {
+        "can_join": true,
+        "can_work": true,
+        "notes": "Open work permit do cônjuge permitido para mestrado de 16 meses ou mais (não vale no último semestre, segundo fontes secundárias de 2026)."
+      },
+      "work_rights": "Estudante meio período; cônjuge integral (qualquer empregador); PGWP 3 anos após o mestrado.",
+      "duration": "16-24 meses + PGWP 3 anos",
+      "processing_time": "Semanas a ~3 meses",
+      "costs": [
+        {
+          "item": "Mensalidade de mestrado internacional (16-24 meses, estimativa)",
+          "min": 30000,
+          "max": 75000,
+          "currency": "CAD",
+          "per": "um",
+          "source_ids": []
+        },
+        {
+          "item": "Study permit",
+          "amount": 150,
+          "currency": "CAD",
+          "per": "um",
+          "source_ids": [
+            "s12"
+          ]
+        },
+        {
+          "item": "Open work permit do cônjuge (155 + 100)",
+          "amount": 255,
+          "currency": "CAD",
+          "per": "um",
+          "source_ids": [
+            "s12"
+          ]
+        },
+        {
+          "item": "Biometria (família)",
+          "amount": 170,
+          "currency": "CAD",
+          "per": "familia",
+          "source_ids": [
+            "s12"
+          ]
+        },
+        {
+          "item": "Taxas de PR quando chegar a hora",
+          "amount": 1590,
+          "currency": "CAD",
+          "per": "pessoa",
+          "source_ids": [
+            "s12"
+          ]
+        }
+      ],
+      "path_to_pr": "PGWP + 1 ano em TEER 0-3 → CEC/PNP. Mestrado canadense vale 126 pontos de educação + 15-30 de estudo no Canadá.",
+      "years_to_citizenship": 6,
+      "source_ids": [
+        "s43",
+        "s5",
+        "s8",
+        "s10",
+        "s11"
+      ],
+      "proof_of_funds": {
+        "amount": 23448,
+        "currency": "CAD",
+        "per": "titular",
+        "notes": "Mesma tabela do study permit (2 pessoas, pedidos a partir de 01/09/2026), além da mensalidade do 1º ano e das passagens. Generalização: cada pessoa a mais ≈ CAD 5.744 (diferença 1→2 da tabela).",
+        "source_ids": [
+          "s10"
+        ],
+        "extra_per_person": 5744
+      }
+    },
+    {
+      "id": "express-entry-fsw",
+      "name": "Express Entry direto do Brasil (Federal Skilled Worker)",
+      "type": "work",
+      "fit": "baixa",
+      "fit_why": "Hoje inviável para quem tem inglês básico: FSW exige CLB 7 nas 4 habilidades e 67/100 no grid de seleção (inglês A2 fica em ~CLB 4-5). CRS de exemplo, recalculado com a tabela oficial (idade 20-29 = 100; tecnólogo avaliado como 2 anos = 91 ou 3 anos = 112; CLB 4-5 = 24; cônjuge com ensino médio = 2; sem transferibilidade abaixo de CLB 7): ~217-238. Com CLB 9, tecnólogo como 3 anos e 3+ anos de experiência: ~405-410, ainda abaixo dos cortes de 2026 (CEC 507-523; STEM 547) e não houve nenhuma rodada geral/FSW em 2026. Com CLB 7 o grid do FSW fica em ~65 (<67) — precisa de CLB 8+ ou de francês NCLC 5 como 2ª língua (+4). Só funciona combinado com francês forte ou nomeação provincial (+600).",
+      "requirements": [
+        "CLB 7 em inglês (ou NCLC 7) nas 4 habilidades — mínimo do FSW",
+        "1 ano contínuo de experiência qualificada (TEER 0-3) nos últimos 10 anos",
+        "Avaliação do diploma (ECA, ex.: WES)",
+        "Prova de fundos de assentamento: CAD 19.001 para 2 pessoas (tabela de 07/07/2025, ainda vigente em dez/2026; dispensada com oferta válida e autorização de trabalho)",
+        "Exame médico e antecedentes criminais",
+        "Grid de seleção FSW: mínimo 67/100 (com CLB 7 um candidato jovem com tecnólogo faria ~65; CLB 8+ ou francês NCLC 5 como 2ª língua resolve)"
+      ],
+      "spouse": {
+        "can_join": true,
+        "can_work": true,
+        "notes": "Entram juntos já como residentes permanentes; o inglês do cônjuge soma até 20 pontos (CLB 9) e a escolaridade até 10."
+      },
+      "work_rights": "Residência permanente: trabalho e estudo livres (paga taxa doméstica na faculdade).",
+      "duration": "Permanente",
+      "processing_time": "Perfil no pool até 12 meses; após convite, ~6 meses de processamento",
+      "costs": [
+        {
+          "item": "Avaliação de diploma (ECA/WES) + envio",
+          "min": 250,
+          "max": 400,
+          "currency": "CAD",
+          "per": "um",
+          "source_ids": []
+        },
+        {
+          "item": "Taxas de PR (990 + RPRF 600)",
+          "amount": 1590,
+          "currency": "CAD",
+          "per": "pessoa",
+          "source_ids": [
+            "s12"
+          ]
+        },
+        {
+          "item": "Biometria (família)",
+          "amount": 170,
+          "currency": "CAD",
+          "per": "familia",
+          "source_ids": [
+            "s12"
+          ]
+        }
+      ],
+      "path_to_pr": "É a própria residência permanente. Cidadania 3 anos depois.",
+      "years_to_citizenship": 4,
+      "source_ids": [
+        "s4",
+        "s5",
+        "s7",
+        "s12",
+        "s41",
+        "s55"
+      ],
+      "proof_of_funds": {
+        "amount": 15263,
+        "currency": "CAD",
+        "per": "titular",
+        "notes": "Fundos de assentamento FSW para família de 2 (tabela \"Updated July 7, 2025\", ainda a vigente em dez/2026; costuma ser atualizada no meio do ano). Dispensada no CEC e para quem tem oferta válida e autorização de trabalho. Generalização: 1 pessoa CAD 15.263; cada pessoa a mais ≈ CAD 3.738 (aproximação pela diferença 1→2 da tabela; confira a tabela oficial para famílias maiores).",
+        "source_ids": [
+          "s41"
+        ],
+        "extra_per_person": 3738
+      }
+    },
+    {
+      "id": "francofonia",
+      "name": "Rota francófona: Express Entry categoria francês e/ou Mobilité francophone",
+      "type": "work",
+      "fit": "media",
+      "fit_why": "A rota mais realista no prazo 2029-2031, mas exige mais francês do que parecia: as rodadas de francês (NCLC 7 nas 4 habilidades) tiveram corte de 382-435 em 2026 (401 em 25/11/2026; 4.000-8.500 convites por rodada) e o governo quer 9,5%→12% de PR francófonos fora do Quebec até 2029. Recalculando pela tabela oficial do CRS: francês NCLC 7 como 1ª língua + inglês CLB 5 = ~337-370 (abaixo do corte); inglês CLB 7 + francês NCLC 7 = ~378 (no limite); francês NCLC 8-9 ou inglês CLB 9 + francês NCLC 7 = ~400-470 (competitivo). Exige 3-4 anos de francês intensivo (as 4-7 h/semana atuais são pouco). A Mobilité francophone (NCLC 5 só oral) dá work permit sem LMIA, mas precisa de oferta de emprego fora do Quebec; o Francophone Community Immigration Pilot dá PR com oferta de empregador designado em comunidade francófona.",
+      "requirements": [
+        "Express Entry categoria francês: NCLC 7 nas 4 habilidades (TEF/TCF Canada) e ser elegível a um programa (FSW pede CLB/NCLC 7 na 1ª língua)",
+        "Mobilité francophone (C16): oferta de emprego fora do Quebec em qualquer TEER exceto agricultura primária TEER 4/5, NCLC 5 em fala e compreensão oral; o empregador paga CAD 230 de compliance",
+        "Bônus CRS: +50 com NCLC 7 nas 4 habilidades em francês e CLB 5+ em inglês (+25 se inglês CLB 4 ou menos). Meta realista: NCLC 8-9, ou CLB 9 + NCLC 7"
+      ],
+      "spouse": {
+        "can_join": true,
+        "can_work": true,
+        "notes": "Se vier pela Express Entry, titular e cônjuge chegam como PR. Pela Mobilité francophone, o cônjuge só tem open work permit se o emprego for TEER 0/1 ou TEER 2/3 selecionado (regra de 21/01/2025)."
+      },
+      "work_rights": "PR: livre. C16: só para o empregador da oferta.",
+      "duration": "Permanente (EE) ou 1-3 anos renováveis (C16)",
+      "processing_time": "~6 meses após convite (EE); semanas a meses (C16)",
+      "costs": [
+        {
+          "item": "Teste TEF Canada ou TCF Canada (estimativa)",
+          "min": 250,
+          "max": 450,
+          "currency": "CAD",
+          "per": "um",
+          "source_ids": []
+        },
+        {
+          "item": "Curso de francês no Brasil por 3-4 anos (Aliança Francesa/online, estimativa)",
+          "min": 6000,
+          "max": 20000,
+          "currency": "BRL",
+          "per": "um",
+          "source_ids": []
+        },
+        {
+          "item": "Work permit C16 (se for por oferta de emprego)",
+          "min": 0,
+          "max": 155,
+          "currency": "CAD",
+          "per": "um",
+          "source_ids": [
+            "s12"
+          ]
+        },
+        {
+          "item": "Taxas de PR (990 + RPRF 600)",
+          "amount": 1590,
+          "currency": "CAD",
+          "per": "pessoa",
+          "source_ids": [
+            "s12"
+          ]
+        },
+        {
+          "item": "Biometria (família)",
+          "amount": 170,
+          "currency": "CAD",
+          "per": "familia",
+          "source_ids": [
+            "s12"
+          ]
+        }
+      ],
+      "path_to_pr": "Direto via Express Entry (rodada francófona) ou: C16 → 1 ano de experiência canadense TEER 0-3 → CEC/categoria francês/PNP francófono (ex.: Manitoba, New Brunswick).",
+      "years_to_citizenship": 4,
+      "source_ids": [
+        "s1",
+        "s4",
+        "s5",
+        "s39",
+        "s46",
+        "s47"
+      ],
+      "proof_of_funds": {
+        "amount": 15263,
+        "currency": "CAD",
+        "per": "titular",
+        "notes": "Se o convite vier pelo FSW (caso típico de quem está no Brasil): CAD 19.001 para 2 pessoas. Pela Mobilité francophone (work permit) não há tabela fixa; pelo CEC é dispensada. Generalização: 1 pessoa CAD 15.263; cada pessoa a mais ≈ CAD 3.738 (aproximação).",
+        "source_ids": [
+          "s41"
+        ],
+        "extra_per_person": 3738
+      }
+    },
+    {
+      "id": "oferta-emprego",
+      "name": "Oferta de emprego (LMIA, Atlantic Immigration Program, programa rural, Francophone Community pilot, PNP com employer)",
+      "type": "work",
+      "fit": "baixa",
+      "fit_why": "Exige um empregador canadense disposto a contratar do exterior. Para vagas de entrada (varejo, serviços) a LMIA está restrita e as províncias limitaram nomeações desses setores (ex.: Saskatchewan: varejo 5%). Rotas regionais aceitam idioma menor (CLB 4-6 conforme TEER), o que ajuda quem tem inglês básico, mas é o terreno preferido dos golpes de 'job offer'.",
+      "requirements": [
+        "Oferta de emprego genuína (empregador designado no AIP/pilotos)",
+        "Idioma: no Rural Community Immigration Pilot, CLB 6 (TEER 0/1), CLB 5 (TEER 2/3), CLB 4 (TEER 4/5). O piloto fecha em 01/01/2027 e é substituído pelo Rural Community Immigration Program (permanente), cujas regras devem ser conferidas na época",
+        "Experiência e escolaridade conforme o programa"
+      ],
+      "spouse": {
+        "can_join": true,
+        "can_work": true,
+        "notes": "Open work permit do cônjuge depende do TEER do emprego (0/1 ou 2/3 selecionados) e de >=16 meses de permissão restante."
+      },
+      "work_rights": "Fechado no empregador até o PR.",
+      "duration": "1-3 anos até o PR",
+      "processing_time": "Meses (LMIA + work permit) e 6-12 meses para o PR",
+      "costs": [
+        {
+          "item": "Work permit",
+          "amount": 155,
+          "currency": "CAD",
+          "per": "um",
+          "source_ids": [
+            "s12"
+          ]
+        },
+        {
+          "item": "Open work permit do cônjuge (se elegível)",
+          "min": 0,
+          "max": 255,
+          "currency": "CAD",
+          "per": "um",
+          "source_ids": [
+            "s12",
+            "s23"
+          ]
+        },
+        {
+          "item": "Biometria (família)",
+          "amount": 170,
+          "currency": "CAD",
+          "per": "familia",
+          "source_ids": [
+            "s12"
+          ]
+        },
+        {
+          "item": "Taxas de PR",
+          "amount": 1590,
+          "currency": "CAD",
+          "per": "pessoa",
+          "source_ids": [
+            "s12"
+          ]
+        }
+      ],
+      "path_to_pr": "AIP/pilotos levam direto ao PR; LMIA → 1 ano de experiência → CEC/PNP. Atenção: o empregador NÃO pode cobrar pela LMIA.",
+      "years_to_citizenship": 5,
+      "source_ids": [
+        "s1",
+        "s6",
+        "s18",
+        "s23",
+        "s24",
+        "s47",
+        "s54"
+      ],
+      "proof_of_funds": {
+        "amount": 4750,
+        "currency": "CAD",
+        "per": "titular",
+        "notes": "Atlantic Immigration Program: CAD 4.750 para 2 pessoas (tabela de 29/07/2025); dispensada para quem já trabalha no Canadá com work permit. No Express Entry com oferta válida e autorização de trabalho também é dispensada. Programas rurais/PNP têm tabelas próprias. Generalização: o simulador usa o valor de 2 pessoas como piso para qualquer tamanho de família (aproximação; confira a tabela do AIP).",
+        "source_ids": [
+          "s54",
+          "s41"
+        ]
+      }
+    },
+    {
+      "id": "quebec-pstq",
+      "name": "Quebec (PSTQ / Arrima, francês obrigatório)",
+      "type": "work",
+      "fit": "baixa",
+      "fit_why": "O PEQ fechou em 19/11/2025; a reabertura de 02/07/2026 a 02/07/2028 só vale para quem já tinha diploma ou 2 anos de trabalho no Quebec em 19/11/2025 e a recepção de pedidos está fechada desde 31/10/2026. O PSTQ (Arrima) virou a única via permanente: é por convite e os convites de 2026 exigiram francês nível 7+ oral e 5+ escrito (escala quebequense) e cônjuge com nível 4+ oral, além de profissão/experiência em demanda. Sem francês avançado não há chance.",
+      "requirements": [
+        "Declaração de interesse no Arrima",
+        "Francês do candidato principal: nos convites de 2026, nível 7+ nas competências orais e 5+ nas escritas (escala quebequense); cônjuge nível 4+ oral",
+        "CSQ do Quebec e depois PR federal"
+      ],
+      "spouse": {
+        "can_join": true,
+        "can_work": true,
+        "notes": "Entram juntos como residentes permanentes após o CSQ."
+      },
+      "work_rights": "PR: livre.",
+      "duration": "Permanente",
+      "processing_time": "Longo: convite incerto + CSQ + PR federal (frequentemente 2+ anos)",
+      "costs": [
+        {
+          "item": "Taxas de PR federais",
+          "amount": 1590,
+          "currency": "CAD",
+          "per": "pessoa",
+          "source_ids": [
+            "s12"
+          ]
+        },
+        {
+          "item": "Taxa do CSQ do Quebec (estimativa)",
+          "min": 900,
+          "max": 1300,
+          "currency": "CAD",
+          "per": "familia",
+          "source_ids": []
+        }
+      ],
+      "path_to_pr": "CSQ → PR federal.",
+      "years_to_citizenship": 6,
+      "source_ids": [
+        "s44",
+        "s45",
+        "s20",
+        "s12"
+      ],
+      "proof_of_funds": {
+        "amount": 3957,
+        "currency": "CAD",
+        "per": "titular",
+        "notes": "Contrato de autonomia financeira do Quebec, 2026: 2 adultos CAD 5.803 (3 meses após o PR); 1 adulto 3.957.",
+        "source_ids": [
+          "s53"
+        ],
+        "extra_per_person": 1846
+      }
+    }
+  ],
+  "costs": {
+    "pre_departure": [
+      {
+        "item": "Passaporte brasileiro (se vencer antes da viagem)",
+        "min": 257.25,
+        "max": 257.25,
+        "currency": "BRL",
+        "per": "pessoa",
+        "notes": "Taxa da PF; mesma de outros países.",
+        "source_ids": []
+      },
+      {
+        "item": "Teste de inglês IELTS/CELPIP (1-2 tentativas)",
+        "min": 1300,
+        "max": 2800,
+        "currency": "BRL",
+        "per": "pessoa",
+        "notes": "Estimativa; obrigatório em todas as rotas (estudo, EE, pilotos). Validade 2 anos.",
+        "source_ids": []
+      },
+      {
+        "item": "Certidão de casamento atualizada, apostila e tradução juramentada (ou tradutor certificado)",
+        "min": 400,
+        "max": 1200,
+        "currency": "BRL",
+        "per": "familia",
+        "notes": "Estimativa; o Canadá exige tradução para inglês/francês.",
+        "source_ids": []
+      },
+      {
+        "item": "Antecedentes criminais (PF) + apostila + tradução",
+        "min": 150,
+        "max": 400,
+        "currency": "BRL",
+        "per": "pessoa",
+        "notes": "Exigido no PR e em alguns permits; estimativa.",
+        "source_ids": []
+      },
+      {
+        "item": "Exame médico com médico credenciado pelo IRCC (panel physician)",
+        "min": 800,
+        "max": 1500,
+        "currency": "BRL",
+        "per": "pessoa",
+        "routes": [
+          "express-entry-fsw",
+          "francofonia",
+          "oferta-emprego",
+          "quebec-pstq"
+        ],
+        "notes": "Estimativa; obrigatório no PR.",
+        "source_ids": []
+      },
+      {
+        "item": "Passagem só ida São Paulo–Toronto/Montreal + conexão",
+        "min": 3000,
+        "max": 6500,
+        "currency": "BRL",
+        "per": "pessoa",
+        "notes": "Estimativa de mercado; Air Canada voa direto GRU–YYZ.",
+        "source_ids": []
+      },
+      {
+        "item": "Gatos: consulta, vacina antirrábica e certificado veterinário em inglês (endosso MAPA/VIGIAGRO recomendável)",
+        "min": 300,
+        "max": 900,
+        "currency": "BRL",
+        "per": "gato",
+        "notes": "Canadá exige só certificado de vacina antirrábica válida para gatos >=3 meses; sem sorologia, sem quarentena. Microchip recomendado (exigido por várias cias).",
+        "source_ids": [
+          "s30"
+        ]
+      },
+      {
+        "item": "Gatos: caixa de transporte (bolsa macia p/ cabine ou caixa rígida IATA)",
+        "min": 250,
+        "max": 700,
+        "currency": "BRL",
+        "per": "gato",
+        "notes": "CAD 100 por trecho internacional (+ impostos); só bolsa flexível desde 01/06/2025. Gato de 5-6 kg cabe; o de 8 kg provavelmente passa de 10 kg com a bolsa.",
+        "source_ids": [
+          "s31",
+          "s49"
+        ]
+      },
+      {
+        "item": "Gatos: transporte na cabine (Air Canada, até 10 kg com a bolsa)",
+        "min": 100,
+        "max": 120,
+        "currency": "CAD",
+        "per": "gato",
+        "alt": "transporte-gato",
+        "notes": "CAD 100 por trecho internacional (+ impostos); só bolsa flexível desde 01/06/2025. Gato de 5-6 kg cabe; o de 8 kg provavelmente passa de 10 kg com a bolsa.",
+        "source_ids": [
+          "s31",
+          "s49"
+        ]
+      },
+      {
+        "item": "Gatos: transporte no porão como bagagem despachada (Air Canada)",
+        "min": 270,
+        "max": 324,
+        "currency": "CAD",
+        "per": "gato",
+        "alt": "transporte-gato",
+        "notes": "CAD 270-324 por trecho internacional com impostos (caixa rígida IATA). Se a cia exigir carga (cargo) o custo sobe muito (R$ 5-10 mil com agente).",
+        "source_ids": [
+          "s31"
+        ]
+      }
+    ],
+    "arrival": [
+      {
+        "item": "Caução (normalmente meio a 1 mês) + 1º aluguel de 1 quarto",
+        "min": 2600,
+        "max": 3800,
+        "currency": "CAD",
+        "per": "familia",
+        "notes": "Winnipeg 1 quarto ~1.320; Halifax ~1.880 (anunciado Q2 2026).",
+        "source_ids": [
+          "s25",
+          "s27"
+        ]
+      },
+      {
+        "item": "Móveis básicos e itens de casa (usados/IKEA)",
+        "min": 1500,
+        "max": 4000,
+        "currency": "CAD",
+        "per": "familia",
+        "notes": "Estimativa; muitos aluguéis vêm sem mobília.",
+        "source_ids": []
+      },
+      {
+        "item": "Roupas de inverno (casaco, botas, luvas)",
+        "min": 300,
+        "max": 700,
+        "currency": "CAD",
+        "per": "pessoa",
+        "notes": "Estimativa; indispensável.",
+        "source_ids": []
+      },
+      {
+        "item": "Chip de celular (1º mês) e internet",
+        "min": 100,
+        "max": 200,
+        "currency": "CAD",
+        "per": "familia",
+        "notes": "Estimativa.",
+        "source_ids": []
+      },
+      {
+        "item": "Custo de vida dos 3 primeiros meses sem salário (sem aluguel)",
+        "min": 6000,
+        "max": 7500,
+        "currency": "CAD",
+        "per": "familia",
+        "reserve": true,
+        "notes": "~CAD 2.000-2.500/mês para 2 pessoas (comida, transporte, telefone, seguro).",
+        "source_ids": []
+      },
+      {
+        "item": "Aluguel dos meses 2 e 3",
+        "min": 2640,
+        "max": 3760,
+        "currency": "CAD",
+        "per": "familia",
+        "reserve": true,
+        "notes": "2 × aluguel de 1 quarto.",
+        "source_ids": [
+          "s27"
+        ]
+      }
+    ],
+    "proof_of_funds": {
+      "amount": 23448,
+      "currency": "CAD",
+      "per": "titular",
+      "notes": "Valor geral = rota de estudo (CAD 29.192 para 2 pessoas, pedidos a partir de 01/09/2026; antes 28.502), além da mensalidade do 1º ano e das passagens. Cada rota agora tem o próprio proof_of_funds: FSW/francófona CAD 19.001 (tabela de 07/07/2025, ainda vigente), AIP 4.750, Quebec 5.803. Generalização: 1 pessoa CAD 23.448; cada pessoa a mais ≈ CAD 5.744 (diferença 1→2 da tabela).",
+      "source_ids": [
+        "s10",
+        "s41"
+      ],
+      "extra_per_person": 5744
+    },
+    "emergency_months": 3
+  },
+  "cities": [
+    {
+      "name": "Halifax (Nova Scotia)",
+      "why": "Cidade média no litoral atlântico, segura (CSI 68,6), college público NSCC, salário mínimo CAD 17,00 e programa de nominee com via para formados locais. Aluguel subiu e é o 4º mais caro do país.",
+      "climate": "Oceânico frio: inverno ~−5 °C, muita neve e chuva; verão ~20-25 °C.",
+      "rent_1br": 1880,
+      "rent_2br": 2400,
+      "living_couple_ex_rent": 2300,
+      "currency": "CAD",
+      "ratings": {
+        "custo": 5,
+        "qualidade_vida": 8,
+        "trabalho": 6,
+        "clima": 4,
+        "seguranca": 8
+      },
+      "source_ids": [
+        "s13",
+        "s25",
+        "s27",
+        "s28"
+      ]
+    },
+    {
+      "name": "Winnipeg (Manitoba)",
+      "why": "Aluguel mais barato entre as capitais grandes, PNP de Manitoba prioriza formados locais e tem histórico francófono (Saint-Boniface). Mas tem o índice de crime mais alto entre as grandes cidades e inverno extremo.",
+      "climate": "Continental extremo: −20 a −30 °C no inverno; verão quente.",
+      "rent_1br": 1320,
+      "rent_2br": 1660,
+      "living_couple_ex_rent": 2100,
+      "currency": "CAD",
+      "ratings": {
+        "custo": 8,
+        "qualidade_vida": 6,
+        "trabalho": 6,
+        "clima": 1,
+        "seguranca": 5
+      },
+      "source_ids": [
+        "s13",
+        "s25",
+        "s27",
+        "s28"
+      ]
+    },
+    {
+      "name": "Calgary (Alberta)",
+      "why": "Maior salário médio, sem imposto provincial sobre vendas, muitos empregos e comunidade brasileira grande; homicídios baixos (0,82/100 mil). Salário mínimo de Alberta é o mais baixo (CAD 15).",
+      "climate": "Seco e frio com chinooks; −10 a −20 °C em ondas de frio; verão ameno.",
+      "rent_1br": 1605,
+      "rent_2br": 1948,
+      "living_couple_ex_rent": 2300,
+      "currency": "CAD",
+      "ratings": {
+        "custo": 6,
+        "qualidade_vida": 8,
+        "trabalho": 8,
+        "clima": 3,
+        "seguranca": 8
+      },
+      "source_ids": [
+        "s13",
+        "s26",
+        "s28",
+        "s29"
+      ]
+    },
+    {
+      "name": "Moncton (New Brunswick)",
+      "why": "Cidade bilíngue (inglês/francês) — boa para a rota francófona e Mobilité francophone; aluguel baixo. Crime acima da média (CSI 105,6).",
+      "climate": "Frio úmido: −10 °C no inverno, muita neve.",
+      "rent_1br": 1200,
+      "rent_2br": 1460,
+      "living_couple_ex_rent": 2000,
+      "currency": "CAD",
+      "ratings": {
+        "custo": 8,
+        "qualidade_vida": 7,
+        "trabalho": 5,
+        "clima": 3,
+        "seguranca": 6
+      },
+      "source_ids": [
+        "s25",
+        "s28"
+      ]
+    }
+  ],
+  "jobs": {
+    "summary": "Mercado grande, mas o desemprego de jovens e recém-chegados subiu em 2024-2026 e a primeira vaga costuma ser em varejo, restaurante, armazém ou atendimento (CAD 15-18/h). E-commerce/marketing digital (NOC 11202) paga mediana de CAD 29-38/h, mas exige inglês fluente e de preferência experiência/estudo canadense. Corretagem de imóveis exige licença provincial (curso + prova, em inglês ou francês) e renda por comissão.",
+    "unemployment": {
+      "value": 6.7,
+      "date": "2026-10",
+      "source_ids": [
+        "s48"
+      ]
+    },
+    "minimum_wage": {
+      "amount": 17.0,
+      "period": "hora",
+      "currency": "CAD",
+      "source_ids": [
+        "s13"
+      ]
+    },
+    "roles": [
+      {
+        "role": "Vendedor(a) de loja / atendimento no varejo (40 h)",
+        "level": "entrada",
+        "gross_month_min": 2600,
+        "gross_month_max": 3200,
+        "net_month": 2260,
+        "currency": "CAD",
+        "notes": "Halifax/Winnipeg mediana CAD 17/h, Calgary 17,45; 37,5-40 h × 52 / 12. Líquido estimado para CAD 33.150/ano na NS. Recalculado: NS ≈ 2.270, MB ≈ 2.280, AB ≈ 2.370 (CAD 33.150/ano).",
+        "source_ids": [
+          "s15",
+          "s36",
+          "s50",
+          "s51"
+        ]
+      },
+      {
+        "role": "Trabalho de estudante 24 h/semana (varejo/serviços)",
+        "level": "entrada",
+        "gross_month_min": 1700,
+        "gross_month_max": 1900,
+        "net_month": 1600,
+        "currency": "CAD",
+        "notes": "24 h × CAD 17 × 52/12 ≈ 1.770 bruto. Líquido recalculado (2026: CPP 5,95%, EI 1,63%, federal 14% com valor básico 16.452 + 1.501, provincial): NS ≈ 1.570, MB ≈ 1.590, AB ≈ 1.630. Paga pouco imposto, mas não zero.",
+        "source_ids": [
+          "s15",
+          "s36",
+          "s50",
+          "s51"
+        ]
+      },
+      {
+        "role": "Analista/coordenador de e-commerce ou marketing digital — júnior",
+        "level": "perfil",
+        "gross_month_min": 3300,
+        "gross_month_max": 4300,
+        "net_month": 2800,
+        "currency": "CAD",
+        "notes": "Faixa baixa do NOC 11202: Halifax 18,00/h, Calgary 24,00/h; júnior realista ~CAD 22-26/h. Líquido para CAD 42.900/ano na NS ≈ 2.790. Recalculado: NS ≈ 2.800, MB ≈ 2.850, AB ≈ 2.950.",
+        "source_ids": [
+          "s14",
+          "s36",
+          "s50",
+          "s51"
+        ]
+      },
+      {
+        "role": "Especialista de e-commerce/marketing digital (mediana)",
+        "level": "perfil",
+        "gross_month_min": 5250,
+        "gross_month_max": 6500,
+        "net_month": 3940,
+        "currency": "CAD",
+        "notes": "Mediana Halifax 31,00/h, Winnipeg 30,33, Calgary 37,50. Líquido para CAD 64.480/ano: NS ≈ 3.940, MB ≈ 4.040, AB ≈ 4.215 (recalculado com tabelas 2026).",
+        "source_ids": [
+          "s14",
+          "s36",
+          "s50",
+          "s51"
+        ]
+      },
+      {
+        "role": "Corretora de imóveis licenciada (comissão)",
+        "level": "perfil",
+        "gross_month_min": 2900,
+        "gross_month_max": 5700,
+        "net_month": 3000,
+        "currency": "CAD",
+        "notes": "Mediana anual (Censo 2021): Halifax 51.200, Winnipeg 68.500, Calgary 44.800; faixa baixa ~33-36 mil. Primeiro ano costuma ser bem abaixo da mediana. Corretor é autônomo: paga CPP dobrado (11,9%) e não tem EI automático; líquido ~CAD 3.000 para ~CAD 51 mil/ano.",
+        "source_ids": [
+          "s16"
+        ]
+      }
+    ],
+    "tax_notes": "Imposto federal 2026: 14% até CAD 58.523 e 20,5% até 117.045 (valor básico 16.452 + Canada Employment Amount 1.501), mais provincial (NS 8,79% até 30.995 e 14,95% até 61.991; MB 10,8% até 47.564; AB 8% até 61.200), CPP 5,95% (entre 3.500 e 74.600) e EI 1,63% (até 68.900). Cada cônjuge declara separadamente. Sales tax: HST 14-15% no Atlântico, GST 5% + PST 7% em MB, só GST 5% em Alberta.",
+    "shortage_lists": "Federal: categorias do Express Entry (saúde, STEM, trades, transporte, educação, francês). Províncias: Saskatchewan prioriza saúde, agro, trades, mineração, manufatura, energia e tecnologia e limita varejo/hospedagem; Nova Scotia prioriza saúde, assistência social e construção."
+  },
+  "purchasing_power": {
+    "car_new": {
+      "model": "Toyota Corolla L 2027 (preço estimado com frete/PDI/taxas, sem impostos)",
+      "price": 29008,
+      "currency": "CAD",
+      "source_ids": [
+        "s34"
+      ]
+    },
+    "car_used": {
+      "model": "Toyota Corolla LE 2021 certificado, ~140 mil km (estimativa de mercado; preço não consta na fonte)",
+      "price": 14990,
+      "currency": "CAD",
+      "source_ids": [
+        "s34"
+      ]
+    },
+    "home": {
+      "desc": "Condomínio (apartamento) — preço médio na região de Winnipeg, out/2026",
+      "city": "Winnipeg",
+      "price": 303348,
+      "currency": "CAD",
+      "source_ids": [
+        "s35"
+      ]
+    },
+    "mortgage": {
+      "down_payment_pct": 5,
+      "rate_pct": 4.5,
+      "max_years": 25,
+      "foreigners": "Precisa ser residente permanente/cidadão para comprar imóvel usado (lei de proibição a não canadenses vale até 01/01/2027 e o Orçamento 2026 propõe estender até 2029 para usados). Entrada mínima 5% até CAD 500 mil com seguro hipotecário obrigatório abaixo de 20%; amortização padrão 25 anos (30 anos para primeiro imóvel com entrada <20% desde dez/2024). Juros de ~4-5% são estimativa.",
+      "source_ids": [
+        "s32",
+        "s33"
+      ]
+    },
+    "travel": [
+      {
+        "desc": "Winnipeg ou Halifax → Cancún, voo ida e volta + 3 noites em hotel médio (estimativa)",
+        "cost": 1400,
+        "currency": "CAD",
+        "source_ids": []
+      },
+      {
+        "desc": "Halifax → Montreal ou Quebec, voo + 3 noites (estimativa)",
+        "cost": 900,
+        "currency": "CAD",
+        "source_ids": []
+      },
+      {
+        "desc": "Calgary → Banff de carro, 3 noites em hotel + passe de parque (estimativa)",
+        "cost": 800,
+        "currency": "CAD",
+        "source_ids": []
+      },
+      {
+        "desc": "Toronto → Nova York, voo + 3 noites (estimativa)",
+        "cost": 1300,
+        "currency": "CAD",
+        "source_ids": []
+      }
+    ]
+  },
+  "safety": {
+    "summary": "O Canadá é muito mais seguro que o Brasil: taxa nacional de homicídios ~1,6 por 100 mil em 2025 (Brasil ~20). Os problemas mais comuns são furto de carro, roubo em lojas, invasão de casas e áreas centrais com dependência química e moradores de rua. Entre as cidades sugeridas, Calgary e Halifax têm índice de gravidade menor que a média; Winnipeg e Moncton, maior.",
+    "indicators": [
+      {
+        "name": "Índice de gravidade do crime (CSI) Canadá",
+        "value": "75,0 (−5% vs 2024)",
+        "date": "2025",
+        "source_ids": [
+          "s28"
+        ]
+      },
+      {
+        "name": "CSI Halifax / Calgary / Winnipeg / Moncton",
+        "value": "68,6 / 61,7 / 113,4 / 105,6",
+        "date": "2025",
+        "source_ids": [
+          "s28"
+        ]
+      },
+      {
+        "name": "Homicídios por 100 mil hab. (Canadá)",
+        "value": "1,61",
+        "date": "2025",
+        "source_ids": [
+          "s29"
+        ]
+      },
+      {
+        "name": "Homicídios por 100 mil: Calgary / Halifax / Winnipeg",
+        "value": "0,82 / 2,02 / 2,48",
+        "date": "2025",
+        "source_ids": [
+          "s29"
+        ]
+      }
+    ]
+  },
+  "culture": [
+    {
+      "title": "Trabalho",
+      "text": "Pontualidade, e-mails diretos e currículo no formato canadense (1-2 páginas, sem foto, idade ou estado civil). 'Canadian experience' pesa muito: voluntariado e trabalhos de entrada ajudam a abrir portas. Networking (LinkedIn, eventos de associações) é o caminho de boa parte das vagas."
+    },
+    {
+      "title": "Convívio",
+      "text": "Educação e cordialidade são regra ('sorry', fila, respeito ao espaço). Pontualidade social é menor que no trabalho, mas visitas sem aviso não são comuns. Gorjeta de 15-20% em restaurantes é esperada."
+    },
+    {
+      "title": "Burocracia",
+      "text": "Quase tudo é online. Primeiros passos: SIN (número de seguro social) no Service Canada, conta bancária, cartão de saúde provincial, CNH provincial. Guarde todos os comprovantes — servem para o PR e a cidadania (contagem de dias)."
+    },
+    {
+      "title": "Inverno",
+      "text": "O inverno muda a rotina: pneus de inverno (obrigatórios no Quebec), casaco/botas adequados, vida social em ambientes fechados. Falta de sol afeta o humor; vitamina D e atividade física ajudam."
+    },
+    {
+      "title": "Comunidade brasileira",
+      "text": "Grande em Toronto, Montreal, Vancouver e Calgary; menor em Halifax e Winnipeg. Grupos de Facebook/WhatsApp ajudam, mas são também onde aparecem golpes de 'vaga com LMIA' e consultores não licenciados."
+    },
+    {
+      "title": "Idioma no dia a dia",
+      "text": "Fora do Quebec, inglês em tudo; em Moncton e partes de Winnipeg/Ottawa o francês ajuda muito. Serviços gratuitos de inglês/francês para residentes permanentes (LINC/CLIC) — temporários (estudantes/trabalhadores) em geral não têm acesso."
+    },
+    {
+      "title": "Dinheiro e crédito",
+      "text": "Histórico de crédito canadense começa do zero: use um cartão com limite baixo e pague em dia. Aluguel costuma exigir referências, comprovante de renda e às vezes checagem de crédito."
+    }
+  ],
+  "laws": [
+    {
+      "title": "Respeitar as condições do permit",
+      "text": "Estudante só pode trabalhar até 24 h/semana fora do campus no período letivo (integral nas férias programadas); trabalhar além disso ou sem permissão viola o study permit, pode cancelar o status e impedir permits e PR futuros.",
+      "source_ids": [
+        "s56",
+        "s8"
+      ]
+    },
+    {
+      "title": "SIN (Social Insurance Number)",
+      "text": "Obrigatório para trabalhar e receber salário; pedido gratuito no Service Canada. Para temporários, começa com 9 e vence com o permit.",
+      "source_ids": []
+    },
+    {
+      "title": "Imposto de renda anual",
+      "text": "Declarar todo ano até 30 de abril (cada pessoa separada). É requisito da cidadania (3 de 5 anos) e dá acesso a créditos (GST/HST credit, benefício por filho).",
+      "source_ids": [
+        "s22",
+        "s36"
+      ]
+    },
+    {
+      "title": "Saúde provincial",
+      "text": "Cada província decide quem tem cartão de saúde: estudantes internacionais muitas vezes NÃO têm (NS e MB exigem plano privado/da escola). Nunca fique sem seguro.",
+      "source_ids": [
+        "s17"
+      ]
+    },
+    {
+      "title": "Carteira de motorista",
+      "text": "A CNH brasileira vale só por um período curto (em geral 60-90 dias, varia por província); depois é preciso tirar a carteira provincial (prova teórica e prática). Seguro de carro é obrigatório e caro.",
+      "source_ids": []
+    },
+    {
+      "title": "Aluguel",
+      "text": "Cada província tem lei de inquilinato (Residential Tenancies). Caução tem limite legal (ex.: NS meio mês). Exija contrato escrito e recibos.",
+      "source_ids": []
+    },
+    {
+      "title": "Álcool e cannabis",
+      "text": "Idade mínima 18 ou 19 anos conforme a província; cannabis é legal mas dirigir sob efeito é crime grave; álcool aberto no carro ou em público é proibido.",
+      "source_ids": []
+    },
+    {
+      "title": "Residência permanente: obrigação de residência",
+      "text": "PR precisa estar 730 dias no Canadá a cada 5 anos; para a cidadania, 1.095 dias nos 5 anos antes do pedido.",
+      "source_ids": [
+        "s22"
+      ]
+    },
+    {
+      "title": "Não pagar por oferta de emprego",
+      "text": "É ilegal o empregador cobrar do trabalhador pela LMIA ou pela contratação. Pagamento por 'vaga com LMIA' = golpe ou fraude que pode gerar proibição de 5 anos por falsa declaração.",
+      "source_ids": [
+        "s52",
+        "s38"
+      ]
+    },
+    {
+      "title": "Pets",
+      "text": "Gatos precisam de certificado de vacina antirrábica para entrar; cidades exigem licença anual do animal (ex.: Calgary, Winnipeg) e alguns contratos de aluguel proíbem pets.",
+      "source_ids": [
+        "s30"
+      ]
+    },
+    {
+      "title": "Compra de imóvel",
+      "text": "Quem não é cidadão nem residente permanente não pode comprar imóvel residencial em regiões metropolitanas (lei em vigor desde 01/01/2023 até 01/01/2027; o Orçamento 2026 propõe manter a proibição para imóveis existentes até 01/01/2029 e liberar imóveis novos). Há exceções limitadas para alguns trabalhadores temporários e estudantes.",
+      "source_ids": [
+        "s33"
+      ]
+    }
+  ],
+  "health_family": {
+    "health": "Sistema público provincial (Medicare): consultas e hospital gratuitos para residentes cobertos; remédios, dentista e óculos em geral pagos ou por plano do empregador. Estudantes internacionais em NS/MB usam plano da escola (NSCC: CAD 1.024/ano). Filas longas para médico de família e especialistas.",
+    "parental_leave": "Seguro-emprego: até 15 semanas de maternidade + até 35 semanas parentais padrão por pessoa (40 compartilhadas) a 55% do salário (máx. CAD 729/semana), ou até 61 semanas estendidas por pessoa (69 compartilhadas) a 33% (máx. 437/semana). Exige horas trabalhadas seguradas (precisa estar empregado antes).",
+    "childcare_school": "Escola pública gratuita para filhos de residentes (e de muitos temporários). Creche: acordo federal-provincial busca média de CAD 10/dia, mas há falta de vagas. Canada Child Benefit mensal por filho para residentes que declaram imposto.",
+    "psychology_study": "Psicólogo licenciado no Canadá exige mestrado ou doutorado + supervisão + registro no órgão provincial. Quem quer cursar Psicologia poderia fazer bacharelado (4 anos; 42.0101 também consta na lista de áreas do PGWP, embora bacharelado não precise) — como internacional custa CAD 20-35 mil/ano; como residente permanente cai para ~CAD 7-10 mil/ano. Melhor estudar depois do PR. Para corretagem de imóveis, curso de licenciamento provincial (meses) é bem mais rápido.",
+    "source_ids": [
+      "s9",
+      "s17",
+      "s40"
+    ]
+  },
+  "pets": {
+    "summary": "Um dos destinos mais simples para gatos: o Brasil não é livre de raiva, então gatos com 3 meses ou mais precisam apenas de certificado veterinário (inglês ou francês) que identifique o animal e ateste vacina antirrábica válida. Não há sorologia, nem quarentena, nem exigência de microchip pela CFIA (as companhias aéreas e o certificado brasileiro costumam pedir). O gargalo é o voo: na Air Canada a cabine aceita gato + bolsa flexível (obrigatória desde 01/06/2025) até 10 kg, por CAD 100 o trecho internacional; o gato de 8 kg deve ir no porão (CAD 270-324 com impostos, caixa rígida IATA).",
+    "quarantine": "Nenhuma para gatos (inspeção documental na chegada).",
+    "steps": [
+      "Microchipar cada gato (recomendado) e vacinar contra raiva (>=30 dias antes é prudente; respeitar validade)",
+      "Veterinário emite atestado de saúde/vacina em inglês; endosso do CVI/MAPA quando a companhia ou o trânsito pedir",
+      "Reservar o pet no voo com antecedência (vagas por voo são limitadas) e comprar bolsa/caixa nas medidas da cia",
+      "Declarar os animais na chegada (CBSA/CFIA) com o certificado em mãos",
+      "Licenciar os gatos na prefeitura da cidade (ex.: Calgary, Winnipeg) e procurar aluguel que aceite pets"
+    ],
+    "costs": [
+      {
+        "item": "Vacina + certificado veterinário + endosso",
+        "min": 300,
+        "max": 900,
+        "currency": "BRL",
+        "source_ids": [
+          "s30"
+        ]
+      },
+      {
+        "item": "Cabine Air Canada (até 10 kg)",
+        "min": 100,
+        "max": 120,
+        "currency": "CAD",
+        "source_ids": [
+          "s31"
+        ]
+      },
+      {
+        "item": "Porão/bagagem despachada Air Canada",
+        "min": 270,
+        "max": 324,
+        "currency": "CAD",
+        "source_ids": [
+          "s31"
+        ]
+      },
+      {
+        "item": "Licença municipal anual do gato (estimativa)",
+        "min": 15,
+        "max": 40,
+        "currency": "CAD",
+        "source_ids": []
+      }
+    ],
+    "source_ids": [
+      "s30",
+      "s31",
+      "s49"
+    ]
+  },
+  "consultancies": {
+    "regulation": "Pela lei canadense (IRPA s.91), só podem cobrar por aconselhamento ou representação em imigração: consultores licenciados RCIC pelo College of Immigration and Citizenship Consultants (CICC), advogados (e paralegais em Ontário) membros de uma law society provincial, e notários da Chambre des notaires du Québec. Isso vale também para quem atua no Brasil. O IRCC pode devolver/recusar pedido feito por representante não autorizado. Para estudo, agentes de recrutamento de escolas não estão autorizados a dar conselho de imigração cobrando.",
+    "how_to_verify": [
+      "Pedir o número de licença (formato R + 6 dígitos) e conferir no registro público do CICC (college-ic.ca): status 'Active' e direito de exercer",
+      "Conferir se o nome é o mesmo que vai assinar o formulário IMM 5476 (uso de representante); quem prepara sem assinar é 'consultor fantasma'",
+      "Advogado: verificar na law society da província (ex.: Law Society of Ontario, Nova Scotia Barristers' Society)",
+      "Usar os contatos que estão no registro, não os da mensagem recebida",
+      "Nenhum consultor pode garantir visto, emprego ou aprovação"
+    ],
+    "entities": [
+      {
+        "name": "College of Immigration and Citizenship Consultants (CICC) - registro público",
+        "kind": "registro",
+        "url": "https://college-ic.ca/",
+        "notes": "Regulador dos RCIC; recebe denúncias de não licenciados."
+      },
+      {
+        "name": "IRCC - representantes de imigração",
+        "kind": "orgao-oficial",
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigration-citizenship-representative.html",
+        "notes": "Quem pode cobrar e como denunciar."
+      },
+      {
+        "name": "Federation of Law Societies of Canada (links para cada law society)",
+        "kind": "registro",
+        "url": "https://flsc.ca/",
+        "notes": "Para verificar advogados."
+      },
+      {
+        "name": "Canadian Association of Professional Immigration Consultants (CAPIC)",
+        "kind": "associacao",
+        "url": "https://capic.ca/",
+        "notes": "Associação de RCICs; filiação não substitui a licença do CICC."
+      },
+      {
+        "name": "Canadian Bar Association - seção de imigração",
+        "kind": "associacao",
+        "url": "https://www.cba.org/",
+        "notes": "Associação de advogados."
+      }
+    ],
+    "scam_alerts": [
+      "'Vaga com LMIA garantida' mediante pagamento (CAD 10-40 mil): cobrar pela LMIA é ilegal e a maioria é golpe",
+      "Oferta de emprego por WhatsApp/Telegram sem entrevista, pedindo taxa de 'processamento'",
+      "Promessa de visto aprovado ou de 'parceria com o IRCC'",
+      "Consultor que não informa número de licença ou não quer constar no IMM 5476",
+      "Sites falsos que imitam canada.ca — o domínio oficial é canada.ca / ircc.canada.ca",
+      "Escolas privadas 'parceiras' (PPP) cujo curso não dá PGWP"
+    ]
+  },
+  "citizenship": {
+    "years": 3,
+    "requirements": [
+      "Ser residente permanente",
+      "1.095 dias de presença física nos 5 anos anteriores ao pedido (dias como temporário antes do PR contam meio dia, até 365)",
+      "Declarar imposto de renda em 3 dos 5 anos",
+      "Provar inglês ou francês CLB/NCLC 4 (18-54 anos) e passar na prova de conhecimentos",
+      "Taxa de CAD 653 por adulto"
+    ],
+    "dual_allowed": true,
+    "source_ids": [
+      "s12",
+      "s22"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Supplementary Information for the 2027-2029 Immigration Levels Plan",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/immigration-system/levels/supplementary-immigration-levels-2027-2029.html",
+      "publisher": "IRCC",
+      "kind": "oficial",
+      "topic": "Níveis de imigração 2027-2029",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "PR 380.000/ano 2027-2029; Federal High Skilled 100.000; PNP 95.000; temporários novos 370.000 (estudantes 150.000); francófonos fora do Quebec 9,5%/10,5%/12%."
+    },
+    {
+      "id": "s2",
+      "title": "2026 provincial and territorial allocations under the international student cap",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2026-provincial-territorial-allocations-under-international-student-cap.html",
+      "publisher": "IRCC",
+      "kind": "oficial",
+      "topic": "Cap de study permits 2026 / PAL",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Até 408.000 study permits em 2026 (155.000 novos), 309.670 vagas de aplicação PAL/TAL; NS 4.680, MB 6.534 permits PAL. | Revalidação 04/12/2026: reaberta: 2026 = 408.000 permits (155.000 novos); mestrado/doutorado em DLI pública isentos de PAL desde 01/01/2026."
+    },
+    {
+      "id": "s3",
+      "title": "Canada Announces 2027 International Student Cap And Provincial Study Permit Allocations",
+      "url": "https://immigration.ca/canada-announces-2027-international-student-cap-and-provincial-study-permit-allocations/",
+      "publisher": "immigration.ca (Colin R. Singer, advogado)",
+      "kind": "secundaria",
+      "topic": "Cap de study permits 2027",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Anúncio IRCC de 01/12/2026: 403.000 permits em 2027 (150.000 novos), mesmas 309.670 vagas PAL; mestrado/doutorado em instituição pública isentos de PAL desde 01/01/2026. | Revalidação 04/12/2026: substituída como fonte principal pela notícia oficial s43 (mesmos números)."
+    },
+    {
+      "id": "s4",
+      "title": "Express Entry rounds of invitations (Ministerial instructions)",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-rounds.html",
+      "publisher": "IRCC",
+      "kind": "oficial",
+      "topic": "Express Entry - rodadas e cortes CRS",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "2026: CEC 516-523; francês 382-435 (401 em 25/11/2026); PNP 673-772; STEM 547; saúde 475; trades 476. | Revalidação 04/12/2026: JSON oficial de rodadas (ee_rounds_123_en.json) lido: 2026 sem rodadas gerais/FSW; CEC 507-523 (jan-out); francês 382-435 (401 em 25/11/2026, 4.000-8.500 convites); PNP 673-805; STEM 547 (26/11); saúde 467-475; trades 476-477; transporte 470-477."
+    },
+    {
+      "id": "s5",
+      "title": "Express Entry: Comprehensive Ranking System (CRS) criteria",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html",
+      "publisher": "IRCC",
+      "kind": "oficial",
+      "topic": "Pontuação CRS",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Tabelas de idade, educação, idioma, novo Labour Market Integration factor (03/11/2026), francês +25/+50, nomeação +600. | Revalidação 04/12/2026: tabela reaberta: idade 20-29 = 100 (com cônjuge); 2 anos de pós-secundário 91; 3+ anos 112; CLB 4-5 = 6/habilidade; cônjuge ensino médio 2; transferibilidade exige CLB 7+; francês NCLC 7 + inglês CLB 5+ = +50 (CLB 4 ou menos = +25)."
+    },
+    {
+      "id": "s6",
+      "title": "2026 changes to the Express Entry system",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/changes.html",
+      "publisher": "IRCC",
+      "kind": "oficial",
+      "topic": "Express Entry - mudanças de 03/11/2026",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Lido via trecho de busca: LMIA deixa de ser exigida para oferta de emprego; pontos só para ocupações de alto salário. | Revalidação 04/12/2026: página aberta: LMIA não é mais exigida para oferta de emprego (EE); pontos de oferta só para ocupações \"high-wage\" dentro do Labour Market Integration factor; oferta não-high-wage ainda serve para elegibilidade do FSW."
+    },
+    {
+      "id": "s7",
+      "title": "Express Entry: Who can apply",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility.html",
+      "publisher": "IRCC",
+      "kind": "oficial",
+      "topic": "Express Entry - elegibilidade (idioma mínimo)",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Trecho de busca: FSW CLB 7; CEC CLB 7 (TEER 0/1) ou CLB 5 (TEER 2/3); FST CLB 5/4. | Página aberta em 04/12/2026, valores confirmados."
+    },
+    {
+      "id": "s8",
+      "title": "Post-graduation work permit: Who can apply",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility.html",
+      "publisher": "IRCC",
+      "kind": "oficial",
+      "topic": "PGWP - idioma e área de estudo",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "College: CLB/NCLC 5 nos 4 itens + área elegível; universidade (bacharel/mestrado/doutorado): CLB 7, sem exigência de área. | Revalidação 04/12/2026: reaberta e confirmada (PGWP CLB 7 universidade / CLB 5 college + área; taxas IRCC incl. cidadania 653; NSCC 2026-27; cidadania 1.095 dias com >=730 como PR)."
+    },
+    {
+      "id": "s9",
+      "title": "Post-graduation work permit: Field of study requirement",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility/field-of-study.html",
+      "publisher": "IRCC",
+      "kind": "oficial",
+      "topic": "PGWP - lista de áreas (CIP)",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Lista congelada em 2026. Elegíveis: 52.0208 E-commerce, 52.1404 Digital marketing, 09.0702 Digital communication, 11.x TI, 42.0101 Psicologia geral."
+    },
+    {
+      "id": "s10",
+      "title": "Study permit: Proof of financial support",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html",
+      "publisher": "IRCC",
+      "kind": "oficial",
+      "topic": "Comprovação financeira de estudante",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Trecho da página: a partir de 01/09/2026 CAD 23.448 (1 pessoa), 29.192 (2), além de mensalidade e passagem; antes 22.895 / 28.502. | Página aberta em 04/12/2026, valores confirmados. | Revalidação 04/12/2026: página aberta: a partir de 01/09/2026 CAD 23.448 (1), 29.192 (2); de 01/01/2025 a 31/08/2026 eram 22.895 (1) e 28.502 (2). O valor 22.895 citado na tarefa é o antigo. Exclui mensalidade e transporte."
+    },
+    {
+      "id": "s11",
+      "title": "Help your spouse or common-law partner work in Canada (international students)",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/help-your-spouse-common-law-partner-work-canada.html",
+      "publisher": "IRCC",
+      "kind": "oficial",
+      "topic": "Open work permit do cônjuge de estudante",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Desde 21/01/2025: só mestrado >=16 meses, doutorado, certos cursos profissionais e programas elegíveis listados. | Página aberta em 04/12/2026, valores confirmados. | Revalidação 04/12/2026: página aberta: além de mestrado >=16 meses/doutorado, valem graduações profissionais (Direito, Medicina, Enfermagem BScN/BN, Educação BEd, Engenharia BEng, Farmácia etc.); não no último período; OWP não vai além do study permit."
+    },
+    {
+      "id": "s12",
+      "title": "Citizenship and immigration application fees: Fee list",
+      "url": "https://ircc.canada.ca/english/information/fees/fees.asp",
+      "publisher": "IRCC",
+      "kind": "oficial",
+      "topic": "Taxas",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Study permit 150; work permit 155 + open 100; biometria 85 (família 170); PR econômica 1.590 por adulto (990 + RPRF 600); cidadania adulto 653; visto visitante 100. | Revalidação 04/12/2026: reaberta e confirmada (PGWP CLB 7 universidade / CLB 5 college + área; taxas IRCC incl. cidadania 653; NSCC 2026-27; cidadania 1.095 dias com >=730 como PR)."
+    },
+    {
+      "id": "s13",
+      "title": "Current and Forthcoming General Minimum Wage Rates in Canada",
+      "url": "https://minwage-salairemin.service.canada.ca/en/general.html",
+      "publisher": "Employment and Social Development Canada",
+      "kind": "oficial",
+      "topic": "Salário mínimo",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Federal 18,15; AB 15,00; BC 18,25; MB 16,40 (01/10/2026); NB 15,90; NS 17,00 (01/10/2026); ON 17,95; PE 17,30; QC 16,60; SK 15,70."
+    },
+    {
+      "id": "s14",
+      "title": "Wages for Professional occupations in advertising, marketing and public relations (NOC 11202)",
+      "url": "https://www.jobbank.gc.ca/wagereport/occupation/296284",
+      "publisher": "Job Bank (Governo do Canadá)",
+      "kind": "oficial",
+      "topic": "Salários - marketing digital / e-commerce",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Atualizado 18/11/2026. Mediana/h: Canadá 36,42; NS 32,00 (Halifax 31,00, baixo 18,00); MB 28,85 (Winnipeg 30,33); AB 38,46 (Calgary 37,50, baixo 24,00); ON 38,44."
+    },
+    {
+      "id": "s15",
+      "title": "Wages for Retail salespersons and visual merchandisers (NOC 64100)",
+      "url": "https://www.jobbank.gc.ca/wagereport/occupation/20599",
+      "publisher": "Job Bank (Governo do Canadá)",
+      "kind": "oficial",
+      "topic": "Salários - vendas no varejo",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Mediana/h: Halifax 17,00; Winnipeg 17,00; Calgary 17,45; Toronto 18,00; alto 23,70-33,99."
+    },
+    {
+      "id": "s16",
+      "title": "Wages for Real estate agents and salespersons (NOC 63101)",
+      "url": "https://www.jobbank.gc.ca/wagereport/occupation/6181",
+      "publisher": "Job Bank (Governo do Canadá)",
+      "kind": "oficial",
+      "topic": "Salários - corretor de imóveis",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Mediana anual (Censo 2021): Halifax 51.200; Winnipeg 68.500; Calgary 44.800; NS 51.600; MB 68.000; baixo ~33-36 mil."
+    },
+    {
+      "id": "s17",
+      "title": "NSCC International tuition and fees 2026-27",
+      "url": "https://www.nscc.ca/international-students/admissions-and-costs/international-tuition-and-fees/index.asp",
+      "publisher": "Nova Scotia Community College",
+      "kind": "oficial",
+      "topic": "Custo de college (diploma)",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Mensalidade 13.505/ano + taxa internacional 1.000 + serviço 200 + seguro saúde 1.024 + inscrição 100; depósito 5.000. | Revalidação 04/12/2026: reaberta e confirmada (PGWP CLB 7 universidade / CLB 5 college + área; taxas IRCC incl. cidadania 653; NSCC 2026-27; cidadania 1.095 dias com >=730 como PR)."
+    },
+    {
+      "id": "s18",
+      "title": "SINP Immigration FAQs (setores prioritários e com teto)",
+      "url": "https://www.saskatchewan.ca/residents/moving-to-saskatchewan/live-in-saskatchewan/by-immigrating/saskatchewan-immigrant-nominee-program/immigration-faqs",
+      "publisher": "Government of Saskatchewan",
+      "kind": "oficial",
+      "topic": "PNP Saskatchewan",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Trecho: >=50% das nomeações para saúde, agro, trades, mineração, manufatura, energia, tecnologia; varejo limitado a 5% (238), hospedagem/alimentação 15%. | Revalidação 04/12/2026: página aberta: 2026 >=50% (2.381) para setores prioritários (saúde, agro, trades, energia, mineração, manufatura, tecnologia); máx. 25% para setores com teto: hospedagem/alimentação 15%, transporte rodoviário 5%, varejo 5% (238)."
+    },
+    {
+      "id": "s19",
+      "title": "Important Update for MPNP International Education Stream - Career Employment Pathway",
+      "url": "https://immigratemanitoba.com/2026/06/important-update-for-manitoba-provincial-nominee-program-international-education-stream-ies-career-employment-pathway-cep-candidates",
+      "publisher": "Manitoba Immigration",
+      "kind": "oficial",
+      "topic": "PNP Manitoba",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Jun/2026: formados em Manitoba com 6 meses de experiência migram para Skilled Worker in Manitoba com sorteios prioritários. | Revalidação 04/12/2026: página aberta (jun/2026): candidatos IES-CEP com >=6 meses de experiência em Manitoba migram para Skilled Worker in Manitoba com prioridade nos sorteios."
+    },
+    {
+      "id": "s20",
+      "title": "Quebec Immigration French Requirements in 2026 (PSTQ and PEQ)",
+      "url": "https://nclcfrench.com/blog/quebec-immigration-french-requirements",
+      "publisher": "nclcfrench.com",
+      "kind": "secundaria",
+      "topic": "Quebec - PEQ/PSTQ",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "PEQ encerrado em 19/11/2025; reaberto temporariamente 02/07/2026-02/07/2028 só para quem já se qualificava; PSTQ é a via principal. | Revalidação 04/12/2026: conferida contra fontes oficiais do Quebec (s44, s45), que passam a ser as principais."
+    },
+    {
+      "id": "s21",
+      "title": "Francophone Mobility Program 2026 (C16)",
+      "url": "https://www.fisimmigration.ca/francophone-mobility-program-2026",
+      "publisher": "FIS Immigration",
+      "kind": "secundaria",
+      "topic": "Mobilité francophone",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Oferta fora do Quebec, NCLC 5 em fala e compreensão oral, qualquer TEER exceto agro primário 4/5; empregador paga 230; sem LMIA. | Revalidação 04/12/2026: conteúdo confirmado na página oficial s46 (que passa a ser a fonte principal)."
+    },
+    {
+      "id": "s22",
+      "title": "Canadian citizenship for adults: Who can apply",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/adult-minor/who.html",
+      "publisher": "IRCC",
+      "kind": "oficial",
+      "topic": "Cidadania",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "1.095 dias em 5 anos; dias como temporário antes do PR contam meio dia (máx. 365); IR declarado 3 de 5 anos. | Página aberta em 04/12/2026, valores confirmados. | Revalidação 04/12/2026: reaberta e confirmada (PGWP CLB 7 universidade / CLB 5 college + área; taxas IRCC incl. cidadania 653; NSCC 2026-27; cidadania 1.095 dias com >=730 como PR)."
+    },
+    {
+      "id": "s23",
+      "title": "Changes to open work permits for family members of temporary residents",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/changes-open-work-permits-family-members-temporary-residents.html",
+      "publisher": "IRCC",
+      "kind": "oficial",
+      "topic": "Open work permit do cônjuge de trabalhador",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Desde 21/01/2025: cônjuge de trabalhador só se TEER 0/1 ou TEER 2/3 selecionados e com >=16 meses de permissão restante. | Revalidação 04/12/2026: notícia oficial de 14/01/2025 aberta: cônjuge de estudante só em mestrado >=16 meses, doutorado ou programas profissionais/elegíveis; de trabalhador só TEER 0/1 ou TEER 2/3 selecionados com >=16 meses restantes no permit."
+    },
+    {
+      "id": "s24",
+      "title": "Rural Community Immigration Pilot: language test",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/rural-franco-pilots/rural-immigration/eligibility/language-test.html",
+      "publisher": "IRCC",
+      "kind": "oficial",
+      "topic": "Pilotos rurais - idioma",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "CLB 6 (TEER 0/1), CLB 5 (TEER 2/3), CLB 4 (TEER 4/5). | Revalidação 04/12/2026: página aberta: CLB 6/5/4 por TEER confirmado. NOVO: o Rural Community Immigration Pilot fecha em 01/01/2027; substituído pelo Rural Community Immigration Program (permanente)."
+    },
+    {
+      "id": "s25",
+      "title": "Average monthly asking rent and paid rent for a two-bedroom apartment, by CMA, Q2 2026",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/260909/cg-c001-png-eng.htm",
+      "publisher": "Statistics Canada",
+      "kind": "oficial",
+      "topic": "Aluguel 2 quartos por cidade",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Tabela lida no trecho da página: pedido 2 quartos Halifax 2.400, Winnipeg 1.660, Moncton 1.460, Saskatoon 1.620; média das CMAs 2.130. | Revalidação 04/12/2026: tabela StatCan (Q2 2026) aberta: aluguel pedido 2 quartos Halifax 2.400, Winnipeg 1.660, Moncton 1.460, Calgary 1.890 (pago 1.930), Toronto 2.650."
+    },
+    {
+      "id": "s26",
+      "title": "Rentals.ca November 2026 National Rent Report",
+      "url": "https://rentals.ca/national-rent-report",
+      "publisher": "Rentals.ca / Urbanation",
+      "kind": "secundaria",
+      "topic": "Aluguel anunciado (Calgary, Toronto)",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Out/2026: Calgary 1 quarto 1.605, 2 quartos 1.948; Toronto 2.233 / 2.971; média Canadá 1.793 / 2.224. | Revalidação 04/12/2026: página aberta: out/2026 Calgary 1 quarto 1.605 / 2 quartos 1.948 (−1,7%/−2,8% a/a); Toronto 2.233 / 2.971."
+    },
+    {
+      "id": "s27",
+      "title": "Average Rent in Canada by City and Province (CMHC/StatCan Q2 2026)",
+      "url": "https://wealthnorth.ca/mortgages/housing-market/rental-market/halifax",
+      "publisher": "WealthNorth",
+      "kind": "secundaria",
+      "topic": "Aluguel 1 quarto Halifax/Winnipeg",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Q2 2026: Halifax 1 quarto 1.880 / 2 quartos 2.400; Winnipeg 1.320 / 1.660; tabela CMHC de 2 quartos (aluguel médio de inquilinos): Moncton 1.453. | Revalidação 04/12/2026: página aberta: Winnipeg 1 quarto 1.320 / 2 quartos 1.660 (Q2 2026); Calgary 1.550 / 1.890; números de 2 quartos batem com StatCan (s25)."
+    },
+    {
+      "id": "s28",
+      "title": "Police-reported Crime Severity Index and crime rate, by census metropolitan area, 2025",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/260722/t004a-eng.htm",
+      "publisher": "Statistics Canada",
+      "kind": "oficial",
+      "topic": "Segurança - índice de gravidade do crime",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "CSI 2025: Canadá 75,0; Halifax 68,6; Moncton 105,6; Winnipeg 113,4; Calgary 61,7; Toronto 55,0. | Revalidação 04/12/2026: tabela StatCan aberta: CSI 2025 Canadá 75,0 (−5%); Halifax 68,6; Moncton 105,6; Winnipeg 113,4; Calgary 61,7; Toronto 55,0."
+    },
+    {
+      "id": "s29",
+      "title": "Homicide Rate in Canada by City 2026 (dados StatCan 2025)",
+      "url": "https://canadacrimemap.com/homicide-rate-canada-by-city",
+      "publisher": "Canada Crime Map",
+      "kind": "secundaria",
+      "topic": "Segurança - homicídios",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "2025: Canadá 1,61/100 mil; Calgary 0,82; Toronto 0,91; Halifax 2,02; Winnipeg 2,48 (Brasil ~20). | Revalidação 04/12/2026: página aberta: 2025 Canadá 672 vítimas, 1,61/100 mil (menor desde 2014); Calgary 0,82; Toronto 0,91; Halifax 2,02; Winnipeg 2,48. Secundária que compila dados StatCan."
+    },
+    {
+      "id": "s30",
+      "title": "Import Reference Document (Health of Animals Regulations) - Domestic cats",
+      "url": "https://inspection.canada.ca/en/animal-health/terrestrial-animals/imports/import-policies/general/reference-document",
+      "publisher": "Canadian Food Inspection Agency (CFIA)",
+      "kind": "oficial",
+      "topic": "Importação de gatos",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Gatos >=3 meses: certificado veterinário em inglês ou francês identificando o animal e atestando vacina antirrábica válida; sem certificado o inspetor pode ordenar vacinação às custas do dono. Sem quarentena. | Revalidação 04/12/2026: reaberta via busca no próprio inspection.canada.ca: gato precisa estar vacinado contra raiva (Brasil não é país livre de raiva); se não cumprir, o inspetor manda vacinar às custas do dono. Não há quarentena pós-importação para gatos/cães de companhia."
+    },
+    {
+      "id": "s31",
+      "title": "Air Canada Pet Policy 2026: Fees, Carrier Sizes",
+      "url": "https://airpaws.travel/airlines/air-canada-pet-policy",
+      "publisher": "AirPaws",
+      "kind": "secundaria",
+      "topic": "Transporte aéreo de gatos",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Cabine: gato+bolsa até 10 kg, CAD 100-120 por trecho internacional; bagagem despachada (porão) CAD 270 internacional; carga para casos maiores. Confirmar no site da Air Canada antes de comprar. | Revalidação 04/12/2026: página aberta: cabine CAD 100 internacional (50 doméstico/EUA), limite 10 kg gato+bolsa; porão CAD 270-324 internacional com impostos; caixa rígida IATA. Regras gerais confirmadas na página oficial s49."
+    },
+    {
+      "id": "s32",
+      "title": "How much you need for a down payment",
+      "url": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "publisher": "Financial Consumer Agency of Canada",
+      "kind": "oficial",
+      "topic": "Financiamento - entrada mínima",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "5% até CAD 500 mil; 10% da parte entre 500 mil e 1,5 milhão; 20% acima de 1,5 milhão; abaixo de 20% exige seguro hipotecário. | Revalidação 04/12/2026: página FCAC aberta: 5% até CAD 500 mil; 5% dos primeiros 500 mil + 10% do restante até 1,5 milhão; seguro hipotecário obrigatório com entrada <20%."
+    },
+    {
+      "id": "s33",
+      "title": "Canada is proposing another extension of its foreign homebuyers ban",
+      "url": "https://www.cicnews.com/2026/11/canada-extension-of-foreign-homebuyers-ban-but-americans-with-canadian-ancestry-may-be-exempt-1182413.html",
+      "publisher": "CIC News",
+      "kind": "secundaria",
+      "topic": "Proibição de compra por estrangeiros",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Lei vale até 01/01/2027; Orçamento 2026 (05/11/2026) propõe estender para imóveis usados até 01/01/2029 e liberar imóveis novos. Residentes permanentes não são afetados. | Revalidação 04/12/2026: página aberta: proibição a não canadenses (desde 01/01/2023, só em regiões metropolitanas/CMA, com exceções para alguns trabalhadores temporários e estudantes) vence em 01/01/2027; Orçamento 2026 (05/11/2026) propõe estender para imóveis existentes até 01/01/2029 e liberar imóveis novos. Ainda proposta."
+    },
+    {
+      "id": "s34",
+      "title": "Toyota Corolla - Canadian Prices, Specs | AutoTrader.ca",
+      "url": "https://www.autotrader.ca/research/toyota/corolla",
+      "publisher": "AutoTrader.ca",
+      "kind": "secundaria",
+      "topic": "Preço de carro novo e usado",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "2027 Corolla L MSRP CAD 25.520; preço estimado com frete/PDI/taxas CAD 29.008 (antes de impostos). Exemplo de usado: Corolla LE 2021 certificado, 141.913 km, CAD 14.990. | Revalidação 04/12/2026: página aberta: 2027 Corolla L MSRP 25.520; preço estimado 29.008 (frete, PDI, taxas, sem impostos). O preço do seminovo (Corolla LE 2021, 14.990) NÃO aparece nesta página — é estimativa de mercado."
+    },
+    {
+      "id": "s35",
+      "title": "Canadian Housing Market Report Nov. 17th, 2026",
+      "url": "https://wowa.ca/reports/canada-housing-market",
+      "publisher": "WOWA.ca (dados CREA/boards)",
+      "kind": "secundaria",
+      "topic": "Preço de imóveis",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Out/2026: Winnipeg preço médio 416.083 (condomínios 303.348); Halifax médio 606.656 (benchmark 553.800); Calgary benchmark 564.200 (apartamentos com queda de 7,9%). | Revalidação 04/12/2026: página aberta: out/2026 Winnipeg médio 416.083, condomínios 303.348 (recorde); Halifax médio 606.656, benchmark 553.800."
+    },
+    {
+      "id": "s36",
+      "title": "Current year tax rates and income brackets (2026)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "publisher": "Canada Revenue Agency",
+      "kind": "oficial",
+      "topic": "Imposto de renda 2026",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Federal 2026: 14% até 58.523; 20,5% até 117.045; 26%; 29%; 33%. Valor básico pessoal federal 16.452 (T4032 2026). Províncias somam. | Revalidação 04/12/2026: página CRA aberta: federal 2026 14% até 58.523; 20,5% até 117.045; 26%; 29%; 33%. Provinciais 2026: NS 8,79% até 30.995, 14,95% até 61.991, 16,67%, 17,5%, 21%; MB 10,8% até 47.564, 12,75% até 101.200, 17,4%; AB 8% até 61.200, 10%, 12%, 13%, 14%, 15%."
+    },
+    {
+      "id": "s37",
+      "title": "CICC Public Register - College of Immigration and Citizenship Consultants",
+      "url": "https://college-ic.ca/",
+      "publisher": "College of Immigration and Citizenship Consultants",
+      "kind": "oficial",
+      "topic": "Consultorias - registro",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Registro público gratuito de RCIC/RISIA com status de licença e histórico disciplinar. | Revalidação 04/12/2026: site do CICC aberto: licencia RCIC e RISIA; registro público e canal de denúncia."
+    },
+    {
+      "id": "s38",
+      "title": "IRCC - Immigration representatives: who can represent you / unauthorized representatives",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigration-citizenship-representative.html",
+      "publisher": "IRCC",
+      "kind": "oficial",
+      "topic": "Consultorias - quem pode cobrar",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Só RCIC (CICC), advogados/paralegais de law society provincial e notários do Quebec podem cobrar; representante não autorizado pode levar à devolução/recusa. | Revalidação 04/12/2026: página-índice aberta; a regra está em \"Learn about representatives\" (s52): só advogados/paralegais de law society, notários da Chambre des notaires do Quebec e consultores do CICC podem cobrar; o IRCC pode devolver ou recusar pedido de representante não autorizado."
+    },
+    {
+      "id": "s39",
+      "title": "Express Entry rounds - CRS de 'Healthcare'/'STEM'/'French' categorias (página de rodadas)",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/submit-profile/rounds-invitations/category-based-selection.html",
+      "publisher": "IRCC",
+      "kind": "oficial",
+      "topic": "Express Entry - seleção por categoria (francês NCLC 7)",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Categoria de francês exige NCLC 7 nas 4 habilidades. | Revalidação 04/12/2026: página aberta: categoria francês exige NCLC 7 nas 4 habilidades + elegibilidade a FSW/CEC/FST. Categorias atuais: francês, saúde/serviço social, STEM, trades, educação, transporte, médicos, gerentes seniores, pesquisadores, militares."
+    },
+    {
+      "id": "s40",
+      "title": "EI maternity and parental benefits",
+      "url": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html",
+      "publisher": "Service Canada",
+      "kind": "oficial",
+      "topic": "Licença parental",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Maternidade 15 semanas; parental padrão 35 semanas (55%) ou estendida 61 semanas (33%); requer horas trabalhadas seguradas. | Revalidação 04/12/2026: página aberta: maternidade até 15 semanas a 55% (máx. CAD 729/sem.); parental padrão até 40 semanas compartilhadas (máx. 35 por pai/mãe) a 55%; estendida até 69 semanas compartilhadas (máx. 61 por pessoa) a 33% (máx. 437/sem.)."
+    },
+    {
+      "id": "s41",
+      "title": "Documents for Express Entry: Proof of funds",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/proof-funds.html",
+      "publisher": "IRCC",
+      "kind": "oficial",
+      "topic": "Fundos de assentamento FSW",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Tabela 'Updated July 7, 2025' (trecho): 1 pessoa 15.263; 2 pessoas 19.001. Atualiza todo ano; não exigido para CEC ou com oferta de emprego válida. | Revalidação 04/12/2026: página aberta: tabela \"Updated July 7, 2025\" ainda é a vigente em dez/2026 (1 pessoa 15.263; 2 pessoas 19.001). Exigida só para FSW/FST; dispensada no CEC e para quem tem oferta válida e autorização de trabalho."
+    },
+    {
+      "id": "s42",
+      "title": "Canada Unemployment Rate Preview (LFS outubro/2026: 6,7%)",
+      "url": "https://tiomarkets.com/article/canada-unemployment-rate-jobs-report-preview-december-2026",
+      "publisher": "TIOmarkets (cita Statistics Canada)",
+      "kind": "secundaria",
+      "topic": "Desemprego",
+      "checked_at": "2026-12-04",
+      "verification": "corrigido",
+      "notes": "Desemprego de outubro/2026 6,7% (StatCan, 06/11/2026); perda de ~115 mil empregos de ago a out/2026. Dado de novembro sai em 04/12/2026. | Revalidação 04/12/2026: 6,7% confirmado na fonte oficial StatCan (s48). Antes: \"perda de ~115 mil empregos de ago a out/2026\" — não confirmado na StatCan (out/2026: emprego estável, −4.700); trecho retirado. Fonte principal passa a ser s48."
+    },
+    {
+      "id": "s43",
+      "title": "2027 provincial and territorial allocations under the international student cap",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2027-provincial-territorial-allocations-international-student-cap.html",
+      "publisher": "IRCC",
+      "kind": "oficial",
+      "topic": "visto",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Notícia IRCC de 01/12/2026: até 309.670 aplicações com PAL/TAL em 2027; NS 8.480, MB 11.196, AB 32.271, NB 8.004; isenções mantidas (mestrado/doutorado em DLI pública)."
+    },
+    {
+      "id": "s44",
+      "title": "Invitations in Arrima for the PSTQ (2026)",
+      "url": "https://www.quebec.ca/en/immigration/permanent/skilled-workers/skilled-worker-selection-program/invitation/2026",
+      "publisher": "Gouvernement du Québec (MIFI)",
+      "kind": "oficial",
+      "topic": "visto",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Convites PSTQ 2026 (ex.: 29/01/2026: volet 1 = 1.094 convites; volet 3 = 750). Critério típico: francês nível 7+ oral e 5+ escrito (escala quebequense); cônjuge nível 4+ oral. PSTQ é a única via permanente de trabalhadores qualificados no Quebec."
+    },
+    {
+      "id": "s45",
+      "title": "Programme de l'expérience québécoise (PEQ)",
+      "url": "https://www.quebec.ca/immigration/programmes-immigration/programme-experience-quebecoise",
+      "publisher": "Gouvernement du Québec (MIFI)",
+      "kind": "oficial",
+      "topic": "visto",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "PEQ fechado em 19/11/2025; reaberto 02/07/2026-02/07/2028 só para quem tinha diploma/2 anos de experiência no Quebec em 19/11/2025; recepção de pedidos fechada desde 31/10/2026, sem nova janela decidida."
+    },
+    {
+      "id": "s46",
+      "title": "Francophone Mobility work permit – Check if you can apply",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/special-instructions/francophone-mobility/eligibility.html",
+      "publisher": "IRCC",
+      "kind": "oficial",
+      "topic": "visto",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Desde 15/06/2023: fora do Quebec; francês NCLC 5 em fala e compreensão oral; oferta em qualquer TEER exceto agricultura primária TEER 4/5; empregador paga CAD 230 de compliance (código C16); taxa do permit CAD 155; leitura/escrita em francês não exigidas."
+    },
+    {
+      "id": "s47",
+      "title": "Francophone Community Immigration Pilots: Who can apply",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/rural-franco-pilots/franco-immigration/eligibility.html",
+      "publisher": "IRCC",
+      "kind": "oficial",
+      "topic": "visto",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "PR direto em comunidades francófonas fora do Quebec: oferta de empregador designado na comunidade, 1 ano (1.560 h) de experiência relacionada nos últimos 3 anos, teste de francês, diploma (ou equivalente) e fundos."
+    },
+    {
+      "id": "s48",
+      "title": "The Daily — Labour Force Survey, October 2026",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261106/dq261106a-eng.htm",
+      "publisher": "Statistics Canada",
+      "kind": "oficial",
+      "topic": "emprego",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Desemprego 6,7% em out/2026 (+0,2 p.p.; 2º aumento seguido; pico recente 6,9% em abr/2026); emprego praticamente estável (−4.700) e taxa de emprego 60,5%."
+    },
+    {
+      "id": "s49",
+      "title": "Air Canada - Travelling with your Pet",
+      "url": "https://www.aircanada.com/ca/en/aco/home/plan/special-assistance/pets.html",
+      "publisher": "Air Canada",
+      "kind": "oficial",
+      "topic": "pets",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Desde 01/06/2025 só bolsas flexíveis (soft-sided) na cabine; pet registrado por telefone após comprar a passagem; vagas limitadas; porão pressurizado como bagagem; AC Cargo para os demais."
+    },
+    {
+      "id": "s50",
+      "title": "CPP contribution rates, maximums and exemptions (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "publisher": "Canada Revenue Agency",
+      "kind": "oficial",
+      "topic": "impostos",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "2026: CPP 5,95% do empregado sobre ganhos entre 3.500 e 74.600 (máx. 4.230,45) + CPP2 4% entre 74.600 e 85.000. EI 2026 (página CRA de EI): 1,63% até 68.900 (máx. 1.123,07)."
+    },
+    {
+      "id": "s51",
+      "title": "T4127 Payroll Deductions Formulas (valores pessoais básicos 2026)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4127-payroll-deductions-formulas/t4127-jan/t4127-jan-payroll-deductions-formulas-computer-programs.html",
+      "publisher": "Canada Revenue Agency",
+      "kind": "oficial",
+      "topic": "impostos",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "2026: valor pessoal básico federal 16.452 (indexação 2,0%), Canada Employment Amount 1.501, AB 22.769; NS indexado 1,6% (11.744 → ~11.932); MB 15.780."
+    },
+    {
+      "id": "s52",
+      "title": "Learn about representatives (IRCC)",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigration-citizenship-representative/learn-about-representatives.html",
+      "publisher": "IRCC",
+      "kind": "oficial",
+      "topic": "consultorias",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Representantes pagos autorizados: advogados/paralegais de law society provincial, notários da Chambre des notaires du Québec e consultores do CICC; uso de não autorizado (no Canadá ou no exterior) pode levar à devolução ou recusa do pedido."
+    },
+    {
+      "id": "s53",
+      "title": "Contrat d'autonomie financière - Barèmes en vigueur 2026",
+      "url": "https://cdn-contenu.quebec.ca/cdn-contenu/immigration/formulaires/fr/bareme_autonomie_financiere_programmes_immigration.pdf",
+      "publisher": "Gouvernement du Québec (MIFI)",
+      "kind": "oficial",
+      "topic": "custos",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Barème 01/01-31/12/2026: 1 adulto CAD 3.957; 2 adultos CAD 5.803 (3 meses de necessidades básicas após o PR)."
+    },
+    {
+      "id": "s54",
+      "title": "Atlantic Immigration Program: Proof of funds",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/atlantic-immigration/proof-funds.html",
+      "publisher": "IRCC",
+      "kind": "oficial",
+      "topic": "custos",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Tabela atualizada em 29/07/2025: 1 pessoa CAD 3.815; 2 pessoas 4.750. Dispensada para quem já trabalha no Canadá com work permit válido."
+    },
+    {
+      "id": "s55",
+      "title": "Express Entry: Federal Skilled Worker Program - six selection factors",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/federal-skilled-workers/six-selection-factors-federal-skilled-workers.html",
+      "publisher": "IRCC",
+      "kind": "oficial",
+      "topic": "visto",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "FSW: mínimo 67/100 no grid; 1ª língua CLB 7 = 4 pts/habilidade (16), CLB 8 = 20, CLB 9 = 24; abaixo de CLB 7 inelegível; 2ª língua CLB 5 nas 4 = +4; adaptabilidade: cônjuge com CLB 4+ nas 4 = +5."
+    },
+    {
+      "id": "s56",
+      "title": "Work off campus as an international student",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html",
+      "publisher": "IRCC",
+      "kind": "oficial",
+      "topic": "visto",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Até 24 h/semana fora do campus durante o período letivo; tempo integral nas férias programadas; exceder é violação do study permit."
+    }
+  ]
+}

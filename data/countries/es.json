@@ -1,0 +1,2069 @@
+{
+  "code": "es",
+  "name": "Espanha",
+  "currency": "EUR",
+  "language": "Espanhol (castelhano); catalão, valenciano, galego e basco cooficiais em algumas regiões",
+  "updated_at": "2026-12-04",
+  "summary": {
+    "verdict": "Espanha é o país com o caminho mais curto até a cidadania europeia para brasileiros (2 anos de residência legal pelo art. 22 do Código Civil, sem renunciar à nacionalidade brasileira), mas o relógio só começa com uma autorização de RESIDÊNCIA: anos como estudante (estância) não contam. A rota realista para um casal é estudar (cada um com visto próprio de estudante, podendo trabalhar 30 h/semana), passar para residência e trabalho ao concluir o curso e então contar 2 anos. Salários são baixos para padrões europeus e o aluguel em Madri/Barcelona é caro; há risco político real: o PP venceu as eleições gerais de 29/11/2026 (132 cadeiras) e PP+Vox somam maioria absoluta (184 de 350); em 04/12/2026 o governo ainda não estava formado (Sánchez em funções). O PP promete uma nova Lei de Nacionalidade mais exigente, mas nenhum programa fixou novos prazos; até uma lei sair no BOE, valem os 2 anos. Cenário especial: o neto ou a neta de avô ou avó originariamente espanhol(a) pode pedir com só 1 ano de residência legal (art. 22.2.f do Código Civil) e, depois que essa pessoa for espanhola, o cônjuge também teria prazo de 1 ano como cônjuge de espanhol(a) (art. 22.2.d) — mas, na leitura prudente, esse ano conta a partir de quando o neto ou a neta adquire a nacionalidade, então na prática o cônjuge tende a chegar antes pelos 2 anos de ibero-americano.",
+    "pros": [
+      "Nacionalidade em 2 anos de residência legal para brasileiros (1 ano para o neto ou a neta de avô ou avó originariamente espanhol(a), art. 22.2.f), com dupla nacionalidade permitida (arts. 22 e 24 do Código Civil)",
+      "Estudante de ensino superior trabalha até 30 h/semana sem pedir autorização (RD 1155/2024)",
+      "Ao terminar o curso, passagem direta de estudante para residência e trabalho, ou 24 meses de residência para buscar emprego",
+      "Universidades públicas baratas em Andaluzia (Sevilha, Granada): cerca de 12,62 EUR por crédito mesmo para extracomunitários",
+      "Idioma próximo do português; grande comunidade latino-americana; país seguro e com saúde pública universal",
+      "Netos de espanhol(a) de origem têm atalho próprio: 1 ano de residência legal em vez de 2 (art. 22.2.f CC); o visto de busca de emprego para netos de espanhol de origem existe no regulamento (arts. 43-44 RD 1155/2024), mas não teve vagas abertas em 2025 nem em 2026 (detalhes em data/special/espanha-netos.json)"
+    ],
+    "cons": [
+      "Tempo como estudante NÃO conta para a nacionalidade (só conta a partir da primeira autorização de residência)",
+      "Cônjuge que acompanha estudante como familiar NÃO pode trabalhar; para os dois trabalharem, os dois precisam ser estudantes (ou um ter residência e trabalho)",
+      "Salário mínimo de 1.221 EUR x 14 (2026) e salários de entrada baixos; desemprego ~10-11%, alto entre jovens",
+      "Aluguel muito caro em Madri, Barcelona, Málaga e Valência em relação aos salários",
+      "Tramitação real da nacionalidade de 12 a 24 meses (243 mil processos pendentes em set/2026)",
+      "Risco político: PP (vencedor em 29/11/2026) e Vox somam maioria absoluta e prometem endurecer nacionalidade e arraigo; mudanças só valem após nova lei publicada no BOE"
+    ]
+  },
+  "scores": {
+    "poder_compra": {
+      "value": 5,
+      "why": "SMI de 1.424,50 EUR/mês em 12 pagas e salários júnior de 20-28 mil EUR/ano frente a aluguel de 16-23 EUR/m2 nas grandes cidades; poder de compra bom fora de Madri/Barcelona.",
+      "source_ids": [
+        "s14",
+        "s31",
+        "s33"
+      ]
+    },
+    "seguranca": {
+      "value": 8,
+      "why": "Um dos países mais seguros da UE em homicídios; furtos e golpes em zonas turísticas de Barcelona e Madri.",
+      "source_ids": [
+        "s38"
+      ]
+    },
+    "facilidade_visto": {
+      "value": 6,
+      "why": "Visto de estudante é acessível (meios: 100% IPREM = 600 EUR/mês por estudante), mas exige matrícula, seguro e dinheiro; visto de trabalho direto é difícil para perfil júnior (cartão azul pede ~41 mil EUR).",
+      "source_ids": [
+        "s2",
+        "s15",
+        "s68"
+      ]
+    },
+    "custo_entrada": {
+      "value": 6,
+      "why": "Comprovação financeira baixa (600 EUR/mês por estudante), mas matrícula + caução + seguro + gatos + reserva somam cerca de 21-27 mil EUR (R$ 126-163 mil) para 2 pessoas na rota de estudo.",
+      "source_ids": [
+        "s2",
+        "s15",
+        "s22"
+      ]
+    },
+    "tempo_cidadania": {
+      "value": 7,
+      "why": "2 anos de residência legal é o mais curto da Europa ocidental, mas anos de estudante não contam e a tramitação leva 1-2 anos; total realista 4-6 anos após a chegada. Neto ou neta de espanhol(a) de origem pode encurtar para 1 ano de residência (art. 22.2.f).",
+      "source_ids": [
+        "s5",
+        "s7",
+        "s9"
+      ]
+    },
+    "emprego_perfil": {
+      "value": 5,
+      "why": "E-commerce/marketing digital tem vagas (júnior 20-28 mil EUR), imobiliário paga por comissão; espanhol fluente é obrigatório; desemprego alto.",
+      "source_ids": [
+        "s31",
+        "s32",
+        "s37"
+      ]
+    },
+    "qualidade_vida": {
+      "value": 8,
+      "why": "Saúde pública universal, transporte, vida social, custo menor que norte da Europa fora das capitais.",
+      "source_ids": [
+        "s56",
+        "s59"
+      ]
+    },
+    "clima": {
+      "value": 8,
+      "why": "Mediterrâneo ameno no litoral (Valência, Málaga); verões muito quentes no interior (Madri, Sevilha).",
+      "source_ids": [
+        "s56"
+      ]
+    },
+    "familia": {
+      "value": 8,
+      "why": "Saúde pública gratuita para residentes, licença parental de 19 semanas por progenitor, escola pública gratuita.",
+      "source_ids": [
+        "s39",
+        "s58"
+      ]
+    }
+  },
+  "visa_routes": [
+    {
+      "id": "estudo-ambos",
+      "name": "Estância por estudos superiores (Grado ou Máster; em casal ou família, cada adulto com o próprio visto de estudante)",
+      "type": "study",
+      "fit": "alta",
+      "fit_why": "É a rota mais acessível e a única em que os dois podem trabalhar legalmente desde o início (30 h/semana cada). Quem quer cursar Psicologia encontra universidade pública barata (Sevilha/Granada); quem tem diploma de tecnólogo pode fazer um Máster oficial (o tecnólogo dá acesso sem homologar, a critério da universidade). Ao terminar o curso, passa-se a residência e trabalho e aí começa a contar a nacionalidade.",
+      "requirements": [
+        "Admissão em curso superior oficial presencial em centro autorizado (pedir visto com pelo menos 2 meses de antecedência)",
+        "Meios econômicos: 100% do IPREM por mês para cada estudante (600 EUR/mês em 2026 = 7.200 EUR/ano), sem contar a matrícula",
+        "Seguro saúde de seguradora autorizada na Espanha, sem copagamento e sem carência",
+        "Antecedentes criminais (PF) apostilados e traduzidos e atestado médico, para estadia superior a 6 meses",
+        "Visto no Consulado-Geral da Espanha em Porto Alegre (atende só residentes de RS e SC); taxa de 80 EUR; TIE em até 1 mês após a chegada",
+        "Quem já começou faculdade no Brasil: admissão por reconhecimento de pelo menos 30 ECTS do curso iniciado, ou via UNEDasiss/homologação do ensino médio"
+      ],
+      "spouse": {
+        "can_join": true,
+        "can_work": true,
+        "notes": "Se o cônjuge vier como FAMILIAR do estudante (75% IPREM a mais), mora legalmente mas NÃO pode trabalhar. Por isso a recomendação é que cada um tenha sua própria estância de estudos: aí ambos trabalham até 30 h/semana."
+      },
+      "work_rights": "Até 30 horas semanais por conta alheia ou própria, automaticamente, desde que compatível com os estudos; limitado à comunidade autônoma onde estuda (e localidades limítrofes).",
+      "duration": "Igual à duração do curso (Grado 4 anos, Máster 1-2 anos), com prorrogações eletrônicas.",
+      "processing_time": "Consulado: prazo legal de 1 mês; reserve 6-8 semanas entre agendamento e retirada.",
+      "costs": [
+        {
+          "item": "Taxa de visto nacional (por pessoa)",
+          "amount": 80,
+          "currency": "EUR",
+          "per": "pessoa",
+          "source_ids": [
+            "s40"
+          ]
+        },
+        {
+          "item": "Matrícula do 1º ano em universidade pública andaluza (Grado 60 ECTS a 12,62 EUR ou Máster não habilitante 60 ECTS a 13,68 EUR), por pessoa; em Madri um extracomunitário não residente pagaria ~6.823 EUR/ano (UAM)",
+          "min": 760,
+          "max": 821,
+          "currency": "EUR",
+          "per": "pessoa",
+          "source_ids": [
+            "s73",
+            "s22",
+            "s21"
+          ]
+        }
+      ],
+      "path_to_pr": "Ao concluir o curso: modificação para residência e trabalho (art. 190, com contrato) ou residência de até 24 meses para buscar emprego/empreender (sem trabalhar). Os anos de estudante contam 50% apenas para a residência de longa duração (5 anos), não para a nacionalidade. Depois de 2 anos de RESIDÊNCIA legal e contínua, pedir nacionalidade.",
+      "years_to_citizenship": 5,
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4",
+        "s7",
+        "s22",
+        "s23",
+        "s26",
+        "s40",
+        "s71",
+        "s72",
+        "s73"
+      ],
+      "proof_of_funds": {
+        "amount": 7200,
+        "currency": "EUR",
+        "per": "pessoa",
+        "notes": "100% do IPREM (600 EUR/mês em 2026, deve seguir igual em 2027 sem novo orçamento) x 12 meses por estudante, sem contar a matrícula. Dispensável se o alojamento estiver pago de antemão.",
+        "source_ids": [
+          "s2",
+          "s15"
+        ]
+      }
+    },
+    {
+      "id": "estudo-um-familiar",
+      "name": "Um estuda, o outro vai como familiar do estudante",
+      "type": "study",
+      "fit": "media",
+      "fit_why": "Mais barato que dois cursos, mas só o estudante trabalha (30 h). Com o SMI, 30 h rendem ~1.000 EUR líquidos/mês: não sustenta 2 pessoas em cidade grande sem poupança.",
+      "requirements": [
+        "Mesmos do estudante",
+        "Meios adicionais de 75% do IPREM (450 EUR/mês) para o cônjuge",
+        "Certidão de casamento apostilada",
+        "Seguro saúde para o cônjuge"
+      ],
+      "spouse": {
+        "can_join": true,
+        "can_work": false,
+        "notes": "Familiar de estudante não tem direito a trabalhar. Quando o estudante passar a residência e trabalho, o cônjuge pode ir para reagrupação familiar (com direito a trabalhar)."
+      },
+      "work_rights": "Só o estudante: até 30 h/semana.",
+      "duration": "Vinculada à do estudante.",
+      "processing_time": "Pode ser pedido junto com o titular (estudos superiores).",
+      "costs": [
+        {
+          "item": "Taxa de visto nacional (estudante + cônjuge)",
+          "amount": 80,
+          "currency": "EUR",
+          "per": "pessoa",
+          "source_ids": [
+            "s40"
+          ]
+        },
+        {
+          "item": "Matrícula do 1º ano do estudante em universidade pública andaluza",
+          "min": 760,
+          "max": 821,
+          "currency": "EUR",
+          "per": "um",
+          "source_ids": [
+            "s73",
+            "s22"
+          ]
+        }
+      ],
+      "path_to_pr": "Igual à do estudante; o cônjuge só começa a contar residência quando passar para reagrupação familiar ou outra autorização.",
+      "years_to_citizenship": 6,
+      "source_ids": [
+        "s2",
+        "s36",
+        "s4"
+      ],
+      "proof_of_funds": {
+        "amount": 7200,
+        "currency": "EUR",
+        "per": "titular",
+        "notes": "Estudante 100% IPREM (7.200 EUR/ano) + primeiro familiar 75% IPREM (5.400 EUR/ano).",
+        "source_ids": [
+          "s2",
+          "s15"
+        ],
+        "extra_per_person": 5400
+      }
+    },
+    {
+      "id": "trabalho-contrato",
+      "name": "Residência e trabalho por conta alheia com oferta de emprego da Espanha",
+      "type": "work",
+      "fit": "baixa",
+      "fit_why": "O empregador precisa provar que não há candidato local (situação nacional de emprego) ou a vaga estar no catálogo de difícil cobertura; vagas de e-commerce/vendas quase nunca entram. Viável a partir do Brasil só com empregador muito interessado.",
+      "requirements": [
+        "Contrato com salário >= SMI ou convênio",
+        "Empresa solvente e em dia",
+        "Vaga em catálogo de difícil cobertura ou certificado de insuficiência de candidatos"
+      ],
+      "spouse": {
+        "can_join": true,
+        "can_work": true,
+        "notes": "Reagrupação familiar após renovação (ou simultânea em alguns casos); cônjuge reagrupado pode trabalhar."
+      },
+      "work_rights": "Plenos (na atividade/âmbito autorizado no primeiro ano).",
+      "duration": "1 ano inicial, renovável.",
+      "processing_time": "Meses (autorização + visto).",
+      "costs": [
+        {
+          "item": "Taxa de visto nacional no consulado (por pessoa; taxas da autorização de trabalho costumam ser do empregador)",
+          "amount": 80,
+          "currency": "EUR",
+          "per": "pessoa",
+          "source_ids": [
+            "s40"
+          ]
+        }
+      ],
+      "path_to_pr": "Residência conta desde o primeiro dia; nacionalidade após 2 anos.",
+      "years_to_citizenship": 4,
+      "source_ids": [
+        "s19"
+      ],
+      "proof_of_funds": {
+        "amount": 0,
+        "currency": "EUR",
+        "per": "titular",
+        "notes": "Sem comprovação de poupança: a exigência é o contrato/renda. Conta só a reserva para os primeiros meses.",
+        "source_ids": [
+          "s1"
+        ]
+      }
+    },
+    {
+      "id": "cartao-azul",
+      "name": "Cartão Azul UE / Profissional Altamente Qualificado",
+      "type": "work",
+      "fit": "baixa",
+      "fit_why": "Exige salário de 41.356,36 EUR brutos/ano (1,4 x ganho médio INE; 33.085,09 EUR com coeficiente 0,8 para recém-formados ou ocupações de difícil cobertura), muito acima do mercado para perfil júnior de e-commerce.",
+      "requirements": [
+        "Título superior (3+ anos) ou 5 anos de experiência",
+        "Contrato com salário >= 1,4x ganho médio (Orden PJC/44/2026)"
+      ],
+      "spouse": {
+        "can_join": true,
+        "can_work": true,
+        "notes": "Família vem junto e cônjuge trabalha."
+      },
+      "work_rights": "Plenos no posto qualificado.",
+      "duration": "Até 3 anos.",
+      "processing_time": "20 dias (UGE).",
+      "costs": [
+        {
+          "item": "Taxa de visto nacional no consulado (por pessoa; taxas da autorização de trabalho costumam ser do empregador)",
+          "amount": 80,
+          "currency": "EUR",
+          "per": "pessoa",
+          "source_ids": [
+            "s40"
+          ]
+        }
+      ],
+      "path_to_pr": "Residência conta para nacionalidade.",
+      "years_to_citizenship": 4,
+      "source_ids": [
+        "s16",
+        "s68"
+      ],
+      "proof_of_funds": {
+        "amount": 0,
+        "currency": "EUR",
+        "per": "titular",
+        "notes": "Sem comprovação de poupança: a exigência é o contrato/renda. Conta só a reserva para os primeiros meses.",
+        "source_ids": [
+          "s1"
+        ]
+      }
+    },
+    {
+      "id": "nomade-digital",
+      "name": "Teletrabalho de caráter internacional (nômade digital)",
+      "type": "digital",
+      "fit": "baixa",
+      "fit_why": "Exige 200% do SMI: 2.849 EUR/mês brutos do titular + 1.068 EUR pelo cônjuge (~3.917 EUR) em 2026; com o SMI de 2027 (RD 1013/2026) sobe para ~3.001 + 1.125 = ~4.126 EUR/mês (cerca de R$ 25 mil), pagos por empresa fora da Espanha. Só faz sentido para quem consegue um emprego remoto bem pago nesse nível.",
+      "requirements": [
+        "Vínculo de 3+ meses com empresa estrangeira ativa há 1+ ano",
+        "Título superior ou 3 anos de experiência",
+        "Renda >= 200% SMI (2.849 EUR/mês em 2026; ~3.001 EUR/mês em 2027) + 75% SMI pelo cônjuge",
+        "Seguro saúde"
+      ],
+      "spouse": {
+        "can_join": true,
+        "can_work": true,
+        "notes": "Cônjuge entra como familiar; pode trabalhar."
+      },
+      "work_rights": "Trabalho remoto para empresas estrangeiras; autônomo pode faturar até 20% para clientes espanhóis.",
+      "duration": "Visto de 1 ano; autorização de 3 anos (pedida na Espanha).",
+      "processing_time": "UGE 20 dias úteis; consulado 10 dias úteis.",
+      "costs": [
+        {
+          "item": "Taxa de visto nacional no consulado (por pessoa; taxas da autorização de trabalho costumam ser do empregador)",
+          "amount": 80,
+          "currency": "EUR",
+          "per": "pessoa",
+          "source_ids": [
+            "s40"
+          ]
+        }
+      ],
+      "path_to_pr": "É residência: conta para nacionalidade desde o início.",
+      "years_to_citizenship": 4,
+      "source_ids": [
+        "s18",
+        "s14",
+        "s70"
+      ],
+      "proof_of_funds": {
+        "amount": 0,
+        "currency": "EUR",
+        "per": "titular",
+        "notes": "Sem comprovação de poupança: a exigência é o contrato/renda. Conta só a reserva para os primeiros meses.",
+        "source_ids": [
+          "s1"
+        ]
+      }
+    },
+    {
+      "id": "busca-emprego",
+      "name": "Visto de busca de emprego (12 meses) e residência pós-estudos (24 meses)",
+      "type": "jobseek",
+      "fit": "media",
+      "fit_why": "O visto de 12 meses do exterior para filhos/netos de espanhol de origem existe no regulamento (arts. 43.2.a e 44 RD 1155/2024), mas o número de vistos, a seleção e a forma de pedir dependem da ordem anual de gestão coletiva (GECCO): as ordens de 2025 e de 2026 (Orden ISM/1547/2025) não abriram nenhuma vaga. Já a residência de 24 meses para quem conclui Grado/Máster na Espanha é uma ótima ponte após a rota de estudo.",
+      "requirements": [
+        "Exterior: ser filho/neto de espanhol de origem e haver vagas na ordem GECCO do ano; requisitos gerais do art. 38 RD 1155/2024 + os da ordem. O RD não lista os documentos, mas o vínculo tem de ser provado documentalmente (certidões de nascimento do avô ou da avó espanhol(a) de origem, do pai ou da mãe e do neto ou da neta, apostiladas e traduzidas)",
+        "Pós-estudos: ter concluído curso nível 6 MEC ou superior na Espanha com estância por estudos"
+      ],
+      "spouse": {
+        "can_join": true,
+        "can_work": false,
+        "notes": "Durante a residência de busca de emprego o titular não pode trabalhar; ao conseguir emprego, modifica para residência e trabalho."
+      },
+      "work_rights": "Não autoriza trabalhar durante a busca.",
+      "duration": "12 meses (visto) ou 24 meses improrrogáveis (pós-estudos).",
+      "processing_time": "Não informado.",
+      "costs": [
+        {
+          "item": "Taxa de visto nacional no consulado (por pessoa; taxas da autorização de trabalho costumam ser do empregador)",
+          "amount": 80,
+          "currency": "EUR",
+          "per": "pessoa",
+          "source_ids": [
+            "s40"
+          ]
+        }
+      ],
+      "path_to_pr": "A residência de busca de emprego pós-estudos é autorização de RESIDÊNCIA (Hoja 20), não estância; advogados de extranjería afirmam que conta para a nacionalidade (confirmar no caso concreto). Não permite trabalhar: ao conseguir emprego, modifica para residência e trabalho.",
+      "years_to_citizenship": 5,
+      "source_ids": [
+        "s1",
+        "s19",
+        "s4",
+        "s67"
+      ],
+      "proof_of_funds": {
+        "amount": 7200,
+        "currency": "EUR",
+        "per": "titular",
+        "notes": "Meios suficientes para o período (referência usual: 100% IPREM x 12 = 7.200 EUR); o valor exato do visto do exterior depende da ordem GECCO que abrir as vagas.",
+        "source_ids": [
+          "s15",
+          "s67"
+        ]
+      }
+    },
+    {
+      "id": "arraigos",
+      "name": "Arraigos (sociolaboral, socioformativo, social, familiar, segunda oportunidade)",
+      "type": "other",
+      "fit": "baixa",
+      "fit_why": "Exigem 2 anos de permanência e, no sociolaboral/socioformativo, situação IRREGULAR: não é rota a planejar. Segunda oportunidade só serve para quem já teve residência e perdeu. Arraigo familiar ficou restrito a pais de cidadãos UE. PP e Vox querem restringir ou suprimir arraigos a partir de 2027.",
+      "requirements": [
+        "2 anos de permanência contínua (exceto familiar)",
+        "Sem antecedentes",
+        "Não ter outra autorização ou processo aberto (RD 316/2026)"
+      ],
+      "spouse": {
+        "can_join": false,
+        "can_work": false,
+        "notes": "Não se aplica ao planejamento."
+      },
+      "work_rights": "Todos os arraigos habilitam a trabalhar.",
+      "duration": "1 ano (familiar 5 anos).",
+      "processing_time": "Variável.",
+      "costs": [],
+      "path_to_pr": "Não recomendada.",
+      "years_to_citizenship": 0,
+      "source_ids": [
+        "s1",
+        "s10",
+        "s11"
+      ],
+      "proof_of_funds": {
+        "amount": 0,
+        "currency": "EUR",
+        "per": "titular",
+        "notes": "Sem comprovação de poupança: a exigência é o contrato/renda. Conta só a reserva para os primeiros meses.",
+        "source_ids": [
+          "s1"
+        ]
+      }
+    }
+  ],
+  "costs": {
+    "pre_departure": [
+      {
+        "item": "Passaporte (renovação, se vencer antes da viagem)",
+        "min": 257.25,
+        "max": 257.25,
+        "currency": "BRL",
+        "per": "pessoa",
+        "notes": "Taxa PF comum; urgência R$ 334,42.",
+        "source_ids": [
+          "s51"
+        ]
+      },
+      {
+        "item": "Antecedentes criminais da Polícia Federal",
+        "min": 0,
+        "max": 0,
+        "currency": "BRL",
+        "per": "pessoa",
+        "notes": "Emissão gratuita no site da PF; precisa de apostila e tradução juramentada para o espanhol (consulado).",
+        "source_ids": [
+          "s40"
+        ]
+      },
+      {
+        "item": "Apostilas de Haia (certidões de nascimento e casamento em inteiro teor, antecedentes, histórico/diploma, atestado médico: ~8-12 documentos para 2 pessoas)",
+        "min": 550,
+        "max": 900,
+        "currency": "BRL",
+        "per": "familia",
+        "notes": "Emolumento SC R$ 69,33 por documento. Certidões em inteiro teor têm custo próprio no cartório (não levantado).",
+        "source_ids": [
+          "s52"
+        ]
+      },
+      {
+        "item": "Tradução juramentada para espanhol (antecedentes, certidões, históricos de Psicologia e do tecnólogo: ~10-20 laudas)",
+        "min": 600,
+        "max": 4000,
+        "currency": "BRL",
+        "per": "familia",
+        "notes": "Preço livre (R$ 60-200/lauda). Documentos em português são aceitos pelo consulado para o visto, mas universidade e nacionalidade exigem tradução.",
+        "source_ids": [
+          "s53",
+          "s40"
+        ]
+      },
+      {
+        "item": "Atestado médico (CRM + reconhecimento + apostila)",
+        "min": 150,
+        "max": 400,
+        "currency": "BRL",
+        "per": "pessoa",
+        "notes": "Estimativa do pesquisador; o consulado de Porto Alegre exige atestado com no máximo 90 dias, apostilado.",
+        "source_ids": [
+          "s71"
+        ],
+        "routes": [
+          "estudo-ambos",
+          "estudo-um-familiar",
+          "busca-emprego",
+          "nomade-digital",
+          "trabalho-contrato",
+          "cartao-azul"
+        ]
+      },
+      {
+        "item": "Seguro saúde sem copagamento (1º ano)",
+        "min": 500,
+        "max": 1000,
+        "currency": "EUR",
+        "per": "pessoa",
+        "notes": "Estimativa do pesquisador (~40-80 EUR/mês, não confirmada em fonte); exigência: seguradora autorizada na Espanha, sem copago/carência, com repatriação. Quem trabalha com alta na Seguridad Social usa o SNS.",
+        "source_ids": [
+          "s57"
+        ],
+        "routes": [
+          "estudo-ambos",
+          "estudo-um-familiar",
+          "nomade-digital",
+          "busca-emprego"
+        ]
+      },
+      {
+        "item": "Declaração de equivalência do diploma (se necessário)",
+        "min": 0,
+        "max": 166.5,
+        "currency": "EUR",
+        "per": "um",
+        "notes": "Taxa 107 = 166,50 EUR. Para Máster normalmente não é preciso (RD 822/2021 art. 18.2); quem já cursou faculdade no Brasil entra no Grado por reconhecimento de >= 30 ECTS.",
+        "source_ids": [
+          "s25",
+          "s23"
+        ],
+        "routes": [
+          "estudo-ambos",
+          "estudo-um-familiar",
+          "cartao-azul"
+        ]
+      },
+      {
+        "item": "Passagem Brasil-Espanha (só ida, a partir de São Paulo; somar trecho Navegantes/Florianópolis)",
+        "min": 2245,
+        "max": 4600,
+        "currency": "BRL",
+        "per": "pessoa",
+        "notes": "Promoção Iberia i/v SP-Madri desde R$ 3.483 (2026); faixa só ida R$ 2.245-4.600 é estimativa do pesquisador. Somar trecho Navegantes/Florianópolis.",
+        "source_ids": [
+          "s50"
+        ]
+      },
+      {
+        "item": "Gatos: microchip + antirrábica + consulta (por gato)",
+        "min": 200,
+        "max": 500,
+        "currency": "BRL",
+        "per": "gato",
+        "notes": "Estimativa do pesquisador.",
+        "source_ids": [
+          "s61"
+        ]
+      },
+      {
+        "item": "Gatos: sorologia antirrábica em laboratório aprovado pela UE (CENARGEM/Embrapa)",
+        "min": 850,
+        "max": 1750,
+        "currency": "BRL",
+        "per": "gato",
+        "notes": "Coleta >= 30 dias após vacina; embarque >= 90 dias após a coleta.",
+        "source_ids": [
+          "s61",
+          "s28"
+        ]
+      },
+      {
+        "item": "Gatos: transporte no porão Iberia Brasil-Espanha (por gato, por trecho; até 10 kg com caixa 290 EUR direto / 340 com conexão; 11-25 kg 310/360)",
+        "min": 290,
+        "max": 360,
+        "currency": "EUR",
+        "per": "gato",
+        "notes": "Gato de 5-8 kg + caixa passa do limite de 8 kg da cabine. CVI/e-CVI é gratuito (Vigiagro).",
+        "source_ids": [
+          "s69",
+          "s30",
+          "s29"
+        ]
+      },
+      {
+        "item": "Gatos: caixa de transporte IATA (por gato)",
+        "min": 300,
+        "max": 700,
+        "currency": "BRL",
+        "per": "gato",
+        "notes": "Estimativa do pesquisador.",
+        "source_ids": [
+          "s30"
+        ]
+      }
+    ],
+    "arrival": [
+      {
+        "item": "TIE (cartão de estrangeiro)",
+        "min": 16.08,
+        "max": 16.08,
+        "currency": "EUR",
+        "per": "pessoa",
+        "notes": "Pedir em até 1 mês após entrar.",
+        "source_ids": [
+          "s55",
+          "s40"
+        ]
+      },
+      {
+        "item": "Caução do aluguel (fiança 1 mês + garantia adicional até 2 meses), apartamento 2 quartos em Valência/Sevilha",
+        "min": 930,
+        "max": 3500,
+        "currency": "EUR",
+        "per": "familia",
+        "notes": "Muitos proprietários pedem também seguro de inadimplência ou aval bancário.",
+        "source_ids": [
+          "s62",
+          "s33"
+        ]
+      },
+      {
+        "item": "Empadronamiento, NIE e conta bancária",
+        "min": 0,
+        "max": 9.84,
+        "currency": "EUR",
+        "per": "pessoa",
+        "notes": "Padrón é gratuito; NIE avulso 9,84 EUR (o estudante recebe NIE com a TIE).",
+        "source_ids": [
+          "s55"
+        ]
+      },
+      {
+        "item": "DELE A2 + CCSE (antes de pedir a nacionalidade)",
+        "min": 215,
+        "max": 240,
+        "currency": "EUR",
+        "per": "pessoa",
+        "notes": "CCSE 85 EUR (Instituto Cervantes) + DELE A2 ~130-155 EUR (preço varia por centro). Revalidação: antes 223 fixo.",
+        "source_ids": [
+          "s75",
+          "s54"
+        ]
+      },
+      {
+        "item": "Taxa do pedido de nacionalidade",
+        "min": 104.05,
+        "max": 104.05,
+        "currency": "EUR",
+        "per": "pessoa",
+        "notes": "Modelo 790-026.",
+        "source_ids": [
+          "s6"
+        ]
+      },
+      {
+        "item": "Reserva: aluguel dos primeiros 4 meses (2 quartos ~70 m2, Sevilha a Valência)",
+        "min": 3720,
+        "max": 4640,
+        "currency": "EUR",
+        "per": "familia",
+        "reserve": true,
+        "notes": "930-1.160 EUR/mês (13,3-16,5 EUR/m2) x 4 meses (emergency_months). Na rota de estudo, a comprovação financeira (14.400 EUR para dois) cobre isto.",
+        "source_ids": [
+          "s33",
+          "s60"
+        ]
+      },
+      {
+        "item": "Reserva: custo de vida de 2 pessoas sem aluguel nos primeiros 4 meses",
+        "min": 4720,
+        "max": 5840,
+        "currency": "EUR",
+        "per": "familia",
+        "reserve": true,
+        "notes": "1.180 (Sevilha, estimado) a 1.460 EUR/mês (Madri) x 4 meses.",
+        "source_ids": [
+          "s56",
+          "s59"
+        ]
+      }
+    ],
+    "proof_of_funds": {
+      "amount": 7200,
+      "currency": "EUR",
+      "per": "pessoa",
+      "notes": "Padrão (rota de estudo para os dois): 100% IPREM (600 EUR/mês em 2026) x 12 por estudante = 14.400 EUR para 2 pessoas, além da matrícula. Um estudante + cônjuge familiar: 12.600 EUR/ano (ver rota). Rotas de trabalho não exigem poupança (proof_of_funds da rota = 0). IPREM congelado desde 2023; sem orçamento de 2027 deve seguir em 600.",
+      "source_ids": [
+        "s2",
+        "s15"
+      ]
+    },
+    "emergency_months": 4
+  },
+  "cities": [
+    {
+      "name": "Sevilha",
+      "why": "Universidade de Sevilha sem sobretaxa para extracomunitários (Psicologia barata), aluguel mais baixo entre as grandes, espanhol sem segunda língua cooficial, polo de serviços e turismo.",
+      "climate": "Verões muito quentes (40 C+), invernos amenos.",
+      "rent_1br": 700,
+      "rent_2br": 930,
+      "living_couple_ex_rent": 1180,
+      "currency": "EUR",
+      "ratings": {
+        "custo": 8,
+        "qualidade_vida": 7,
+        "trabalho": 5,
+        "clima": 6,
+        "seguranca": 7
+      },
+      "source_ids": [
+        "s60",
+        "s59",
+        "s22"
+      ]
+    },
+    {
+      "name": "Valência",
+      "why": "Equilíbrio entre custo, praia, tamanho e mercado de trabalho; ecossistema de startups/e-commerce. Atenção: valenciano é cooficial e a universidade pública cobra +50% a extracomunitários sem residência.",
+      "climate": "Mediterrâneo ameno, verão úmido.",
+      "rent_1br": 900,
+      "rent_2br": 1160,
+      "living_couple_ex_rent": 1280,
+      "currency": "EUR",
+      "ratings": {
+        "custo": 6,
+        "qualidade_vida": 8,
+        "trabalho": 6,
+        "clima": 9,
+        "seguranca": 8
+      },
+      "source_ids": [
+        "s33",
+        "s56",
+        "s22"
+      ]
+    },
+    {
+      "name": "Málaga",
+      "why": "Polo tecnológico em crescimento (Málaga TechPark), turismo e imobiliário fortes (bom para vendas/corretagem), Andaluzia (Universidade de Málaga: a sobretaxa para extracomunitários depende de entregar a autorização de estância por estudos à secretaria no prazo).",
+      "climate": "O mais ameno da Espanha continental.",
+      "rent_1br": 900,
+      "rent_2br": 1170,
+      "living_couple_ex_rent": 1260,
+      "currency": "EUR",
+      "ratings": {
+        "custo": 5,
+        "qualidade_vida": 8,
+        "trabalho": 6,
+        "clima": 10,
+        "seguranca": 8
+      },
+      "source_ids": [
+        "s33",
+        "s56",
+        "s22"
+      ]
+    },
+    {
+      "name": "Madri",
+      "why": "Maior mercado de trabalho (e-commerce, marketing, imobiliário), salários 10-15% acima da média; mas aluguel mais caro e universidade pública cobra ~6,7x a extracomunitário sem residência.",
+      "climate": "Continental: verão quente e seco, inverno frio.",
+      "rent_1br": 1200,
+      "rent_2br": 1640,
+      "living_couple_ex_rent": 1460,
+      "currency": "EUR",
+      "ratings": {
+        "custo": 3,
+        "qualidade_vida": 8,
+        "trabalho": 9,
+        "clima": 6,
+        "seguranca": 8
+      },
+      "source_ids": [
+        "s33",
+        "s56",
+        "s21"
+      ]
+    }
+  ],
+  "jobs": {
+    "summary": "Desemprego de 10,18% (3T/2026), muito maior entre jovens (~23% abaixo de 25 anos) e na Andaluzia (~15%). E-commerce, marketing digital e gestão de marketplaces (Amazon, Shopify, PrestaShop, Google/Meta Ads) têm demanda real, sobretudo em Madri, Barcelona, Valência e Málaga, mas exigem espanhol fluente; inglês ajuda muito. Vendas e imobiliário contratam com fixo baixo + comissão. Trabalhos de entrada (hotelaria, comércio, logística, telemarketing) pagam perto do SMI.",
+    "unemployment": {
+      "value": 10.18,
+      "date": "2026-T3",
+      "source_ids": [
+        "s37"
+      ]
+    },
+    "minimum_wage": {
+      "amount": 1221,
+      "period": "mes",
+      "currency": "EUR",
+      "source_ids": [
+        "s14"
+      ]
+    },
+    "roles": [
+      {
+        "role": "Trabalho de entrada (comércio, hotelaria, armazém) em jornada completa",
+        "level": "entrada",
+        "gross_month_min": 1424.5,
+        "gross_month_max": 1550,
+        "net_month": 1288,
+        "currency": "EUR",
+        "notes": "SMI 17.094 EUR/ano (em 12 pagas = 1.424,50). Líquido ~15.460/ano.",
+        "source_ids": [
+          "s14",
+          "s35"
+        ]
+      },
+      {
+        "role": "Estudante 30 h/semana no SMI",
+        "level": "entrada",
+        "gross_month_min": 1068,
+        "gross_month_max": 1068,
+        "net_month": 1000,
+        "currency": "EUR",
+        "notes": "75% de 17.094 = 12.820 EUR/ano bruto; IRPF quase nulo.",
+        "source_ids": [
+          "s14",
+          "s3"
+        ]
+      },
+      {
+        "role": "Assistente/analista júnior de e-commerce ou marketing digital (marketplaces, Ads)",
+        "level": "perfil",
+        "gross_month_min": 1667,
+        "gross_month_max": 2333,
+        "net_month": 1600,
+        "currency": "EUR",
+        "notes": "20.000-28.000 EUR/ano bruto; líquido ~1.445 (20 mil) a ~1.818 (28 mil) por mês em 12 pagas; ver raw.md.",
+        "source_ids": [
+          "s31"
+        ]
+      },
+      {
+        "role": "Agente imobiliário / comercial júnior (fixo + comissão)",
+        "level": "perfil",
+        "gross_month_min": 1250,
+        "gross_month_max": 2000,
+        "net_month": 1300,
+        "currency": "EUR",
+        "notes": "15.000-24.000 EUR/ano no início; muito variável. A profissão de agente imobiliário não é regulada em nível nacional (Catalunha exige registro AICAT).",
+        "source_ids": [
+          "s32"
+        ]
+      }
+    ],
+    "tax_notes": "IRPF progressivo (19% a 47% somando escala estatal e autonômica); Seguridad Social do trabalhador ~6,5%. 14 pagas por ano é o padrão (2 extras em junho e dezembro). Residentes fiscais declaram renda mundial; quem trabalha remoto para empresa estrangeira precisa planejar tributação.",
+    "shortage_lists": "Catálogo de Ocupaciones de Difícil Cobertura (SEPE, trimestral, por província) cobre sobretudo marinha mercante, desporto e alguns técnicos; e-commerce/vendas não costumam constar."
+  },
+  "purchasing_power": {
+    "car_new": {
+      "model": "Dacia Sandero Essential TCe 100 (carro mais vendido em 2026)",
+      "price": 14490,
+      "currency": "EUR",
+      "source_ids": [
+        "s45"
+      ]
+    },
+    "car_used": {
+      "model": "SEAT Ibiza usado (~5-6 anos, ~77 mil km)",
+      "price": 10538,
+      "currency": "EUR",
+      "source_ids": [
+        "s46"
+      ]
+    },
+    "home": {
+      "desc": "Apartamento usado de 70 m2 ao preço médio nacional (2.955 EUR/m2); em Madri capital (6.427 EUR/m2) sairia ~450 mil EUR",
+      "city": "Média Espanha (referência para Sevilha/Valência)",
+      "price": 206850,
+      "currency": "EUR",
+      "source_ids": [
+        "s34"
+      ]
+    },
+    "mortgage": {
+      "down_payment_pct": 20,
+      "rate_pct": 2.9,
+      "max_years": 30,
+      "foreigners": "Residentes financiam até ~80% do valor (entrada de 20% + ~10% de impostos e custos); não residentes até 50-70%. Parcela até ~30-35% da renda líquida, quitar antes dos 75 anos. Juro médio das novas hipotecas 2,90% (abr/2026, INE).",
+      "source_ids": [
+        "s47",
+        "s48"
+      ]
+    },
+    "travel": [
+      {
+        "desc": "Fim de semana em Porto, Budapeste ou Praga (voo low cost + hotel + comida), por pessoa",
+        "cost": 350,
+        "currency": "EUR",
+        "source_ids": [
+          "s49"
+        ]
+      },
+      {
+        "desc": "Fim de semana em Paris ou Londres, por pessoa",
+        "cost": 500,
+        "currency": "EUR",
+        "source_ids": [
+          "s49"
+        ]
+      },
+      {
+        "desc": "Voo ida e volta Madri-Roma em low cost, por pessoa",
+        "cost": 55,
+        "currency": "EUR",
+        "source_ids": [
+          "s49"
+        ]
+      },
+      {
+        "desc": "Visita ao Brasil: passagem ida e volta São Paulo-Madri em promoção, por pessoa",
+        "cost": 3483,
+        "currency": "BRL",
+        "source_ids": [
+          "s50"
+        ]
+      }
+    ]
+  },
+  "safety": {
+    "summary": "Espanha é um país seguro: criminalidade convencional na faixa mais baixa da série histórica (40,5 delitos por mil habitantes no 1T/2026). O problema prático são furtos e batedores de carteira em centros turísticos (Barcelona, Madri), golpes online e ocupação de imóveis. Homicídios e agressões sexuais subiram em 2026, mas partindo de níveis baixos.",
+    "indicators": [
+      {
+        "name": "Taxa de criminalidade convencional",
+        "value": "40,5 delitos por 1.000 habitantes",
+        "date": "2026-T1",
+        "source_ids": [
+          "s38"
+        ]
+      },
+      {
+        "name": "Taxa de cibercriminalidade",
+        "value": "10,0 delitos por 1.000 habitantes",
+        "date": "2026-T1",
+        "source_ids": [
+          "s38"
+        ]
+      },
+      {
+        "name": "Variação de homicídios e assassinatos consumados",
+        "value": "+10,6% sobre 1T/2025",
+        "date": "2026-T1",
+        "source_ids": [
+          "s38"
+        ]
+      }
+    ]
+  },
+  "culture": [
+    {
+      "title": "Trabalho",
+      "text": "Contratos têm 14 pagas (extras em junho e dezembro). Jornada típica de 40 h, muitas vezes partida (manhã + tarde com pausa longa para almoço); verão com 'jornada intensiva' em algumas empresas. Hierarquia mais formal que no Brasil em empresas tradicionais; startups são informais. Indicação (contactos) pesa muito: LinkedIn e InfoJobs são os principais canais."
+    },
+    {
+      "title": "Horários e vida social",
+      "text": "Almoço entre 14h e 15h30 e jantar depois das 21h. Comércio pequeno fecha na hora da siesta e aos domingos. A vida social acontece na rua, em bares e terraços; é comum dividir a conta. Agosto é mês de férias e muita coisa para."
+    },
+    {
+      "title": "Burocracia",
+      "text": "Quase tudo depende de 'cita previa' (agendamento) e de certificado digital/Cl@ve. Empadronar-se na prefeitura é o primeiro passo para quase tudo (saúde, escola, prova de residência). Guarde cópias de todos os comprovantes de entrega e acompanhe notificações pela DEHú."
+    },
+    {
+      "title": "Idioma no dia a dia",
+      "text": "Espanhol é parecido com o português, mas o 'portunhol' não basta para trabalho, faculdade e DELE. Na Catalunha, Comunidade Valenciana, Galícia e País Vasco há línguas cooficiais: em Barcelona muitas aulas e vagas públicas pedem catalão. Andaluzia e Madri funcionam só em espanhol."
+    },
+    {
+      "title": "Comunidade brasileira e latino-americana",
+      "text": "Há centenas de milhares de latino-americanos e uma comunidade brasileira ativa em Madri, Barcelona, Valência e Málaga (grupos de WhatsApp/Facebook, igrejas, associações). Útil para os primeiros contatos, mas é onde mais circulam golpes de 'despachantes' e 'citas' vendidas."
+    },
+    {
+      "title": "Moradia",
+      "text": "Oferta escassa e concorrida: proprietários pedem contrato de trabalho, folhas de pagamento e às vezes seguro de inadimplência; estudantes costumam alugar quartos primeiro. Desconfie de anúncios que pedem sinal antes da visita."
+    },
+    {
+      "title": "Costumes",
+      "text": "Cumprimento com dois beijos no rosto entre conhecidos; pontualidade mais flexível no social, não no trabalho. Espanhóis falam alto e direto, o que não é grosseria. Respeitar fila, silêncio noturno em prédios e regras de reciclagem."
+    }
+  ],
+  "laws": [
+    {
+      "title": "TIE e NIE",
+      "text": "Quem fica mais de 6 meses precisa pedir a TIE (cartão de estrangeiro) em até 1 mês após entrar; o NIE é o número de identificação para tudo (contrato, banco, impostos).",
+      "source_ids": [
+        "s40",
+        "s55"
+      ]
+    },
+    {
+      "title": "Empadronamiento",
+      "text": "Registrar o endereço no padrón municipal é obrigatório e gratuito; o histórico do padrón prova residência contínua (nacionalidade, saúde, escola).",
+      "source_ids": [
+        "s6"
+      ]
+    },
+    {
+      "title": "Limite de 30 horas do estudante",
+      "text": "Estudante de ensino superior trabalha até 30 h/semana; ultrapassar o limite é causa de extinção da autorização. O trabalho fica limitado à comunidade autônoma onde estuda.",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    {
+      "title": "Familiar de estudante não trabalha",
+      "text": "O cônjuge que entra como familiar de estudante pode residir, mas não tem autorização de trabalho. Trabalhar sem autorização pode gerar multa, expulsão e bloquear a futura nacionalidade.",
+      "source_ids": [
+        "s36",
+        "s2"
+      ]
+    },
+    {
+      "title": "Residência legal e contínua para a nacionalidade",
+      "text": "Só conta tempo com autorização de RESIDÊNCIA (não estância de estudos). Ausências longas, renovação feita fora do prazo ou meses irregulares podem zerar o prazo de 2 anos. Antecedentes criminais e multas afetam a 'buena conducta cívica'.",
+      "source_ids": [
+        "s5",
+        "s6",
+        "s7"
+      ]
+    },
+    {
+      "title": "Impostos (IRPF)",
+      "text": "Quem passa mais de 183 dias no ano na Espanha é residente fiscal e declara renda mundial (declaração anual entre abril e junho). Trabalho remoto para empresa brasileira enquanto mora na Espanha gera obrigação fiscal espanhola.",
+      "source_ids": [
+        "s64"
+      ]
+    },
+    {
+      "title": "CNH brasileira",
+      "text": "Há acordo Brasil-Espanha de troca de carteiras: a CNH vale até 6 meses após obter residência legal; depois é preciso fazer o 'canje' na DGT (sem exame para categoria B). Dirigir depois do prazo sem canje é dirigir sem habilitação.",
+      "source_ids": [
+        "s41"
+      ]
+    },
+    {
+      "title": "Aluguel",
+      "text": "Lei de Arrendamentos Urbanos: fiança legal de 1 mês e garantias adicionais limitadas a 2 meses; contratos de moradia duram até 5 anos (7 se o locador for empresa) por prorrogação obrigatória. Exija contrato escrito e recibos.",
+      "source_ids": [
+        "s62"
+      ]
+    },
+    {
+      "title": "Saúde",
+      "text": "Estudante precisa de seguro privado sem copagamento durante toda a estância; quem trabalha com alta na Seguridad Social tem o SNS público. Após 1 ano de residência é possível o Convenio Especial (~60 EUR/mês).",
+      "source_ids": [
+        "s57",
+        "s58"
+      ]
+    },
+    {
+      "title": "Animais de estimação",
+      "text": "Gatos entram com microchip, antirrábica, sorologia e certificado oficial, por aeroporto designado e declarando à Guardia Civil. Na Espanha, a Lei 7/2023 de bem-estar animal exige identificação/registro e proíbe abandono e deixar animais sozinhos por longos períodos.",
+      "source_ids": [
+        "s27",
+        "s65"
+      ]
+    },
+    {
+      "title": "Documentos a portar",
+      "text": "Leve a TIE (ou passaporte + resguardo) sempre; a polícia pode pedir identificação. Guarde cópias da autorização e do padrón.",
+      "source_ids": [
+        "s40"
+      ]
+    },
+    {
+      "title": "Drogas e álcool",
+      "text": "Consumo ou posse de drogas em via pública é infração administrativa com multas altas (Lei de Segurança Cidadã); beber na rua é proibido em muitas cidades. Limite de álcool ao volante 0,5 g/l (0,3 para condutores novatos e profissionais).",
+      "source_ids": [
+        "s66"
+      ]
+    }
+  ],
+  "health_family": {
+    "health": "Sistema Nacional de Saúde público e universal para residentes com alta na Seguridad Social e familiares; estudantes precisam de seguro privado sem copagamento. Após 1 ano de residência, Convenio Especial público (~60 EUR/mês). Qualidade boa, com filas para especialistas.",
+    "parental_leave": "19 semanas remuneradas a 100% para cada progenitor (32 para famílias monoparentais), intransferíveis; 2 delas flexíveis até a criança completar 8 anos. Há proposta do governo de ampliar para 20 semanas (pode mudar com o novo governo).",
+    "childcare_school": "Escola pública gratuita de 3 a 16 anos (educação infantil de 3-6 gratuita); creches 0-3 anos com vagas públicas limitadas e gratuidade crescente em várias comunidades (Madri, Andaluzia, Galícia, entre outras).",
+    "psychology_study": "Grado em Psicologia (240 ECTS, 4 anos) em universidades públicas; para atuar em saúde é preciso o Máster en Psicología General Sanitaria (habilitante). Preço por crédito para extracomunitário sem residência varia muito: Madri cobra preço de 4ª matrícula (~6.823 EUR/ano em Psicologia na UAM), Valência +50%, Sevilha e Granada sem sobretaxa (~12,62 EUR/crédito, ~760 EUR/ano). Quem já cursou parte no Brasil pode ser admitido por reconhecimento de >= 30 ECTS. Aulas em espanhol: é preciso B2/C1 antes de começar. Ao ter residência, passa a pagar preço de residente.",
+    "source_ids": [
+      "s39",
+      "s58",
+      "s21",
+      "s22",
+      "s26"
+    ]
+  },
+  "pets": {
+    "summary": "Sem quarentena, mas processo de 4+ meses: Brasil não está na lista de países de baixo risco de raiva, então os gatos precisam de microchip, vacina antirrábica, sorologia em laboratório aprovado pela UE e esperar 3 meses após a coleta. Com 5-8 kg cada, provavelmente viajam no porão (limite de cabine de 8 kg com a caixa).",
+    "quarantine": "Nenhuma, se toda a documentação estiver correta; animal irregular pode ser devolvido ou isolado às custas do dono.",
+    "steps": [
+      "Microchip ISO 11784/11785 (antes ou no mesmo dia da antirrábica)",
+      "Vacina antirrábica (após o chip) e manter reforços em dia",
+      "Sorologia (FAVN) em laboratório aprovado pela UE (no Brasil: CENARGEM/Embrapa), coleta >= 30 dias após a vacina; resultado >= 0,5 UI/ml",
+      "Esperar no mínimo 3 meses (90 dias) entre a coleta e a viagem/emissão do certificado (regra reforçada desde 22/04/2026)",
+      "Atestado de saúde e pedido de e-CVI pelo veterinário habilitado no gov.br; Vigiagro emite o CVI (gratuito) nos dias anteriores ao voo",
+      "Declaração de não comercialidade (até 5 animais), certificado em espanhol no modelo UE",
+      "Reservar o transporte dos gatos com a companhia (porão ou carga) e comprar caixas IATA",
+      "Entrar por aeroporto designado (Madri-Barajas, Barcelona, Málaga, Valência etc.) e declarar à Guardia Civil",
+      "Na Espanha: registrar os gatos no registro autonômico de animais e com veterinário local"
+    ],
+    "costs": [
+      {
+        "item": "Sorologia antirrábica (por gato)",
+        "min": 850,
+        "max": 1750,
+        "currency": "BRL",
+        "source_ids": [
+          "s61"
+        ]
+      },
+      {
+        "item": "Microchip + vacina + consulta (por gato, estimativa)",
+        "min": 200,
+        "max": 500,
+        "currency": "BRL",
+        "source_ids": [
+          "s61"
+        ]
+      },
+      {
+        "item": "Transporte no porão Iberia, zona América (por gato, por trecho)",
+        "min": 290,
+        "max": 360,
+        "currency": "EUR",
+        "source_ids": [
+          "s69"
+        ]
+      },
+      {
+        "item": "Cabine Iberia, zona América (só se gato + caixa <= 8 kg), por trecho",
+        "min": 180,
+        "max": 200,
+        "currency": "EUR",
+        "source_ids": [
+          "s69"
+        ]
+      }
+    ],
+    "source_ids": [
+      "s27",
+      "s28",
+      "s29",
+      "s30",
+      "s61",
+      "s69"
+    ]
+  },
+  "consultancies": {
+    "regulation": "Na Espanha, aconselhamento jurídico e defesa em processos (recursos, contencioso) são reservados a advogados colegiados (abogados) inscritos em um Colegio de la Abogacía. Gestores administrativos colegiados e graduados sociales colegiados também podem apresentar trâmites de estrangeiria como representantes profissionais (graduados sociales atuam forte em direito laboral e Seguridad Social). Qualquer pessoa pode se representar sozinha: os pedidos são feitos de graça nas sedes eletrônicas (Mercurio, Justiça) e não exigem intermediário. 'Consultorias de imigração' e 'assessores' sem colegiação não têm regulação própria.",
+    "how_to_verify": [
+      "Peça nome completo e número de colegiado e confira no Censo General de Letrados (Consejo General de la Abogacía) ou no site do colégio local",
+      "Para gestores, confira no Colegio Oficial de Gestores Administrativos da província; para graduados sociales, no colégio provincial",
+      "Exija orçamento por escrito (hoja de encargo) com honorários e o que está incluído; desconfie de 'garantia de aprovação'",
+      "Nunca pague por 'cita previa': as citas oficiais são gratuitas",
+      "Confirme qualquer regra no site do Ministério de Inclusão (hojas informativas) ou do Ministério da Justiça antes de pagar"
+    ],
+    "entities": [
+      {
+        "name": "Censo General de Letrados (Consejo General de la Abogacía Española)",
+        "kind": "registro",
+        "url": "https://www.abogacia.es/servicios/colegio/censo-general-de-letrados",
+        "notes": "Verificar se o advogado é colegiado e ativo."
+      },
+      {
+        "name": "Ministerio de Inclusión, Seguridad Social y Migraciones - hojas informativas",
+        "kind": "orgao-oficial",
+        "url": "https://www.inclusion.gob.es/web/migraciones/w/estancia-por-estudios",
+        "notes": "Requisitos oficiais de cada autorização."
+      },
+      {
+        "name": "Ministerio de Justicia - nacionalidade por residência",
+        "kind": "orgao-oficial",
+        "url": "https://www.mjusticia.gob.es/ciudadania/tramites/solicitud-nacionalidad-espanola-residencia",
+        "notes": "Requisitos e taxa oficiais."
+      },
+      {
+        "name": "Consulado-Geral da Espanha (Brasil) - vistos",
+        "kind": "orgao-oficial",
+        "url": "https://www.exteriores.gob.es/Consulados/saopaulo/pt/ServiciosConsulares/Paginas/Visado-de-estudios.aspx",
+        "notes": "Santa Catarina é atendida pelo Consulado-Geral em Porto Alegre (só residentes de RS e SC pedem visto lá).",
+        "source_ids": [
+          "s71"
+        ]
+      },
+      {
+        "name": "Turno de oficio / Serviços de Orientação Jurídica para estrangeiros dos Colegios de Abogados",
+        "kind": "associacao",
+        "url": "https://www.abogacia.es/servicios/colegio/censo-general-de-letrados",
+        "notes": "Muitos colégios mantêm serviço gratuito de orientação a estrangeiros."
+      },
+      {
+        "name": "Escritórios privados de estrangeiria (ex.: os citados nas fontes deste dossiê)",
+        "kind": "empresa",
+        "url": "https://www.abogacia.es/servicios/colegio/censo-general-de-letrados",
+        "notes": "Não é recomendação: escolher pelo número de colegiado verificado e orçamento escrito."
+      }
+    ],
+    "scam_alerts": [
+      "Venda de 'citas previas' de estrangeiria (obtidas com bots ou falsas) por WhatsApp; a Polícia Nacional desarticulou grupos e prendeu golpistas em 2026",
+      "Falsos 'especialistas' que cobram 3.000-5.000 EUR por trâmites que nunca apresentam",
+      "Venda de contratos de trabalho falsos para conseguir residência: além de golpe, é crime e pode levar a expulsão",
+      "Anúncios de aluguel que pedem sinal antes da visita ou documentos pessoais",
+      "Promessas de 'visto garantido' ou de que tempo de estudante conta para a nacionalidade"
+    ]
+  },
+  "citizenship": {
+    "years": 2,
+    "requirements": [
+      "2 anos de residência LEGAL, contínua e imediatamente anterior ao pedido (art. 22.1 e 22.3 CC, regra para nacionais de origem de países ibero-americanos, incluindo Brasil); tempo em estância por estudos NÃO conta (jurisprudência do Supremo/Audiência Nacional, mantida com o RD 1155/2024: os 50% do tempo de estudante só valem para a residência de longa duração); a residência de até 24 meses para busca de emprego após o curso É residência e, segundo advogados, conta",
+      "Cenário especial: o neto ou a neta nascido(a) fora da Espanha de avô ou avó 'originariamente espanhol(a)' precisa de só 1 ano de residência legal (art. 22.2.f CC), mesmo que o avô ou a avó tenha perdido a nacionalidade depois; exige provar a ascendência com certidões (nascimento do avô ou da avó espanhol(a), do pai ou da mãe e do neto ou da neta, apostiladas/traduzidas). Cônjuge: 1 ano de residência se, ao pedir, estiver casado há 1 ano com espanhol(a) (art. 22.2.d); como a lei não diz se o cônjuge precisa ter sido espanhol durante todo esse ano, a leitura prudente conta o ano a partir da aquisição pelo neto ou pela neta — e o cônjuge também pode usar os 2 anos do art. 22.1, o que vier primeiro. Estância de estudante não conta nem para o prazo de 1 ano",
+      "DELE A2 (ou superior) e CCSE do Instituto Cervantes (brasileiros não são isentos do DELE): CCSE 85 EUR; DELE A2 ~130-155 EUR conforme o centro",
+      "Boa conduta cívica: antecedentes do Brasil e da Espanha limpos",
+      "Certidão de nascimento e antecedentes criminais apostilados e traduzidos; TIE e passaporte",
+      "Taxa de 104,05 EUR; tramitação legal de 1 ano, real de 12-24 meses; jura em até 180 dias após a concessão",
+      "Dupla nacionalidade: a Espanha não exige renúncia de nacionalidade ibero-americana e a Constituição brasileira (desde a EC 131/2023) não retira a nacionalidade de quem se naturaliza",
+      "Risco: PP venceu as eleições de 29/11/2026 e PP+Vox têm maioria absoluta; o PP promete nova Lei de Nacionalidade mais exigente (mais requisitos, perda por delitos graves) e Vox quer acabar com 'pasarelas rápidas', sem prazos definidos. Em 04/12/2026 o governo ainda não estava formado; nada muda até uma lei ser publicada no BOE. Quem já cumprir os requisitos deve pedir logo"
+    ],
+    "dual_allowed": true,
+    "source_ids": [
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s11",
+      "s12",
+      "s13",
+      "s54",
+      "s63",
+      "s67",
+      "s72",
+      "s74",
+      "s75"
+    ],
+    "note": "1 ano para o neto ou a neta de avô ou avó espanhol(a) de origem (art. 22.2.f do Código Civil); tempo como estudante não conta"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Real Decreto 1155/2024 - Reglamento de Extranjería (texto consolidado)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-24099",
+      "publisher": "BOE",
+      "kind": "oficial",
+      "topic": "vistos/arraigo",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Preâmbulo: arraigos com permanência de 2 anos (exceto familiar), arraigo familiar limitado a pais de cidadãos UE; art. 127.b) 2 anos contínuos; art. 56 familiares de estudantes. Revalidação: Arts. 43-44 (visto de busca de emprego para filhos/netos de espanhol de origem) conferidos no BOE."
+    },
+    {
+      "id": "s2",
+      "title": "Hoja 1 - Estancia de larga duración para estudios superiores. Familiares. Prórroga",
+      "url": "https://www.inclusion.gob.es/web/migraciones/w/estancia-por-estudios",
+      "publisher": "Ministerio de Inclusión, Seguridad Social y Migraciones",
+      "kind": "oficial",
+      "topic": "visto estudante",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Meios: 100% IPREM/mês titular; 75% IPREM 1º familiar; 50% demais; seguro; antecedentes se >6 meses; pedido 2 meses antes do curso. Revalidação: 100% IPREM/mês por estudante; 75% IPREM para o 1º familiar; custos de estudo não contam (Hoja 1, aberta 04/12/2026)."
+    },
+    {
+      "id": "s3",
+      "title": "Hoja 4 bis - Acceso al empleo de titulares de estancia por estudios",
+      "url": "https://www.inclusion.gob.es/web/migraciones/w/hoja-4-bis-acceso-al-empleo-de-las-personas-titulares-de-una-autorizacion-de-estancia-de-larga-duracion-por-estudios-movilidad-de-alumnos-servicios-de-voluntariado-o-actividades-formativas",
+      "publisher": "Ministerio de Inclusión",
+      "kind": "oficial",
+      "topic": "trabalho estudante",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Estudos superiores: trabalho por conta própria/alheia automático até 30 h/semana; limitado à comunidade autônoma (e limítrofes). Revalidação: 30 h/semana, limitado à comunidade autônoma (e limítrofes); confirmado."
+    },
+    {
+      "id": "s4",
+      "title": "Hoja 58 - Modificaciones desde estancia por estudios",
+      "url": "https://www.inclusion.gob.es/web/migraciones/w/58.-modificaciones-desde-autorizaciones-de-estancia-por-estudios-superiores-ensenanza-secundaria-actividades-formativas-o-formacion-sanitaria-especializada",
+      "publisher": "Ministerio de Inclusión",
+      "kind": "oficial",
+      "topic": "estudante->residência",
+      "checked_at": "2026-12-04",
+      "verification": "corrigido",
+      "notes": "Modificação para residência e trabalho; residência para busca de emprego/empreender até 24 meses (nível 6 MEC, sem direito a trabalhar); familiares em estância podem passar a reagrupação. Revalidação: URL antiga dava 404; atualizada para a Hoja 58 vigente. Confirma residência de até 24 meses improrrogáveis para busca de emprego após título nível 6."
+    },
+    {
+      "id": "s5",
+      "title": "Código Civil, arts. 22 a 24 (nacionalidade)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763",
+      "publisher": "BOE",
+      "kind": "oficial",
+      "topic": "cidadania",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Art. 22.1: 10 anos geral; 2 anos para nacionais de origem de países ibero-americanos; art. 24: aquisição de nacionalidade ibero-americana não faz perder a espanhola. Revalidação: Art. 22.1 (2 anos ibero-americanos), 22.2.d (1 ano casado com espanhol/a) e 22.2.f (1 ano, nascido fora de neto de avô/avó originariamente espanhol) e 22.3 (residência legal, contínua, imediatamente anterior) conferidos no BOE."
+    },
+    {
+      "id": "s6",
+      "title": "Solicitud de nacionalidad española por residencia",
+      "url": "https://www.mjusticia.gob.es/ciudadania/tramites/solicitud-nacionalidad-espanola-residencia",
+      "publisher": "Ministerio de Justicia",
+      "kind": "oficial",
+      "topic": "cidadania",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Taxa 104,05 EUR; documentos: TIE, passaporte, certidão de nascimento legalizada e traduzida, antecedentes do país de origem, diplomas DELE e CCSE. Revalidação: Taxa 790-026 = 104,05 EUR conferida."
+    },
+    {
+      "id": "s7",
+      "title": "Tiempo de estudiante para nacionalidad: ¿cuenta?",
+      "url": "https://nacionalizate.es/tiempo-de-estudiante-para-nacionalidad",
+      "publisher": "Nacionalízate (escritório)",
+      "kind": "secundaria",
+      "topic": "cidadania",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Afirma que estância por estudos não conta para nacionalidade; art. 176.a RD 1155/2024 conta 50% só para residência de longa duração UE. Lido pelo trecho da busca; confirmado por outras fontes secundárias (romuloparraabogado, visagrad). Revalidação: Confirma: estância por estudos não conta para nacionalidade; 50% só para longa duração (art. 176.a RD 1155/2024)."
+    },
+    {
+      "id": "s8",
+      "title": "Nacionalidad española: 243.206 solicitudes pendientes (30/09/2026)",
+      "url": "https://infomigrante.es/2026/11/09/nacionalidad-espanola-solicitudes-pendientes-2026",
+      "publisher": "Infomigrante.es",
+      "kind": "secundaria",
+      "topic": "cidadania - prazos",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Cita estatística do Ministério da Justiça: 243.206 pendentes; 200.278 concessões e 20.266 denegações jan-set/2026; prazo legal 1 ano. Revalidação: 243.206 pendentes em 30/09/2026 confirmado."
+    },
+    {
+      "id": "s9",
+      "title": "Tiempos de resolución Nacionalidad por residencia enero 2026",
+      "url": "https://igabogadosextranjeria.com/tiempos-de-resolucion-nacionalidad-por-residencia-enero-2026",
+      "publisher": "IG Abogados Extranjería",
+      "kind": "secundaria",
+      "topic": "cidadania - prazos",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Tempo real médio 12-24 meses em 2026. Revalidação: 12-24 meses de tramitação real confirmado."
+    },
+    {
+      "id": "s10",
+      "title": "Reglamento de Extranjería 2026: guía actualizada (RD 316/2026)",
+      "url": "https://www.extranjeriarex.es/reglamento-extranjeria.html",
+      "publisher": "REX",
+      "kind": "secundaria",
+      "topic": "vistos",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "RD 316/2026 (BOE 15/04/2026, vigor 16/04/2026): regularização extraordinária (prazo encerrado 30/06/2026), trabalho desde admissão no arraigo sociolaboral, proíbe pedir arraigo tendo outra autorização. Revalidação: RD 316/2026 (14/04/2026): arraigo exige não ter outra autorização/procedimento; confirmado."
+    },
+    {
+      "id": "s11",
+      "title": "PP y Vox: qué cambia en extranjería y nacionalidad",
+      "url": "https://globaliumextranjeria.com/blog/pp-vox-extranjeria-residencia-nacionalidad",
+      "publisher": "Globalium Extranjería",
+      "kind": "secundaria",
+      "topic": "política",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "PP: nova Lei de Nacionalidade mais exigente (medidas 140-143), trato preferente à Hispanidade; Vox: revogar 'pasarelas rápidas', suprimir arraigo. Nenhuma cifra nova de anos. Revalidação: Nenhum programa fixa novos anos de residência; PP: nova lei mais exigente; Vox: revogar \"pasarelas rápidas\"; confirmado."
+    },
+    {
+      "id": "s12",
+      "title": "Elecciones en España y extranjeros: qué cambia con el PP y Vox",
+      "url": "https://www.immigrationspain.es/elecciones-generales-2026-extranjeros",
+      "publisher": "Immigration Spain",
+      "kind": "secundaria",
+      "topic": "política",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "PP: vistos por pontos, cotas, compromisso de integração para renovar residência; programa não fixa anos nem nível de idioma. Revalidação: Governo em funções não pode apresentar projetos de lei; nada muda até nova lei no BOE; confirmado."
+    },
+    {
+      "id": "s13",
+      "title": "Resultados Elecciones 2026: PP y Vox logran una holgada mayoría",
+      "url": "https://www.rtve.es/noticias/20261129/resultados-elecciones-2026-cronica-ganador/17336304.shtml",
+      "publisher": "RTVE",
+      "kind": "secundaria",
+      "topic": "política",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Eleições gerais 29/11/2026: PP 132, PSOE 116, Vox 52; maioria absoluta PP+Vox. Revalidação: Página aberta: PP 132, PSOE 116, Vox 52; PP+Vox (+UPN) com maioria absoluta; governo ainda não formado (Sánchez em funções em 04/12/2026)."
+    },
+    {
+      "id": "s14",
+      "title": "SMI 2026 y 2027 (Real Decreto 126/2026 e RD 1013/2026)",
+      "url": "https://www.boehoy.es/smi",
+      "publisher": "boehoy (resumo do BOE)",
+      "kind": "secundaria",
+      "topic": "salário mínimo",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "SMI 2026: 1.221 EUR x14 (17.094/ano; 1.424,50 em 12); SMI 2027: 1.286 EUR x14. Revalidação: SMI 2026 1.221 EUR x14 (RD 126/2026) e SMI 2027 1.286 EUR x14 (RD 1013/2026, BOE 19/11/2026) confirmados."
+    },
+    {
+      "id": "s15",
+      "title": "IPREM 2026: 600 EUR al mes",
+      "url": "https://www.catalunyainfo.com/es/calculadoras/iprem",
+      "publisher": "Catalunyainfo (cita Ley 31/2022 e SEPE)",
+      "kind": "secundaria",
+      "topic": "IPREM",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "IPREM congelado em 600 EUR/mês (orçamento de 2023 prorrogado). Revalidação: IPREM 2026 = 600 EUR/mês (orçamento de 2023 prorrogado); deve seguir em 600 em 2027 sem novo orçamento."
+    },
+    {
+      "id": "s16",
+      "title": "Orden PJC/44/2026 - umbral salarial Tarjeta azul-UE",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-2142",
+      "publisher": "BOE",
+      "kind": "oficial",
+      "topic": "cartão azul",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Salário >= 1,4x ganho médio anual (INE EAES); redutor 0,8 em casos tasados. Revalidação: Ordem fixa umbral = 1,4 x ganho médio anual (INE); o valor 41.356,36 EUR vem da atualização de jun/2026 (fonte s68)."
+    },
+    {
+      "id": "s17",
+      "title": "Nuevo salario mínimo para Tarjeta Azul-UE 2026",
+      "url": "https://www.visalimmigration.com/noticia/actualizacion-para-profesionales-altamente-cualificados-nuevo-salario-minimo-y-requisitos-para-tarjeta-azulue-en-espana-2026",
+      "publisher": "Visal Immigration",
+      "kind": "secundaria",
+      "topic": "cartão azul",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "Com EAES 2024 (29.540,26 EUR): limiar 41.356,36 EUR; reduzido 33.085,09 EUR. Revalidação: Página abre só listagem de notícias, sem o valor; substituída por s68."
+    },
+    {
+      "id": "s18",
+      "title": "Visa Nómada Digital España 2026: requisitos",
+      "url": "https://lexmovea.com/servicios/nomada-digital",
+      "publisher": "Lexmovea",
+      "kind": "secundaria",
+      "topic": "nômade digital",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "200% SMI = 2.849 EUR/mês; +75% SMI (1.068,38) 1º familiar; título ou 3 anos de experiência; empresa estrangeira. Revalidação: 200% SMI = 2.849 EUR/mês (2026) + 75% SMI (1.068,38) pelo cônjuge, confirmado."
+    },
+    {
+      "id": "s19",
+      "title": "Visado de búsqueda de empleo: requisitos, nietos y titulados",
+      "url": "https://managora.net/guias/visado-de-busqueda-de-empleo-descendientes-y-titulados",
+      "publisher": "Managora",
+      "kind": "secundaria",
+      "topic": "busca de emprego",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Arts. 43-44 RD 1155/2024: visto 12 meses (filhos/netos de espanhol de origem; ocupações/territórios definidos); titulados na Espanha: 24 meses. LO 4/2000 art. 40.1.h isenta netos de espanhol da situação nacional de emprego. Revalidação: Arts. 43-44 RD 1155/2024; Orden ISM/1547/2025 (GECCO 2026) não fixou nenhum visto para filhos/netos; confirmado."
+    },
+    {
+      "id": "s20",
+      "title": "Visado de búsqueda de empleo para hijos y nietos en 2026: GECCO sin cupo",
+      "url": "https://machelindiaz.com/visado-de-busqueda-de-empleo-para-hijos-y-nietos-de-espanol-de-origen-en-2026-que-dice-gecco-y-por-que-aun-no-hay-cupo",
+      "publisher": "Machelin Díaz Abogados",
+      "kind": "secundaria",
+      "topic": "busca de emprego",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "Orden GECCO 2026 habilita mas não fixou cota. Revalidação: URL retorna 404; conteúdo coberto por s1 (arts. 43-44) e s19."
+    },
+    {
+      "id": "s21",
+      "title": "Precios de matrícula de grado para estudiantes extranjeros (UAM)",
+      "url": "https://www.uam.es/uam/media/doc/1606965874673/precios-para-estudiantes-extranjeros---ea.pdf",
+      "publisher": "Universidad Autónoma de Madrid",
+      "kind": "oficial",
+      "topic": "psicologia/matrícula",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Madrid (Decreto 43/2022): extracomunitários sem residência pagam 4ª matrícula: 113,71-136,44 EUR/crédito; curso 60 ECTS 6.822,60-8.186,40 EUR vs 1.015-1.241 EUR. Revalidação: UAM: extracomunitário não residente paga 4ª matrícula; Psicologia (exp. 3) 6.822,60 EUR/60 ECTS; estância de estudos NÃO equivale a residência; confirmado."
+    },
+    {
+      "id": "s22",
+      "title": "¿Tu ciudad te cobra 6 veces más por ser latinoamericano?",
+      "url": "https://uniespa.com/blog/donde-pagas-mas-por-ser-latinoamericano-espana",
+      "publisher": "Uniespa",
+      "kind": "secundaria",
+      "topic": "psicologia/matrícula",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Sevilha/Granada sem sobretaxa (12,62 EUR/crédito UGR); Valência/Alicante +50% (Decreto 101/2024); Madrid ~6,7x; UB sem sobretaxa; Málaga depende da situação. Revalidação: Sevilha e Granada sem sobretaxa; Málaga depende de apresentar a estância; Valência/Alicante +50% (Decreto 101/2024); Madri ~6,7x; confirmado."
+    },
+    {
+      "id": "s23",
+      "title": "Real Decreto 822/2021, art. 18 - acceso a máster",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-15781",
+      "publisher": "BOE",
+      "kind": "oficial",
+      "topic": "diplomas",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Títulos fora do EEES equivalentes a Grado acessam máster sem homologação, com comprovação da universidade, se dão acesso a pós-graduação no país de origem. Revalidação: Art. 18.2 RD 822/2021: acesso a máster com título não-EEES sem homologar, com comprovação de nível pela universidade; confirmado."
+    },
+    {
+      "id": "s24",
+      "title": "Declaración de equivalencia de títulos extranjeros de educación superior",
+      "url": "https://www.ciencia.gob.es/Universidades/validate/equivalencia.html",
+      "publisher": "Ministerio de Ciencia, Innovación y Universidades",
+      "kind": "oficial",
+      "topic": "diplomas",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "RD 889/2022; título com apostila e tradução oficial; taxa 790-107. Revalidação: Equivalência: título de 180 ECTS/3 anos mínimo; confirmado."
+    },
+    {
+      "id": "s25",
+      "title": "Homologación y equivalencia de títulos en España (2026)",
+      "url": "https://espanaabogados.com/homologacion-y-equivalencia-en-espana",
+      "publisher": "España Abogados",
+      "kind": "secundaria",
+      "topic": "diplomas",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Taxa 107 = 166,50 EUR; prazo legal 6 meses; 72.337 expedientes pendentes em 13/03/2026; reforma do RD 889/2022 em tramitação. Revalidação: Taxa 107 = 166,50 EUR; confirmado."
+    },
+    {
+      "id": "s26",
+      "title": "Admisión a Grado con estudios universitarios extranjeros parciales (UGR)",
+      "url": "https://www.ugr.es/info/perfiles/futuros-estudiantes/grado-acceso-admision/admision-estudios-grado-admision-reconocimiento-parcial-estudios-extranjeros",
+      "publisher": "Universidad de Granada",
+      "kind": "oficial",
+      "topic": "psicologia/admissão",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Quem tem estudos universitários estrangeiros parciais entra se a universidade reconhecer >= 30 ECTS. Revalidação: UGR: admissão com estudos estrangeiros parciais exige convalidação de no mínimo 30 ECTS; confirmado."
+    },
+    {
+      "id": "s27",
+      "title": "Travelling with dogs, cats and ferrets",
+      "url": "https://www.mapa.gob.es/en/ganaderia/temas/comercio-exterior-ganadero/desplazamiento-animales-compania/viajar-perros-gatos-hurones",
+      "publisher": "Ministerio de Agricultura, Pesca y Alimentación (MAPA, Espanha)",
+      "kind": "oficial",
+      "topic": "pets",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Microchip, antirrábica, sorologia em laboratório aprovado (país não listado), certificado sanitário oficial em espanhol + declaração; entrada por Ponto de Entrada de viajantes designado; declarar à Guardia Civil; máx. 5 animais (não comercial). Revalidação: Microchip, antirrábica, sorologia >=0,5 UI/ml em laboratório aprovado, entrada só 3 meses após a coleta; modelo de certificado válido desde 22/04/2026; confirmado."
+    },
+    {
+      "id": "s28",
+      "title": "Viajar con perros, gatos y hurones: preguntas frecuentes",
+      "url": "https://www.mapa.gob.es/es/ganaderia/preguntas-frecuentes/preguntas-mascotas",
+      "publisher": "MAPA (Espanha)",
+      "kind": "oficial",
+      "topic": "pets",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Sorologia >= 30 dias após vacina; entrada só 3 meses após coleta; processo mínimo 3-4 meses. Revalidação: Sorologia >=30 dias após vacina; entrada 3 meses após coleta; processo mínimo 3-4 meses; confirmado."
+    },
+    {
+      "id": "s29",
+      "title": "CVI de cães e gatos: passo a passo do MAPA",
+      "url": "https://petgraf.com.br/blogs/educa/cvi-caes-e-gatos-passo-a-passo",
+      "publisher": "Petgraf",
+      "kind": "secundaria",
+      "topic": "pets",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Desde 22/04/2026 (Reg. Delegado UE 2026/135) coleta >= 30 dias após vacina e >= 90 dias antes do certificado; e-CVI gratuito via gov.br emitido por Vigiagro. Revalidação: CVI gratuito, e-CVI para UE; confirmado."
+    },
+    {
+      "id": "s30",
+      "title": "Iberia y mascotas: precio y cabina",
+      "url": "https://handervet.com/blog/viajar-con-perro-iberia",
+      "publisher": "Hander VET",
+      "kind": "secundaria",
+      "topic": "pets",
+      "checked_at": "2026-12-04",
+      "verification": "corrigido",
+      "notes": "Cabine até 8 kg com caixa: 180 EUR América; porão até 45 kg: 90-330 EUR por trecho. Revalidação: Página confirma cabine 180 EUR (América, direto, online) e faixa de porão 90-330 EUR, mas 90 EUR é tarifa doméstica; para rota Brasil-Espanha vale 290-360 EUR (ver s69 oficial)."
+    },
+    {
+      "id": "s31",
+      "title": "Salario Marketing Digital España 2026",
+      "url": "https://focusmarketing.es/salario-digital-marketing",
+      "publisher": "Focus Marketing",
+      "kind": "secundaria",
+      "topic": "salários",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Júnior 0-2 anos 20.000-28.000 EUR brutos/ano. Revalidação: Junior 20-28 mil EUR brutos/ano; confirmado."
+    },
+    {
+      "id": "s32",
+      "title": "Sueldo de Agente Inmobiliario en España 2026",
+      "url": "https://cuantocobras.com/sueldo-agente-inmobiliario",
+      "publisher": "CuántoCobras",
+      "kind": "secundaria",
+      "topic": "salários",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Júnior em agência 15.000-18.000 EUR; Indeed média 25.878 EUR (14.652-54.692). Revalidação: Agente junior 15-18 mil EUR brutos/ano; confirmado."
+    },
+    {
+      "id": "s33",
+      "title": "El precio del alquiler en España sube un 5,6% anual en octubre",
+      "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/03/921672-el-precio-del-alquiler-en-espana-sube-un-5-6-anual-en-octubre",
+      "publisher": "idealista/news",
+      "kind": "secundaria",
+      "topic": "aluguel",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Out/2026: Madrid 23,4; Barcelona 20,5; Málaga 16,7; Valencia 16,5 EUR/m2; Espanha 15,1. Revalidação: Madri 23,4; Barcelona 20,5; Málaga 16,7; Valência 16,5 EUR/m2 (capitais, out/2026); confirmado."
+    },
+    {
+      "id": "s34",
+      "title": "El precio de la vivienda usada en venta alcanza nuevo máximo en octubre",
+      "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/04/922064-el-precio-de-la-vivienda-usada-en-venta-alcanza-nuevo-maximo-en-octubre-tras-subir",
+      "publisher": "idealista/news",
+      "kind": "secundaria",
+      "topic": "compra imóvel",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Out/2026: Madrid capital 6.427 EUR/m2; Barcelona 5.463; prov. Málaga 4.322; Andaluzia 2.968; Espanha 2.955. Revalidação: Madri 6.427; Barcelona 5.463; prov. Málaga 4.322; Andaluzia 2.968 EUR/m2; confirmado."
+    },
+    {
+      "id": "s35",
+      "title": "SMI 2026: cuantía, neto y evolución",
+      "url": "https://salariojusto.es/salario-minimo-interprofesional-2026.html",
+      "publisher": "SalarioJusto",
+      "kind": "secundaria",
+      "topic": "salário líquido",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "SMI 2026 líquido ~1.104 EUR x14 (15.460/ano) solteiro, 6,50% SS + IRPF ~523 EUR. Revalidação: SMI líquido ~1.104 EUR x14 (solteiro); confirmado."
+    },
+    {
+      "id": "s36",
+      "title": "Visado de estudios España 2026: trabajar y traer familia",
+      "url": "https://emigraespana.com/es/blog/visado-estudios-espana-trabajar-30-horas-2026",
+      "publisher": "Emigra España",
+      "kind": "secundaria",
+      "topic": "família estudante",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Familiares do estudante podem residir mas não têm direito a trabalhar. Revalidação: Familiar de estudante NÃO trabalha; 30 h só o titular; confirmado."
+    },
+    {
+      "id": "s37",
+      "title": "Nota de prensa EPA tercer trimestre 2026",
+      "url": "https://www.ine.es/dyngs/Prensa/EPA3T26.htm",
+      "publisher": "INE",
+      "kind": "oficial",
+      "topic": "desemprego",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Taxa de desemprego 10,18% no 3T/2026; 22.852.600 ocupados. Revalidação: Desemprego 10,18% no 3T/2026; confirmado."
+    },
+    {
+      "id": "s38",
+      "title": "Balance de Criminalidad Primer Trimestre 2026",
+      "url": "https://www.interior.gob.es/opencms/export/sites/default/.galleries/galeria-de-prensa/documentos-y-multimedia/balances-e-informes/2026/Balance-de-Criminalidad-Primer-Trimestre-2026.pdf",
+      "publisher": "Ministerio del Interior",
+      "kind": "oficial",
+      "topic": "segurança",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Criminalidade convencional 40,5 delitos por mil habitantes (faixa mais baixa da série); cibercriminalidade 10,0 por mil; homicídios +10,6% no 1T/2026. Revalidação: 40,5 delitos/1.000 hab. e cibercrime 10,0/1.000 confirmados no PDF; a variação de homicídios (+10,6%) não apareceu no trecho extraído."
+    },
+    {
+      "id": "s39",
+      "title": "Permiso por nacimiento y cuidado de menor: ¿cómo se solicita y cuánto dura?",
+      "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/paginas/2025/solicitud-permiso-nacimiento-y-cuidado-menor.aspx",
+      "publisher": "La Moncloa",
+      "kind": "oficial",
+      "topic": "licença parental",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "19 semanas remuneradas (100% da base) para cada progenitor; 32 em famílias monoparentais; 2 semanas flexíveis até 8 anos. Revalidação: 19 semanas por progenitor (32 monoparental); confirmado."
+    },
+    {
+      "id": "s40",
+      "title": "Visto de estudos - Consulado Geral da Espanha em São Paulo",
+      "url": "https://www.exteriores.gob.es/Consulados/saopaulo/pt/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx",
+      "publisher": "Ministerio de Asuntos Exteriores (Consulado SP)",
+      "kind": "oficial",
+      "topic": "visto estudante",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Taxa de visto 80 EUR (paga em BRL); se estadia > 6 meses, visto vale 90 dias e é preciso pedir TIE em 1 mês. Santa Catarina é atendida pelo Consulado em Porto Alegre. Revalidação: Taxa do visto nacional 80 EUR para brasileiros; confirmado."
+    },
+    {
+      "id": "s41",
+      "title": "Canje carnet de conducir Brasil",
+      "url": "https://gestoriadgt.es/canje-carnet-conducir-brasileno",
+      "publisher": "Gestoría DGT (privada)",
+      "kind": "secundaria",
+      "topic": "CNH",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Acordo Brasil-Espanha (2007, anexo 2011): CNH vale 6 meses após obter residência legal; depois, permuta (canje) sem exame para B. Revalidação: Acordo Brasil-Espanha de troca de carteiras; dirigir com CNH até 6 meses após obter residência; confirmado."
+    },
+    {
+      "id": "s42",
+      "title": "Censo General de Letrados",
+      "url": "https://www.abogacia.es/servicios/colegio/censo-general-de-letrados",
+      "publisher": "Consejo General de la Abogacía Española",
+      "kind": "oficial",
+      "topic": "consultorias",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Busca de advogado colegiado por nome ou número de colegiação. Revalidação: Censo permite buscar advogado por nome ou nº de colegiado; confirmado."
+    },
+    {
+      "id": "s43",
+      "title": "La Policía Nacional desarticula un grupo criminal dedicado a la venta fraudulenta de citas de extranjería",
+      "url": "https://www.interior.gob.es/opencms/es/detalle/articulo/La-Policia-Nacional-desarticula-un-grupo-criminal-dedicado-a-la-venta-fraudulenta-de-citas-de-extranjeria-mediante-bots",
+      "publisher": "Ministerio del Interior",
+      "kind": "oficial",
+      "topic": "golpes",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Venda de citas obtidas com bots e documentos falsificados. Revalidação: 21 detidos por venda de citas via bots (15-30 EUR por cita); confirmado."
+    },
+    {
+      "id": "s44",
+      "title": "Detenida por estafar a inmigrantes hasta 5.000 euros por falsos trámites de extranjería",
+      "url": "https://www.cronicabalear.es/mallorca/2026-01-26/detenida-por-estafar-a-inmigrantes-hasta-5000-euros-por-falsos-tramites-de-extranjeria-en-avila",
+      "publisher": "Crónica Balear (EFE)",
+      "kind": "secundaria",
+      "topic": "golpes",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "Falsa 'experta' cobrava 3.000-5.000 EUR; Polícia recomenda canais oficiais e desconfiar de pagamento adiantado. Revalidação: Página não abriu (falha de fetch); alerta de golpe mantido com base em s43."
+    },
+    {
+      "id": "s45",
+      "title": "Dacia Sandero 2026: por qué el coche más vendido de España sigue en lo más alto",
+      "url": "https://espirituracer.com/reportajes/dacia-sandero-2026-por-que-el-coche-mas-vendido-de-espana-sigue-en-lo-mas-alto",
+      "publisher": "Espíritu Racer",
+      "kind": "secundaria",
+      "topic": "carro",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Sandero a partir de 14.490 EUR (Essential TCe 100); Sandero foi o carro mais vendido em jan-nov/2026 (motor.es/ANFAC). Revalidação: Sandero Essential TCe 100 desde 14.490 EUR; confirmado."
+    },
+    {
+      "id": "s46",
+      "title": "SEAT Ibiza de segunda mano - OcasionPlus",
+      "url": "https://www.ocasionplus.com/coches-segunda-mano/seat/ibiza",
+      "publisher": "OcasionPlus",
+      "kind": "secundaria",
+      "topic": "carro",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Preço médio de venda 10.538 EUR, 77.489 km (vendas próprias últimos 12 meses, nov/2026). Revalidação: Preço médio 10.538 EUR, 77.489 km (nov/2026); confirmado."
+    },
+    {
+      "id": "s47",
+      "title": "Mortgage rates in Spain 2026",
+      "url": "https://www.expatica.com/es/mortgage-rates",
+      "publisher": "Expatica",
+      "kind": "secundaria",
+      "topic": "hipoteca",
+      "checked_at": "2026-12-04",
+      "verification": "corrigido",
+      "notes": "LTV residente até 80%, não residente ~70%; prazo até 25-30 anos, quitar antes dos 75; parcela até ~35% da renda. Revalidação: Fonte diz não residentes 50-70% LTV (não 60-70%); residentes 80%; prazo até os 75 anos. Corrigido no texto."
+    },
+    {
+      "id": "s48",
+      "title": "Tipo de interés de las hipotecas (dado INE abril/2026)",
+      "url": "https://www.kelisto.es/hipotecas/consejos-y-analisis/como-influyen-los-tipos-de-interes-en-la-cuota-de-tu-hipoteca-6157",
+      "publisher": "Kelisto (cita INE)",
+      "kind": "secundaria",
+      "topic": "hipoteca",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Juro médio das novas hipotecas de vivenda 2,90% em abril/2026 (INE). Revalidação: Juro médio novas hipotecas 2,90% (abr/2026, INE); confirmado."
+    },
+    {
+      "id": "s49",
+      "title": "Destinos low cost 2026 desde España",
+      "url": "https://vivirenelmundo.com/destinos-low-cost",
+      "publisher": "Vivir en el Mundo",
+      "kind": "secundaria",
+      "topic": "viagens",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Fim de semana em Porto/Budapeste/Praga 300-400 EUR por pessoa (voo+hotel+comida); Paris/Londres 450-550; voos Madri-Roma 40-70 EUR i/v. Revalidação: Porto/Budapeste/Praga 300-400 EUR; Paris/Londres 450-550; Roma 40-70 EUR i/v; confirmado."
+    },
+    {
+      "id": "s50",
+      "title": "Europa mais perto: Iberia lança tarifas promocionais para 2026",
+      "url": "https://www.mercadoeeventos.com.br/aviacao-2/europa-mais-perto-iberia-lanca-tarifas-promocionais-para-2026",
+      "publisher": "Mercado & Eventos",
+      "kind": "secundaria",
+      "topic": "passagens",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "São Paulo-Madri ida e volta a partir de R$ 3.483 (promoção); Kayak indica preços típicos R$ 2.245-3.655 só ida. Revalidação: Promoção Iberia SP-Madri i/v desde R$ 3.483 (voos até 30/11/2026); a faixa \"só ida R$ 2.245-3.655\" não aparece na fonte (estimativa do pesquisador)."
+    },
+    {
+      "id": "s51",
+      "title": "Valor do passaporte 2026: taxa da PF (GRU)",
+      "url": "https://www.viaggivistos.com.br/noticias/33002-quanto-custa-tirar-passaporte-2026-valor-taxa",
+      "publisher": "Viaggi Vistos",
+      "kind": "secundaria",
+      "topic": "custos Brasil",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Passaporte comum R$ 257,25 por pessoa. Revalidação: R$ 257,25; urgência R$ 334,42; confirmado."
+    },
+    {
+      "id": "s52",
+      "title": "Como funciona o apostilamento - valores SC",
+      "url": "https://www.apostilahaia.com.br/servicos",
+      "publisher": "Apostila Haia (serviço privado)",
+      "kind": "secundaria",
+      "topic": "custos Brasil",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Emolumento SC R$ 69,33 por documento (atualizado 30/07/2026). Revalidação: Emolumento SC R$ 69,33 (+ taxa de serviço R$ 21,16 = R$ 90,49 por documento via despachante); confirmado."
+    },
+    {
+      "id": "s53",
+      "title": "Preço da tradução juramentada por lauda em 2026",
+      "url": "https://juramenta.com.br/blog/traducao-juramentada-preco",
+      "publisher": "Juramenta",
+      "kind": "secundaria",
+      "topic": "custos Brasil",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Preço livre desde Lei 14.195/2021; R$ 60-200 por lauda para espanhol; certidão 1-2 laudas. Revalidação: R$ 60-200 por lauda (preço livre); confirmado."
+    },
+    {
+      "id": "s54",
+      "title": "Exámenes nacionalidad 2026: CCSE, DELE A2",
+      "url": "https://gestoriadeextranjeria.es/examenes-nacionalidad-espanola",
+      "publisher": "Gestoría de Extranjería",
+      "kind": "secundaria",
+      "topic": "cidadania",
+      "checked_at": "2026-12-04",
+      "verification": "corrigido",
+      "notes": "CCSE 85 EUR (2 tentativas); DELE A2 na Espanha 138 EUR (tabela 2026). Revalidação: CCSE 85 EUR (Cervantes) e taxa 104,05 confirmados; a página não traz preço do DELE A2 (varia por centro, ~130-155 EUR); total corrigido de 223 para 215-240 EUR."
+    },
+    {
+      "id": "s55",
+      "title": "Tasa 790 código 012 2026: importes",
+      "url": "https://citaenextranjeria.com/tasas/tasa-790-012-de-extranjeria",
+      "publisher": "Cita en Extranjería",
+      "kind": "secundaria",
+      "topic": "taxas",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "TIE 1ª concessão (residência temporária ou estância) 16,08 EUR; renovação 19,30; NIE 9,84. Revalidação: TIE 1ª concessão 16,08 EUR; renovação 19,30; NIE 9,84; confirmado."
+    },
+    {
+      "id": "s56",
+      "title": "Cost of living in Spain in 2026 (dados Numbeo)",
+      "url": "https://www.thinkspain.com/information/living-in-spain/cost-of-living-spain-guide",
+      "publisher": "thinkSPAIN",
+      "kind": "secundaria",
+      "topic": "custo de vida",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "2 pessoas sem aluguel: Madri 1.460; Valência 1.280; Málaga 1.260 EUR/mês; 1 quarto no centro: Madri 1.360, Valência 1.070, Málaga 1.060. Revalidação: Madri 1.460, Valência 1.280, Málaga 1.260 EUR/mês (2 pessoas sem aluguel, Numbeo jan/2026) confirmados."
+    },
+    {
+      "id": "s57",
+      "title": "Seguro médico para estudiantes: requisitos visa España 2026",
+      "url": "https://cohenyaguirre.es/seguros-medicos-validos-para-la-visa-de-estudios-en-espana",
+      "publisher": "Cohen y Aguirre",
+      "kind": "secundaria",
+      "topic": "saúde",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Seguro de seguradora autorizada na Espanha, sem copagamento, sem carência, com repatriação. Revalidação: Requisitos (sem copago/carência, repatriação, seguradora autorizada) confirmados; a faixa de preço 40-80 EUR/mês é estimativa do pesquisador, não está na fonte."
+    },
+    {
+      "id": "s58",
+      "title": "Convenio Especial España - seguro médico para estudiantes",
+      "url": "https://www.student-insurance.com/es/blog/convenio-especial-seguro-medico-espana-estudiantes-no-ue",
+      "publisher": "Student Insurance",
+      "kind": "secundaria",
+      "topic": "saúde",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Convenio Especial do SNS após 1 ano de residência; ~60 EUR/mês (<65 anos). Revalidação: Convenio Especial 60 EUR/mês (<65 anos) após 1 ano de residência + padrón; confirmado."
+    },
+    {
+      "id": "s59",
+      "title": "Cost of Living in Spain (cidades)",
+      "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Spain",
+      "publisher": "Numbeo",
+      "kind": "secundaria",
+      "topic": "custo de vida",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Índices nov/2026: Madri 56,1; Valência 50,3; Málaga 49,0; Sevilha 46,2; Granada 45,9. Revalidação: Custo mensal sem aluguel: 716 EUR pessoa só (nov/2026); Sevilha é a mais barata das grandes; confirmado."
+    },
+    {
+      "id": "s60",
+      "title": "El alquiler en Sevilla vuelve a batir su récord (idealista)",
+      "url": "https://www.instagram.com/p/DZUeupUFcyG?hl=en",
+      "publisher": "ABC de Sevilla (dados idealista)",
+      "kind": "secundaria",
+      "topic": "aluguel",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Sevilha: 13,3 EUR/m2 em meados de 2026 (+6,7% a/a). Revalidação: Post do ABC de Sevilla (08/06/2026): 13,3 EUR/m2 em Sevilha; confirmado."
+    },
+    {
+      "id": "s61",
+      "title": "Sorologia antirrábica: prazo de 3 meses e preço 2026",
+      "url": "https://transporteinternacionalpet.com.br/artigos/sorologia-antirrabica-para-portugal",
+      "publisher": "TransporteInternacionalPet",
+      "kind": "secundaria",
+      "topic": "pets",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Custo da sorologia (coleta + envio + análise CENARGEM/Embrapa): R$ 850-1.750 por animal; prazo total mínimo 120+ dias. Revalidação: Prazos (30 dias / 90 dias / 120+ dias) confirmados; a faixa de preço R$ 850-1.750 não apareceu no trecho extraído."
+    },
+    {
+      "id": "s62",
+      "title": "Ley 29/1994 de Arrendamientos Urbanos, art. 36 (fianza)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-26003",
+      "publisher": "BOE",
+      "kind": "oficial",
+      "topic": "aluguel",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Fiança legal de 1 mês de aluguel para moradia; garantia adicional limitada a 2 meses (contratos de até 5/7 anos). Revalidação: Art. 36 LAU: fiança 1 mês (moradia); garantia adicional até 2 meses em contratos até 5/7 anos; confirmado."
+    },
+    {
+      "id": "s63",
+      "title": "Emenda Constitucional nº 131, de 3 de outubro de 2023",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc131.htm",
+      "publisher": "Planalto (Presidência da República)",
+      "kind": "oficial",
+      "topic": "dupla nacionalidade",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Altera o art. 12 da CF: brasileiro só perde a nacionalidade por cancelamento judicial de naturalização (fraude/atentado à ordem constitucional) ou a pedido expresso; naturalizar-se espanhol não faz perder a brasileira. Revalidação: EC 131/2023: perda só por cancelamento judicial ou pedido expresso; confirmado."
+    },
+    {
+      "id": "s64",
+      "title": "Ley 35/2006 del IRPF, art. 9 (residencia fiscal)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
+      "publisher": "BOE",
+      "kind": "oficial",
+      "topic": "impostos",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Residente fiscal: mais de 183 dias no ano em território espanhol ou núcleo de interesses econômicos na Espanha; tributa renda mundial. Revalidação: não reaberta nesta revalidação (BOE, art. 9 LIRPF; regra estável)."
+    },
+    {
+      "id": "s65",
+      "title": "Ley 7/2023 de protección de los derechos y el bienestar de los animales",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-7936",
+      "publisher": "BOE",
+      "kind": "oficial",
+      "topic": "pets",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Lei de bem-estar animal: identificação e registro, proibição de abandono, de deixar animais sem supervisão por períodos prolongados etc. Revalidação: não reaberta nesta revalidação (BOE, Lei 7/2023; regra estável)."
+    },
+    {
+      "id": "s66",
+      "title": "Ley Orgánica 4/2015 de protección de la seguridad ciudadana",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-3442",
+      "publisher": "BOE",
+      "kind": "oficial",
+      "topic": "leis",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Consumo ou posse de drogas em locais públicos é infração grave (multa de 601 a 30.000 EUR, art. 36.16 e 39); valores não reconferidos na página. Revalidação: Art. 36.16 (consumo/posse de drogas em lugar público = infração grave) e multa grave 601-30.000 EUR; confirmado."
+    },
+    {
+      "id": "s67",
+      "title": "Hoja 20 - Autorización de residencia para búsqueda de empleo o inicio de proyecto empresarial",
+      "url": "https://www.inclusion.gob.es/web/migraciones/w/20.-autorizacion-de-residencia-para-busqueda-de-empleo-o-inicio-de-proyecto-empresarial",
+      "kind": "oficial",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "24 meses improrrogáveis; não autoriza trabalhar; é autorização de RESIDÊNCIA."
+    },
+    {
+      "id": "s68",
+      "title": "Tarjeta azul-UE 2026: requisitos, salario y trámite (umbral 41.356,36 EUR)",
+      "url": "https://managora.net/guias/tarjeta-azul-ue-trabajadores-cualificados",
+      "kind": "secundaria",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Ganho médio INE 29.540,26 x 1,4 = 41.356,36 EUR; reduzido 33.085,09 EUR."
+    },
+    {
+      "id": "s69",
+      "title": "Iberia - Viajar con mascotas (tarifas cabina y bodega)",
+      "url": "https://www.iberia.com/es/viajar-con-iberia/animales",
+      "kind": "secundaria",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Zona América: bodega até 10 kg 290 EUR por trecho (340 com conexão); 11-25 kg 310/360; cabine (pet+caixa até 8 kg) 180 EUR online direto, 200 com conexão."
+    },
+    {
+      "id": "s70",
+      "title": "Real Decreto 1013/2026 - SMI 2027",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24189",
+      "kind": "oficial",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "SMI 2027: 1.286 EUR/mês (14 pagas), 42,87 EUR/dia, a partir de 01/01/2027."
+    },
+    {
+      "id": "s71",
+      "title": "Consulado General de España en Porto Alegre - Nota informativa visado de estudios",
+      "url": "https://www.exteriores.gob.es/DocumentosAuxiliaresSC/Brasil/PORTO%20ALEGRE%20(C)/NI%20CG%20POA%20visado%20estudios%2002.07.24.pdf",
+      "kind": "oficial",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Só residentes de RS e SC pedem visto neste consulado; seguro de seguradora autorizada na Espanha; antecedentes para >181 dias; certificado médico até 90 dias, apostilado."
+    },
+    {
+      "id": "s72",
+      "title": "La AN reitera que la estancia por estudios no constituye residencia legal a efectos de nacionalidad (cita STS 4-12-2009)",
+      "url": "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1164224",
+      "kind": "secundaria",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Jurisprudência consolidada: tempo de estudante não computa para nacionalidade."
+    },
+    {
+      "id": "s73",
+      "title": "Universidad de Sevilla - ¿Qué precios debo abonar como estudiante internacional?",
+      "url": "https://cat.us.es/que-precios-debo-abonar-como-estudiante-internacional/que-precios-debo-abonar-como-estudiante",
+      "kind": "oficial",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Mesmos preços para nacionais e estrangeiros: grado 12,62 EUR/ECTS (1ª matrícula); máster não habilitante 13,68 EUR/ECTS."
+    },
+    {
+      "id": "s74",
+      "title": "Nacionalidad por matrimonio 2026: requisitos y trámite",
+      "url": "https://gestoriadeextranjeria.es/nacionalidad-espanola-matrimonio",
+      "kind": "secundaria",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Art. 22.2.d: a lei não diz se o cônjuge precisa ter sido espanhol durante todo o ano; leitura prudente conta o ano a partir da aquisição da nacionalidade pelo cônjuge."
+    },
+    {
+      "id": "s75",
+      "title": "Instituto Cervantes - Inscripción en el CCSE (85 EUR)",
+      "url": "https://bruselas.cervantes.es/es/examenes_espanol/CCSE/inscripcion_ccse.htm",
+      "kind": "oficial",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Preço da inscrição no CCSE: 85 EUR (inclui certificação e material). DELE A2: preço definido por cada centro."
+    }
+  ]
+}

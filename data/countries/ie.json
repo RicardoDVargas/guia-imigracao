@@ -1,0 +1,1863 @@
+{
+  "code": "ie",
+  "name": "Irlanda",
+  "currency": "EUR",
+  "language": "Inglês (e irlandês/gaélico, pouco usado no dia a dia)",
+  "updated_at": "2026-12-04",
+  "summary": {
+    "verdict": "Porta de entrada fácil (brasileiro não precisa de visto e pode estudar inglês com Stamp 2 e trabalhar 20h/40h), mas rota longa e cara para morar para sempre: o tempo como estudante (Stamp 2) NÃO conta para cidadania, o cônjuge não pode acompanhar um estudante de idioma (os dois precisam estudar, cada um com sua própria comprovação de €6.665–€10.000), e depois dos 2 anos máximos de inglês é preciso entrar em graduação/pós (Level 8/9, €10–25 mil/ano) ou conseguir um empregador que patrocine permit (GEP €36.605/ano ou Critical Skills €40.904/ano). Moradia é a pior crise da Europa ocidental (aluguel 2 quartos em Dublin €2.563). Cidadania: hoje 5 anos de residência contável; há projeto de lei (General Scheme aprovado em 09/09/2026, em pré-escrutínio no Parlamento em nov/2026) para subir para 8 anos (2 contínuos + 6 nos 10 anteriores) com teste de idioma, civismo e renda mínima. O texto só protege pedidos já protocolados; quem ainda não tiver 5 anos quando a lei entrar em vigor (caso de quem ainda vai chegar) deve contar com a regra de 8 anos.",
+    "pros": [
+      "Brasileiro entra sem visto e pode fazer o Stamp 2 já dentro da Irlanda (registro em Dublin)",
+      "Pode trabalhar legalmente 20h/semana nas aulas e 40h/semana em jun–set e 15/dez–15/jan durante o curso de inglês",
+      "Salário mínimo alto: €14,15/h em 2026 e €14,94/h a partir de 1/1/2027",
+      "Dublin é hub europeu de tecnologia e e-commerce (Google, Meta, Amazon, TikTok, Shopify etc.), bom a médio prazo para quem trabalha com e-commerce/marketing digital",
+      "Idioma inglês (útil para qualquer país depois); comunidade brasileira muito grande",
+      "Critical Skills Permit dá Stamp 4 após 21 meses e o cônjuge trabalha livremente (Stamp 1G)",
+      "Cidadania irlandesa = cidadania da UE; dupla cidadania permitida",
+      "Escola pública gratuita e licença-maternidade de 26 semanas paga"
+    ],
+    "cons": [
+      "Stamp 2 não conta como residência para cidadania; inglês só por no máximo 2 anos (3 cursos de 8 meses)",
+      "Cônjuge de estudante não tem direito de acompanhar: os dois precisam ser estudantes (custo dobrado)",
+      "Crise de moradia: aluguel médio nacional €2.239; quarto duplo em Dublin ~€900–965",
+      "Vendedor de loja, recepcionista, atendimento ao cliente, corretor de imóveis (estate agent) estão na lista de ocupações INELEGÍVEIS para permit de trabalho",
+      "Projeto de lei de 2026 deve subir a residência para cidadania de 5 para 8 anos e exigir teste de inglês, civismo e renda mínima; sem regra de transição para quem ainda não tem 5 anos",
+      "Gatos de 5–8 kg do Brasil: país não listado na UE -> sorologia + 3 meses de espera; quase sempre como carga"
+    ]
+  },
+  "scores": {
+    "poder_compra": {
+      "value": 6,
+      "why": "Salários e salário mínimo altos em euro (mínimo ~€2.230 líquidos/mês em 2027), mas aluguel consome 40–60% da renda de um casal em início de carreira.",
+      "source_ids": [
+        "s19",
+        "s23"
+      ]
+    },
+    "seguranca": {
+      "value": 7,
+      "why": "5º país mais pacífico do mundo no Global Peace Index 2026; poucos homicídios (67 casos de homicídio e relacionados em 12 meses, ~1,2 por 100 mil hab.), mas furtos (75 mil/ano) e episódios de violência no centro de Dublin.",
+      "source_ids": [
+        "s39",
+        "s40"
+      ]
+    },
+    "facilidade_visto": {
+      "value": 6,
+      "why": "Entrada como estudante é simples para brasileiros (sem visto), mas, para um casal, exige os dois estudarem e a transição para permit de trabalho depende de empregador e de salário mínimo de €36.605/€40.904.",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s12"
+      ]
+    },
+    "custo_entrada": {
+      "value": 4,
+      "why": "Dois estudantes: 2 × €6.665 de comprovação + 2 cursos (€1.600–6.400 cada) + seguro + IRP €300 cada + passagens, gatos e caução/primeiro aluguel. No simulador (câmbio de 03/12/2026) a rota de inglês dá ~R$130–260 mil no exemplo de 2 pessoas com 2 gatos (o simulador recalcula para o seu caso).",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s23"
+      ]
+    },
+    "tempo_cidadania": {
+      "value": 3,
+      "why": "Hoje 5 anos de residência contável, mas Stamp 2 não conta: inglês (até 2 anos) + mestrado (1 ano) + 5 anos contáveis = ~8 anos após chegar. O projeto de 2026 (8 anos contáveis, sem transição para quem ainda não tem 5 anos) deve valer para quem ainda vai chegar: ~11 anos pela rota de estudo, ~8 pela rota de permit direto.",
+      "source_ids": [
+        "s7",
+        "s8",
+        "s9",
+        "s54",
+        "s55"
+      ]
+    },
+    "emprego_perfil": {
+      "value": 6,
+      "why": "Dublin tem muitas vagas de e-commerce/marketing digital, mas com inglês B2+ e após o curso; marketing comum exige GEP com teste de mercado; corretor de imóveis e vendedor de loja são inelegíveis a permit.",
+      "source_ids": [
+        "s13",
+        "s14",
+        "s35",
+        "s36",
+        "s37"
+      ]
+    },
+    "qualidade_vida": {
+      "value": 6,
+      "why": "Boa saúde pública básica, educação e ambiente seguro, mas moradia escassa e cara, transporte público limitado fora de Dublin.",
+      "source_ids": [
+        "s23",
+        "s25",
+        "s45"
+      ]
+    },
+    "clima": {
+      "value": 7,
+      "why": "Oceânico temperado: invernos ~5–8 °C, verões ~15–20 °C, chuva frequente e pouco sol; sem extremos.",
+      "source_ids": []
+    },
+    "familia": {
+      "value": 7,
+      "why": "Escola pública gratuita, licença-maternidade remunerada de 26 semanas, mas creche cara e moradia difícil para família.",
+      "source_ids": [
+        "s46"
+      ]
+    }
+  },
+  "visa_routes": [
+    {
+      "id": "stamp2-ingles",
+      "name": "Estudante de inglês (Stamp 2, curso ILEP de 25 semanas)",
+      "type": "study",
+      "fit": "alta",
+      "fit_why": "Melhor porta de entrada para quem tem inglês A1–B1, sem visto prévio e com direito a trabalho de meio período. Mas, num casal, cada um precisa ser estudante: o cônjuge NÃO pode acompanhar como dependente.",
+      "requirements": [
+        "Matrícula e pagamento integral de curso de inglês listado no ILEP (Interim List of Eligible Programmes), mínimo 25 semanas, 15 h/semana de aula",
+        "Frequência mínima de 85% e prova ao final do curso (exigidos para renovar)",
+        "Comprovação financeira (brasileiro = nacionalidade sem exigência de visto, apresenta no registro): €833/mês, €6.665 para estadia de 8 meses; €10.000 para cursos de 1 ano ou mais (valores em vigor desde 30/06/2025)",
+        "Seguro saúde privado válido na Irlanda (cobre acidente/doença e internação)",
+        "Registro (IRP) em Burgh Quay, Dublin, com agendamento no portal; taxa €300 por pessoa",
+        "Máximo de 3 permissões de inglês (8 meses cada) = 2 anos; máximo total como estudante 7 anos",
+        "Após 2 anos de inglês, só pode continuar como estudante em curso superior listado no ILEP"
+      ],
+      "spouse": {
+        "can_join": false,
+        "can_work": false,
+        "notes": "Estudantes, em regra, não podem trazer familiares (só em circunstâncias muito excepcionais). Alternativa: os dois se matriculam em cursos ILEP e cada um tira seu próprio Stamp 2, com comprovação financeira própria (2 × €6.665) — e cada um trabalha 20h/40h."
+      },
+      "work_rights": "Até 20 h/semana durante as aulas; até 40 h/semana em junho, julho, agosto, setembro e de 15/dez a 15/jan, sem precisar de permit.",
+      "duration": "Até 8 meses por curso de 25 semanas; até 3 cursos (2 anos) de inglês; até 7 anos no total como estudante.",
+      "processing_time": "Sem visto prévio; registro (IRP) em Dublin depende de vaga de agendamento (pode levar semanas). Fazer dentro de 90 dias da chegada.",
+      "costs": [
+        {
+          "item": "Curso de inglês ILEP 25 semanas (pago antes de viajar)",
+          "currency": "EUR",
+          "per": "pessoa",
+          "source_ids": [
+            "s32"
+          ],
+          "min": 1600,
+          "max": 6400
+        },
+        {
+          "item": "Seguro saúde de estudante (~€150–250/ano)",
+          "amount": 200,
+          "currency": "EUR",
+          "per": "pessoa",
+          "source_ids": [
+            "s33"
+          ]
+        }
+      ],
+      "path_to_pr": "Stamp 2 não conta para cidadania nem leva sozinho à residência. Caminho: inglês (até 2 anos) -> curso superior Level 8/9 em instituição irlandesa (Stamp 2) -> Stamp 1G de graduado (12 meses Level 8, até 24 meses Level 9) -> emprego com Critical Skills (Stamp 4 após 21 meses) ou General Employment Permit (Stamp 4 após 57 meses) -> cidadania. Estimativa: ~8 anos após chegar com a regra atual (5 anos contáveis); ~11 anos se a reforma de 2026 (8 anos contáveis) for aprovada — cenário mais provável para quem chega em 2029–2031, pois o projeto não prevê transição para quem ainda não tem 5 anos.",
+      "years_to_citizenship": 8,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s7",
+        "s9",
+        "s55"
+      ],
+      "proof_of_funds": {
+        "amount": 6665,
+        "currency": "EUR",
+        "per": "pessoa",
+        "notes": "€6.665 por pessoa (€833/mês × 8 meses) para curso de inglês de 25 semanas; €10.000 por pessoa se a estadia for maior que 8 meses/1 ano. Em vigor desde 30/06/2025 (antes €4.200/pessoa para ≤8 meses). É o mesmo dinheiro da reserva de custo de vida.",
+        "source_ids": [
+          "s1",
+          "s2"
+        ]
+      }
+    },
+    {
+      "id": "stamp2-superior",
+      "name": "Estudante de graduação/pós (Stamp 2) + Stamp 1G de graduado",
+      "type": "study",
+      "fit": "media",
+      "fit_why": "Depois do inglês, quem tem diploma (ex.: tecnólogo) poderia fazer pós/mestrado Level 9 em marketing digital/e-commerce/business analytics e ganhar até 2 anos de Stamp 1G para achar emprego. Quem quer cursar Psicologia também poderia fazê-lo aqui. Custo alto: mensalidades de não-europeu €10–25 mil/ano + €10.000/ano de comprovação.",
+      "requirements": [
+        "Curso superior listado no ILEP; pagamento de pelo menos €6.000 da mensalidade antes de registrar/obter permissão (ou total se for menor)",
+        "Comprovação de €10.000 por ano de estudo, além das mensalidades",
+        "Inglês acadêmico (normalmente IELTS 6.0–6.5)",
+        "Stamp 1G (Third Level Graduate Programme) depois de concluir Level 8 (12 meses) ou Level 9+ (até 24 meses); o tempo de Stamp 1G conta para cidadania"
+      ],
+      "spouse": {
+        "can_join": false,
+        "can_work": false,
+        "notes": "Mesma regra: estudantes, em regra, não trazem cônjuge. O cônjuge precisa ter sua própria permissão (ex.: também estudante)."
+      },
+      "work_rights": "20 h/40 h como Stamp 2; com Stamp 1G pode trabalhar em tempo integral sem permit.",
+      "duration": "Duração do curso (1 ano pós/mestrado, 3–4 anos graduação) + 1G 12–24 meses.",
+      "processing_time": "Admissão na universidade (meses) + registro IRP.",
+      "costs": [
+        {
+          "item": "Mensalidade de mestrado não-UE (ex.: MSc Digital Marketing Galway €21.450 em 2027/28; TU Dublin ~€13.500)",
+          "min": 13500,
+          "max": 21450,
+          "currency": "EUR",
+          "per": "um",
+          "source_ids": [
+            "s62"
+          ]
+        },
+        {
+          "item": "Curso/estudo do cônjuge (precisa de Stamp 2 próprio; ex.: curso de inglês ILEP)",
+          "min": 1600,
+          "max": 6400,
+          "currency": "EUR",
+          "per": "um",
+          "source_ids": [
+            "s32"
+          ]
+        },
+        {
+          "item": "Seguro saúde de estudante",
+          "min": 150,
+          "max": 250,
+          "currency": "EUR",
+          "per": "pessoa",
+          "source_ids": [
+            "s33"
+          ]
+        }
+      ],
+      "path_to_pr": "Stamp 1G -> Critical Skills/GEP -> Stamp 4 -> cidadania. Só o 1G e o tempo com permit contam como residência. Estimativa: ~8 anos após chegar com a regra atual (5 anos contáveis); ~11 anos se a reforma de 2026 (8 anos contáveis) for aprovada — cenário mais provável para quem chega em 2029–2031, pois o projeto não prevê transição para quem ainda não tem 5 anos.",
+      "years_to_citizenship": 8,
+      "source_ids": [
+        "s2",
+        "s3",
+        "s7",
+        "s9",
+        "s55"
+      ],
+      "proof_of_funds": {
+        "amount": 10000,
+        "currency": "EUR",
+        "per": "pessoa",
+        "notes": "€10.000 por pessoa por ano de estudo (estadia >8 meses), além da mensalidade.",
+        "source_ids": [
+          "s1",
+          "s2"
+        ]
+      }
+    },
+    {
+      "id": "critical-skills",
+      "name": "Critical Skills Employment Permit (CSEP)",
+      "type": "work",
+      "fit": "baixa",
+      "fit_why": "Melhor rota de trabalho (cônjuge vem junto e trabalha; Stamp 4 em 21 meses), mas exige ocupação da Critical Skills Occupations List — que cobre TI, engenharia, saúde, finanças; em marketing/vendas só 'international marketing experts' técnicos (pharma, SaaS B2B) e vendas B2B internacionais/TI com idioma não-UE. Português não conta (é idioma oficial de Portugal). Para quem vem de e-commerce/marketing: improvável; possível só migrando para dados/analytics/TI.",
+      "requirements": [
+        "Oferta de emprego de no mínimo 2 anos",
+        "Salário mínimo €40.904/ano (desde 1/3/2026) com diploma relevante em ocupação da CSOL; €36.848 para recém-graduado; ou €68.911 em qualquer ocupação não inelegível",
+        "Sem teste de mercado de trabalho",
+        "Diploma de 3º grau relevante (ou experiência, conforme a ocupação)"
+      ],
+      "spouse": {
+        "can_join": true,
+        "can_work": true,
+        "notes": "Família pode vir imediatamente; cônjuge recebe Stamp 1G e trabalha sem permit."
+      },
+      "work_rights": "Trabalho com o empregador patrocinador; após 21 meses pode pedir Stamp 4 (trabalho livre).",
+      "duration": "2 anos, depois Stamp 4.",
+      "processing_time": "Pedido online pelo empregador ou empregado; prazos de processamento variam (semanas).",
+      "costs": [
+        {
+          "item": "Taxa do employment permit (normalmente paga pelo empregador; o empregador não pode descontar do salário)",
+          "min": 0,
+          "max": 1000,
+          "currency": "EUR",
+          "per": "um",
+          "source_ids": [
+            "s56"
+          ]
+        }
+      ],
+      "path_to_pr": "CSEP 21 meses -> Stamp 4 -> cidadania após 5 anos contáveis (ou 8 se o projeto de 2026 for aprovado — provável para quem ainda vai chegar).",
+      "years_to_citizenship": 5,
+      "source_ids": [
+        "s12",
+        "s14",
+        "s56",
+        "s9",
+        "s55"
+      ],
+      "proof_of_funds": {
+        "amount": 0,
+        "currency": "EUR",
+        "per": "titular",
+        "notes": "Não há comprovação financeira fixa para permit de trabalho; vale a reserva de custo de vida dos primeiros meses. Na reunificação familiar via GEP, o titular precisa de renda bruta > €30.000 no ano anterior.",
+        "source_ids": [
+          "s34"
+        ]
+      }
+    },
+    {
+      "id": "general-employment",
+      "name": "General Employment Permit (GEP)",
+      "type": "work",
+      "fit": "media",
+      "fit_why": "Marketing digital, e-commerce e analista de dados não estão na lista de inelegíveis, então podem ter GEP se o empregador pagar €36.605+/ano e fizer o Labour Market Needs Test (anunciar a vaga para Irlanda/UE antes). Vendedor de loja, atendimento ao cliente, recepcionista, corretor de imóveis (estate agent) e sales supervisor são inelegíveis.",
+      "requirements": [
+        "Oferta de emprego em ocupação fora da Ineligible Occupations List",
+        "Salário mínimo €36.605/ano (desde 1/3/2026; €34.009 recém-graduado irlandês; €32.691 em algumas ocupações de cuidado/agro); equivalente a €18,05/h em 39 h/semana",
+        "Labour Market Needs Test (anúncio em DSP/EURES + outro site), salvo exceções",
+        "Regra 50:50 (pelo menos metade dos empregados da empresa do EEE)",
+        "Pedido pelo menos 12 semanas antes do início"
+      ],
+      "spouse": {
+        "can_join": true,
+        "can_work": true,
+        "notes": "Família pode pedir reunificação após 12 meses e com renda bruta acima de €30.000; cônjuge que chega recebe Stamp 1G e pode trabalhar (regra desde 15/05/2024)."
+      },
+      "work_rights": "Trabalho com o empregador; pode trocar de empregador após 9 meses.",
+      "duration": "Até 24 meses, renovável por mais 3 anos.",
+      "processing_time": "Semanas a poucos meses; pedido ao menos 12 semanas antes.",
+      "costs": [
+        {
+          "item": "Taxa do employment permit (normalmente paga pelo empregador; o empregador não pode descontar do salário)",
+          "min": 0,
+          "max": 1000,
+          "currency": "EUR",
+          "per": "um",
+          "source_ids": [
+            "s17"
+          ]
+        }
+      ],
+      "path_to_pr": "Após 57 meses de GEP pode pedir Stamp 4; cidadania após 5 anos contáveis (8 se o projeto de 2026 for aprovado — provável para quem ainda vai chegar).",
+      "years_to_citizenship": 5,
+      "source_ids": [
+        "s11",
+        "s12",
+        "s13",
+        "s16",
+        "s17",
+        "s34",
+        "s9",
+        "s55"
+      ],
+      "proof_of_funds": {
+        "amount": 0,
+        "currency": "EUR",
+        "per": "titular",
+        "notes": "Não há comprovação financeira fixa para permit de trabalho; vale a reserva de custo de vida dos primeiros meses. Na reunificação familiar via GEP, o titular precisa de renda bruta > €30.000 no ano anterior.",
+        "source_ids": [
+          "s34"
+        ]
+      }
+    }
+  ],
+  "costs": {
+    "pre_departure": [
+      {
+        "item": "Passaporte brasileiro (se vencer antes de 2031)",
+        "min": 257.25,
+        "max": 257.25,
+        "currency": "BRL",
+        "per": "pessoa",
+        "notes": "Taxa comum da PF; validade 10 anos.",
+        "source_ids": [
+          "s51"
+        ]
+      },
+      {
+        "item": "Passagem só ida Brasil–Dublin (via Lisboa/Madri/Paris/Londres)",
+        "min": 3000,
+        "max": 7000,
+        "currency": "BRL",
+        "per": "pessoa",
+        "notes": "Só ida GRU–DUB com 1–2 escalas (Lisboa, Amsterdã, Paris, Madri); buscadores em dez/2026 mostravam ~R$2.700–3.700 em datas baratas; inclui margem para trecho doméstico até São Paulo, bagagem e alta temporada. Sem voo direto.",
+        "source_ids": [
+          "s63"
+        ]
+      },
+      {
+        "item": "Certidão de casamento atualizada + apostila + tradução juramentada (útil para reunificação futura e banco)",
+        "min": 300,
+        "max": 600,
+        "currency": "BRL",
+        "per": "familia",
+        "notes": "Estimativa; não é exigida para Stamp 2, mas será para GEP/CSEP família e cidadania.",
+        "source_ids": []
+      },
+      {
+        "item": "Gatos: microchip + vacina antirrábica + sorologia (laboratório aprovado UE)",
+        "min": 1100,
+        "max": 2300,
+        "currency": "BRL",
+        "per": "gato",
+        "notes": "Microchip R$100–300 + vacina/consultas R$200–500 + sorologia R$800–1.500 (lab aprovado UE). Sorologia ≥30 dias após a vacina e ≥3 meses antes da viagem. (Revalidação: antes R$600–1.200.)",
+        "source_ids": [
+          "s57",
+          "s28",
+          "s29",
+          "s65"
+        ]
+      },
+      {
+        "item": "Gatos: certificado sanitário UE (vet + endosso MAPA/VIGIAGRO) e caixa de transporte IATA",
+        "min": 500,
+        "max": 1400,
+        "currency": "BRL",
+        "per": "gato",
+        "notes": "Exames/atestado/CVI R$300–800 + caixa IATA R$200–600. Certificado sanitário UE válido 10 dias após o carimbo oficial.",
+        "source_ids": [
+          "s57",
+          "s29",
+          "s65"
+        ]
+      },
+      {
+        "item": "Gatos: porão como bagagem acompanhada (ex.: KLM via Amsterdã, €70–500 por trecho)",
+        "min": 425,
+        "max": 3035,
+        "currency": "BRL",
+        "per": "gato",
+        "notes": "€70–500 por pet por trecho (KLM, convertido a ~R$6,07/€); intercontinental fica na parte alta. Gato de 5–8 kg + caixa passa do limite de cabine (8 kg com caixa). Aer Lingus só leva como carga; Ryanair não leva pets. Conexão ≥3 h em Amsterdã obriga carga.",
+        "source_ids": [
+          "s58",
+          "s31"
+        ],
+        "alt": "gatos-voo"
+      },
+      {
+        "item": "Gatos: carga/agência de pet relocation (se não houver opção de bagagem acompanhada)",
+        "min": 6000,
+        "max": 15000,
+        "currency": "BRL",
+        "per": "gato",
+        "alt": "gatos-voo",
+        "notes": "Estimativa: frete de porão como carga é cobrado por peso/volume ('vários milhares de reais'); serviço completo de assessoria até R$15.000.",
+        "source_ids": [
+          "s57"
+        ]
+      }
+    ],
+    "arrival": [
+      {
+        "item": "Registro IRP (Stamp 2) em Burgh Quay, Dublin",
+        "min": 300,
+        "max": 300,
+        "currency": "EUR",
+        "per": "pessoa",
+        "notes": "€300 por adulto no 1º registro e a cada renovação (vale para Stamp 2, 1, 1G, 3, 4). Fica só aqui (removido dos custos das rotas para não duplicar).",
+        "source_ids": [
+          "s3"
+        ]
+      },
+      {
+        "item": "Inspeção dos gatos na chegada (compliance check)",
+        "min": 0,
+        "max": 100,
+        "currency": "EUR",
+        "per": "gato",
+        "notes": "Taxa por animal cobrada pelo DAFM para chegadas de fora da UE; valor não publicado (relatos ~€50). Gratuita se a inspeção já foi feita no 1º aeroporto da UE na conexão.",
+        "source_ids": [
+          "s28"
+        ]
+      },
+      {
+        "item": "Caução (máx. 1 mês) + 1 mês adiantado — quarto duplo em casa compartilhada",
+        "min": 1430,
+        "max": 1930,
+        "currency": "EUR",
+        "per": "familia",
+        "notes": "Quarto duplo: Limerick €717 a Dublin centro €965 por mês.",
+        "source_ids": [
+          "s23",
+          "s48"
+        ],
+        "alt": "moradia-inicial"
+      },
+      {
+        "item": "Caução + 1º mês — apartamento 1 quarto (se conseguirem)",
+        "min": 3330,
+        "max": 4120,
+        "currency": "EUR",
+        "per": "familia",
+        "notes": "1 quarto: Galway €1.666 a Dublin €2.060.",
+        "source_ids": [
+          "s23",
+          "s48"
+        ],
+        "alt": "moradia-inicial"
+      },
+      {
+        "item": "Custo de vida sem aluguel nos 3 primeiros meses",
+        "min": 5300,
+        "max": 5700,
+        "currency": "EUR",
+        "per": "familia",
+        "notes": "~€1.770–1.900/mês para 2 pessoas (Numbeo × 1,75).",
+        "source_ids": [
+          "s45"
+        ],
+        "reserve": true
+      },
+      {
+        "item": "Hospedagem temporária até achar quarto (2–4 semanas)",
+        "min": 1000,
+        "max": 2500,
+        "currency": "EUR",
+        "per": "familia",
+        "notes": "Estimativa; achar moradia é a parte mais difícil.",
+        "source_ids": []
+      },
+      {
+        "item": "PPS number, conta bancária, chip de celular",
+        "min": 0,
+        "max": 40,
+        "currency": "EUR",
+        "per": "pessoa",
+        "notes": "PPS e conta são gratuitos; chip pré-pago ~€10–20/mês.",
+        "source_ids": []
+      }
+    ],
+    "proof_of_funds": {
+      "amount": 6665,
+      "currency": "EUR",
+      "per": "pessoa",
+      "notes": "€6.665 por pessoa (€833/mês × 8 meses) para curso de inglês de 25 semanas; €10.000 por pessoa se a estadia for maior que 8 meses/1 ano. Em vigor desde 30/06/2025 (antes €4.200/pessoa para ≤8 meses). É o mesmo dinheiro da reserva de custo de vida.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    "emergency_months": 3
+  },
+  "cities": [
+    {
+      "name": "Dublin",
+      "why": "Concentra as vagas de e-commerce, marketing digital e tecnologia (sedes europeias de big techs) e a maior comunidade brasileira; registro IRP é feito lá.",
+      "climate": "Oceânico; inverno 4–8 °C, verão 15–20 °C, chuva fina frequente.",
+      "rent_1br": 2060,
+      "rent_2br": 2563,
+      "living_couple_ex_rent": 1910,
+      "currency": "EUR",
+      "ratings": {
+        "custo": 2,
+        "qualidade_vida": 7,
+        "trabalho": 9,
+        "clima": 6,
+        "seguranca": 6
+      },
+      "source_ids": [
+        "s23",
+        "s45"
+      ]
+    },
+    {
+      "name": "Cork",
+      "why": "Segunda cidade; polo de pharma e tecnologia (Apple, etc.), aluguel um pouco menor, boa comunidade de estudantes.",
+      "climate": "Oceânico, um pouco mais ameno e chuvoso que Dublin.",
+      "rent_1br": 1783,
+      "rent_2br": 2204,
+      "living_couple_ex_rent": 1820,
+      "currency": "EUR",
+      "ratings": {
+        "custo": 4,
+        "qualidade_vida": 7,
+        "trabalho": 7,
+        "clima": 6,
+        "seguranca": 7
+      },
+      "source_ids": [
+        "s23",
+        "s45"
+      ]
+    },
+    {
+      "name": "Galway",
+      "why": "Cidade universitária e turística, escolas de inglês e dispositivos médicos; vida mais calma, mas mercado de trabalho menor.",
+      "climate": "Atlântico, ventoso e muito chuvoso.",
+      "rent_1br": 1666,
+      "rent_2br": 2343,
+      "living_couple_ex_rent": 1770,
+      "currency": "EUR",
+      "ratings": {
+        "custo": 4,
+        "qualidade_vida": 7,
+        "trabalho": 5,
+        "clima": 5,
+        "seguranca": 7
+      },
+      "source_ids": [
+        "s23",
+        "s45"
+      ]
+    },
+    {
+      "name": "Limerick",
+      "why": "Mais barata das grandes cidades (quarto duplo ~€717; apartamento 2 quartos à venda ~€238 mil), universidade e indústria; boa opção para fase de estudante.",
+      "climate": "Oceânico, chuvoso.",
+      "rent_1br": 1734,
+      "rent_2br": 2268,
+      "living_couple_ex_rent": 1780,
+      "currency": "EUR",
+      "ratings": {
+        "custo": 5,
+        "qualidade_vida": 6,
+        "trabalho": 5,
+        "clima": 6,
+        "seguranca": 6
+      },
+      "source_ids": [
+        "s23",
+        "s24",
+        "s45"
+      ]
+    }
+  ],
+  "jobs": {
+    "summary": "Mercado aquecido (desemprego 4,7%), salários altos e Dublin como hub europeu de tecnologia/e-commerce. Para quem chega, a realidade dos primeiros 1–2 anos (Stamp 2) é trabalho de meio período em hospitalidade, varejo, limpeza, entregas ou atendimento, pagando salário mínimo (€14,94/h em 2027). Vagas de marketing digital/e-commerce exigem inglês fluente; para continuar no país depois do estudo, o empregador precisa patrocinar permit (GEP ≥ €36.605 com teste de mercado). Vendas no varejo, atendimento e corretagem de imóveis (estate agent) NÃO dão permit — quem trabalha nessas áreas só consegue continuar com outra permissão (ex.: Stamp 1G como cônjuge de quem tem permit, ou após Stamp 4).",
+    "unemployment": {
+      "value": 4.7,
+      "date": "2026-11",
+      "source_ids": [
+        "s35"
+      ]
+    },
+    "minimum_wage": {
+      "amount": 14.94,
+      "period": "hora",
+      "currency": "EUR",
+      "source_ids": [
+        "s19",
+        "s53"
+      ]
+    },
+    "roles": [
+      {
+        "role": "Trabalho de meio período (estudante): barista, garçom, limpeza, loja, entregas",
+        "level": "entrada",
+        "gross_month_min": 1295,
+        "gross_month_max": 2589,
+        "net_month": 1284,
+        "currency": "EUR",
+        "notes": "20 h/semana × €14,94 = €1.295/mês (40 h nas férias = €2.589). Abaixo de €352/semana não há PRSI e os créditos zeram o IR; líquido ~€1.284 (20 h).",
+        "source_ids": [
+          "s3",
+          "s19",
+          "s21"
+        ]
+      },
+      {
+        "role": "Salário mínimo tempo integral (após ter permissão de trabalho livre)",
+        "level": "entrada",
+        "gross_month_min": 2525,
+        "gross_month_max": 2525,
+        "net_month": 2229,
+        "currency": "EUR",
+        "notes": "39 h × 52 × €14,94 = €30.298/ano. Líquido calculado com parâmetros 2027.",
+        "source_ids": [
+          "s19",
+          "s20",
+          "s21"
+        ]
+      },
+      {
+        "role": "E-commerce Executive / Marketplace Specialist (0–3 anos)",
+        "level": "perfil",
+        "gross_month_min": 2917,
+        "gross_month_max": 3750,
+        "net_month": 2816,
+        "currency": "EUR",
+        "notes": "€35–45 mil/ano. Elegível a GEP se ≥ €36.605 (não está na lista de inelegíveis). Líquido estimado no meio da faixa (€40 mil, parâmetros 2027, solteiro): ~€2.816/mês. (Revalidação: antes €2.871, que corresponde a €40.904.)",
+        "source_ids": [
+          "s36",
+          "s13"
+        ]
+      },
+      {
+        "role": "Digital Marketing / PPC Executive (Google Ads, Meta Ads)",
+        "level": "perfil",
+        "gross_month_min": 2500,
+        "gross_month_max": 3750,
+        "net_month": 2611,
+        "currency": "EUR",
+        "notes": "€30–45 mil/ano para executivo; PPC/paid media €35–55 mil. Só vale para permit se o salário oferecido passar de €36.605.",
+        "source_ids": [
+          "s37",
+          "s11"
+        ]
+      },
+      {
+        "role": "Sales Executive / SDR (vendas B2B, base sem comissão)",
+        "level": "perfil",
+        "gross_month_min": 2917,
+        "gross_month_max": 3750,
+        "net_month": 2816,
+        "currency": "EUR",
+        "notes": "€35–45 mil de base + comissão; exige inglês fluente. Business sales executive genérico é elegível a GEP; vendas B2B/TI internacionais só entram na lista crítica com idioma de país fora do EEE (português não conta). Líquido no meio da faixa (€40 mil): ~€2.816/mês (revalidação: antes €2.871).",
+        "source_ids": [
+          "s38",
+          "s14"
+        ]
+      },
+      {
+        "role": "Vendedora de loja / atendimento / recepção",
+        "level": "entrada",
+        "gross_month_min": 2525,
+        "gross_month_max": 2700,
+        "net_month": 2229,
+        "currency": "EUR",
+        "notes": "Perto do salário mínimo. Ocupações INELEGÍVEIS para permit (7111, 7211, 4216): servem só enquanto ela tiver Stamp 2, 1G ou 4.",
+        "source_ids": [
+          "s13",
+          "s19"
+        ]
+      },
+      {
+        "role": "Corretora de imóveis (estate agent / letting agent)",
+        "level": "perfil",
+        "gross_month_min": 2500,
+        "gross_month_max": 3750,
+        "net_month": 2611,
+        "currency": "EUR",
+        "notes": "Estate agents (3544) estão na lista de inelegíveis: não dá permit. Exige licença individual da PSRA (€200/ano) com qualificação Level 6+ (120 ECTS em avaliação, marketing, economia, direito etc.) ou experiência equivalente. Possível só com Stamp 1G/4 ou cidadania. Faixa salarial é estimativa sem fonte específica.",
+        "source_ids": [
+          "s13",
+          "s64"
+        ]
+      }
+    ],
+    "tax_notes": "Imposto de renda 20% até €46.500 (solteiro, 2027) e 40% acima; créditos pessoal + empregado €2.125 cada (2027); USC 0,5%/2%/3%/8% (isento até €13.000); PRSI 4,35% acima de €352/semana (desde 1/10/2026; +0,15 p.p. previsto em out/2027). Casal casado pode optar por tributação conjunta. Exemplos de líquido mensal (2027): €30.298 -> €2.229; €36.605 -> €2.611; €40.904 -> €2.871; €50.000 -> €3.363. No início o empregador aplica 'emergency tax' até a pessoa registrar o emprego no myAccount da Revenue.",
+    "shortage_lists": "Critical Skills Occupations List (SI 558/2026): TI e desenvolvimento web, engenharia, saúde (inclui psicólogo), finanças/contabilidade, big data analytics; em marketing só 'international marketing experts' técnicos (pharma, med devices, SaaS B2B). Ineligible Occupations List: inclui corretor de imóveis, vendedor de loja, televendas, supervisor de vendas, atendimento/call center, recepcionista, garçom, bar, limpeza, cozinha, motorista de van/táxi. Todo o resto pode ter GEP com teste de mercado."
+  },
+  "purchasing_power": {
+    "car_new": {
+      "model": "Toyota Yaris Cross híbrido (carro novo mais vendido em 2026)",
+      "price": 33575,
+      "currency": "EUR",
+      "source_ids": [
+        "s41",
+        "s42"
+      ]
+    },
+    "car_used": {
+      "model": "Toyota Corolla híbrido 2020, ~96 mil km",
+      "price": 19950,
+      "currency": "EUR",
+      "source_ids": [
+        "s43"
+      ]
+    },
+    "home": {
+      "desc": "Apartamento 2 quartos, preço médio pedido (Q3 2026). Dublin ~€407 mil; Galway €346 mil; Limerick €238 mil.",
+      "city": "Cork",
+      "price": 312000,
+      "currency": "EUR",
+      "source_ids": [
+        "s24"
+      ]
+    },
+    "mortgage": {
+      "down_payment_pct": 10,
+      "rate_pct": 3.52,
+      "max_years": 35,
+      "foreigners": "Regras do Banco Central: entrada mínima 10% e empréstimo até 4× a renda bruta do casal (1º imóvel). Bancos irlandeses costumam exigir residência estável (Stamp 4 ou permit com histórico de 1–2 anos de emprego na Irlanda) e histórico de crédito local; estudantes (Stamp 2) praticamente não conseguem. Juros médios de novos contratos 3,52% (set/2026), 94% taxa fixa.",
+      "source_ids": [
+        "s26",
+        "s27"
+      ]
+    },
+    "travel": [
+      {
+        "desc": "Barcelona: voo ida e volta Ryanair (~€65/pessoa) + 3 noites em hotel simples (~€100/noite), 2 pessoas",
+        "cost": 430,
+        "currency": "EUR",
+        "source_ids": [
+          "s44"
+        ]
+      },
+      {
+        "desc": "Londres de ferry/avião + 3 noites (estimativa para 2 pessoas)",
+        "cost": 600,
+        "currency": "EUR",
+        "source_ids": []
+      },
+      {
+        "desc": "Lisboa ou Porto: voo low-cost + 3 noites (estimativa para 2 pessoas)",
+        "cost": 450,
+        "currency": "EUR",
+        "source_ids": []
+      },
+      {
+        "desc": "Fim de semana na própria Irlanda (Galway/Kerry) de ônibus/trem + 2 noites (estimativa para 2 pessoas)",
+        "cost": 350,
+        "currency": "EUR",
+        "source_ids": []
+      }
+    ]
+  },
+  "safety": {
+    "summary": "A Irlanda é um dos países mais seguros e estáveis do mundo (5º no Global Peace Index 2026). Crimes violentos graves são raros; os problemas mais comuns são furtos (celular, bicicleta), arrombamentos e comportamento antissocial no centro de Dublin à noite, além de episódios de hostilidade anti-imigrante (protestos em 2023–2025). Cidades menores (Galway, Cork, Limerick) são em geral tranquilas, com alguns bairros problemáticos em Limerick.",
+    "indicators": [
+      {
+        "name": "Global Peace Index (posição)",
+        "value": "5º de 163 (score 1,371)",
+        "date": "2026",
+        "source_ids": [
+          "s40"
+        ]
+      },
+      {
+        "name": "Homicídio e crimes relacionados (12 meses)",
+        "value": "67 casos (-9% a/a)",
+        "date": "2026-Q2",
+        "source_ids": [
+          "s39"
+        ]
+      },
+      {
+        "name": "Furtos registrados (12 meses)",
+        "value": "75.052 (+2% a/a)",
+        "date": "2026-Q2",
+        "source_ids": [
+          "s39"
+        ]
+      },
+      {
+        "name": "Arrombamentos (12 meses)",
+        "value": "8.587 (-6% a/a)",
+        "date": "2026-Q2",
+        "source_ids": [
+          "s39"
+        ]
+      }
+    ]
+  },
+  "culture": [
+    {
+      "title": "Trabalho",
+      "text": "Ambiente informal e simpático ('craic'), hierarquia leve, pontualidade razoável. Muito networking via LinkedIn e indicação. Para vagas de escritório, CV de 2 páginas em inglês sem foto. Em hospitalidade, contratação rápida com CV entregue em mão."
+    },
+    {
+      "title": "Convívio e pub",
+      "text": "O pub é o centro da vida social; recusar bebida é normal, mas pagar 'rounds' (cada um paga uma rodada) é costume. Irlandeses usam muita ironia e autodepreciação; evite comparar com o Reino Unido."
+    },
+    {
+      "title": "Burocracia",
+      "text": "Quase tudo online (portal da ISD, Revenue myAccount, MyGovID). Ordem básica ao chegar: endereço -> PPS number -> conta bancária -> IRP. Guardar cartas com endereço (exigidas como comprovante). Filas de agendamento para IRP podem levar semanas."
+    },
+    {
+      "title": "Moradia",
+      "text": "Procura pelo Daft.ie e grupos; golpes de aluguel são comuns (nunca pagar caução sem ver o imóvel e o contrato). Muitos estudantes dividem casa; quem vai em casal provavelmente começará em um quarto duplo. Aquecimento e umidade são questões importantes no inverno."
+    },
+    {
+      "title": "Comunidade brasileira",
+      "text": "Uma das maiores comunidades de estudantes brasileiros da Europa, concentrada em Dublin; há igrejas, grupos de Facebook/WhatsApp e comércios brasileiros. Ajuda no início, mas atrapalha o inglês se virar a única convivência."
+    },
+    {
+      "title": "Idioma no dia a dia",
+      "text": "Sotaque irlandês e gírias ('grand', 'what's the craic', 'your man') exigem adaptação. Com A1–A2 você conseguirá só trabalhos sem atendimento complexo nos primeiros meses; o objetivo deve ser B2/C1 antes de buscar vagas de marketing e vendas."
+    },
+    {
+      "title": "Clima e rotina",
+      "text": "Escurece por volta das 16h no inverno e clareia até 22h no verão; chuva fina quase diária. Vitamina D e atividades em ambientes fechados ajudam."
+    }
+  ],
+  "laws": [
+    {
+      "title": "Registro de imigração (IRP)",
+      "text": "Quem fica mais de 90 dias deve registrar a permissão (Stamp) na ISD e portar o cartão IRP. Primeiro registro presencial em Burgh Quay, Dublin; taxa €300.",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    {
+      "title": "Limite de horas do Stamp 2",
+      "text": "20 h/semana nas aulas e 40 h/semana só em jun–set e 15/dez–15/jan. Passar do limite ou perder frequência (85%) pode impedir renovação.",
+      "source_ids": [
+        "s3",
+        "s4"
+      ]
+    },
+    {
+      "title": "Stamp 2 não conta para cidadania",
+      "text": "O tempo como estudante não é residência contável; só conta a partir de Stamp 1, 1G (graduado/cônjuge de CSEP) ou 4.",
+      "source_ids": [
+        "s7",
+        "s8"
+      ]
+    },
+    {
+      "title": "Cônjuge de estudante",
+      "text": "Estudantes, em regra, não podem trazer familiares; cada um precisa de permissão própria.",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    {
+      "title": "PPS number e impostos",
+      "text": "O número PPS é obrigatório para trabalhar; registre o emprego na Revenue (myAccount) para não pagar 'emergency tax'.",
+      "source_ids": [
+        "s21"
+      ]
+    },
+    {
+      "title": "Salário mínimo",
+      "text": "€14,15/h em 2026 e €14,94/h a partir de 1/1/2027 para maiores de 20 anos.",
+      "source_ids": [
+        "s19"
+      ]
+    },
+    {
+      "title": "Aluguel",
+      "text": "Caução máxima de 1 mês e no máximo 1 mês adiantado; reajuste anual limitado a CPI ou 2% (o menor) desde 1/3/2026; contratos registrados no RTB.",
+      "source_ids": [
+        "s48",
+        "s49"
+      ]
+    },
+    {
+      "title": "CNH",
+      "text": "A CNH brasileira não pode ser trocada; para morar mais de 12 meses é preciso fazer teste teórico, learner permit, 6 aulas EDT e prova prática.",
+      "source_ids": [
+        "s50"
+      ]
+    },
+    {
+      "title": "Gatos",
+      "text": "Entrada de fora da UE só por portos/aeroportos aprovados, com aviso prévio e inspeção; sem sorologia + 3 meses de espera o gato pode ir para quarentena ou ser devolvido.",
+      "source_ids": [
+        "s28",
+        "s29",
+        "s31",
+        "s65"
+      ]
+    },
+    {
+      "title": "Permit de trabalho",
+      "text": "Trabalhar fora das regras da sua Stamp é ilegal; mudança de ocupação para lista de inelegíveis não permite permit. Primeiro permit: ficar 9 meses no empregador.",
+      "source_ids": [
+        "s12",
+        "s13"
+      ]
+    },
+    {
+      "title": "Seguro saúde",
+      "text": "Estudante precisa de seguro privado válido durante toda a permissão; travel insurance só é aceito no 1º ano.",
+      "source_ids": [
+        "s3",
+        "s33"
+      ]
+    },
+    {
+      "title": "Drogas e álcool",
+      "text": "Cannabis é ilegal; álcool só para maiores de 18; dirigir alcoolizado tem limites muito baixos (50 mg/100 ml; 20 mg para recém-habilitados).",
+      "source_ids": []
+    }
+  ],
+  "health_family": {
+    "health": "Sistema público (HSE), mas consulta de GP é paga para quem não tem medical card/GP visit card: ~€45–65 segundo o Citizens Information (em Dublin é comum €60–70). Emergência hospitalar sem encaminhamento custa €100. Estudantes precisam de seguro privado. Com renda baixa é possível pedir medical card/GP visit card. Crianças menores de 8 anos têm GP gratuito.",
+    "parental_leave": "Licença-maternidade de 26 semanas pagas (Maternity Benefit) + 16 semanas não pagas; paternidade 2 semanas pagas (€299/semana em 2026); 9 semanas pagas de parent's leave para cada pai/mãe até o filho fazer 2 anos; 26 semanas não pagas de parental leave até 12 anos. Benefícios exigem contribuições PRSI.",
+    "childcare_school": "Escola primária e secundária pública gratuita (maioria ligada à Igreja Católica; vagas disputadas em Dublin). Creche é cara (estimativa, sem fonte oficial de média: frequentemente €1.000+/mês em Dublin antes de subsídio); o National Childcare Scheme dá subsídio universal de €2,14/h por criança (até 45 h/semana; €2,50/h a partir de set/2027) ou maior conforme a renda, e provedores em Core Funding têm teto de preço. Há 2 anos de pré-escola gratuita (ECCE) antes do primário.",
+    "psychology_study": "Graduação em Psicologia acreditada pela PSI (Psychological Society of Ireland) — 3–4 anos (Level 8). Exemplo oficial: BSc Psychology na University of Galway 2027/28 custa €22.650/ano para não-europeu (vs. €2.500/ano pago pelo aluno elegível ao Free Fees Initiative). Depois é preciso mestrado/doutorado profissional para atuar como psicóloga clínica/aconselhamento. A regulação estatutária na CORU será aberta em fases (primeiro psicólogo clínico, de aconselhamento e educacional; depois o registro geral 'Psychologist'), e o título só fica protegido após 2 anos de transição de cada registro; sem datas confirmadas. Psicólogo está na Critical Skills List (rota de permit futura); 'Counsellors' (3235) estão na lista de inelegíveis. Retomar a faculdade como estudante custa caro e o tempo não conta para cidadania; o mais barato é retomar após Stamp 4/cidadania (taxa de europeu, exige residência na UE em 3 dos últimos 5 anos para o Free Fees).",
+    "source_ids": [
+      "s46",
+      "s47",
+      "s14",
+      "s59",
+      "s60",
+      "s61",
+      "s62",
+      "s13"
+    ]
+  },
+  "pets": {
+    "summary": "Possível e sem quarentena se o protocolo for seguido. O Brasil é país não listado pela UE, então os gatos precisam de microchip, vacina antirrábica, sorologia (titulação ≥0,5 UI/ml) e esperar 3 meses após a coleta de sangue antes de entrar. Chegada só por Dublin, Cork ou Shannon (aeroportos) ou portos de Dublin, Ringaskiddy e Rosslare, com aviso prévio e inspeção paga. Com gatos de 5–8 kg (mais a caixa), a cabine é praticamente impossível; o realista é porão como bagagem acompanhada numa companhia europeia que voe Brasil–Europa–Dublin (ex.: KLM via Amsterdã, €70–500 por trecho; dois gatos podem até dividir uma caixa grande se cada um tiver ≤14 kg) ou carga via agência. Aer Lingus só aceita pets como carga (IAG Cargo) e Ryanair não leva pets.",
+    "quarantine": "Nenhuma se estiver tudo em ordem; se faltar algo, quarentena ou devolução às custas do dono.",
+    "steps": [
+      "Microchip ISO 11784/11785 (antes da vacina)",
+      "Vacina antirrábica (primária: esperar 21 dias)",
+      "Coleta de sangue ≥30 dias após a vacina e envio a laboratório aprovado pela UE; resultado ≥0,5 UI/ml",
+      "Esperar 3 meses a partir da data da coleta (planejar 4–6 meses antes da viagem)",
+      "Certificado sanitário da UE preenchido por veterinário e CVI emitido pelo MAPA/VIGIAGRO (desde 1/6/2026 o pedido ao MAPA é feito pelo veterinário; mínimo 90 dias entre a coleta da sorologia e o CVI); válido 10 dias",
+      "Reservar o porão (AVIH) junto com a passagem — ex.: KLM aceita até 75 kg pet+caixa e exige reserva ≥48 h antes; evitar conexão ≥3 h em Amsterdã (vira carga). Conferir caixa IATA e limite de peso",
+      "Aviso prévio no Advance Notice Portal (DAFM) pelo menos 24 h antes e reserva da inspeção",
+      "Pet deve chegar com o dono ou até 5 dias antes/depois com pessoa autorizada",
+      "Inspeção na chegada; só sair do aeroporto/porto depois dela"
+    ],
+    "costs": [
+      {
+        "item": "Microchip + vacina + sorologia (por gato)",
+        "min": 1100,
+        "max": 2300,
+        "currency": "BRL",
+        "source_ids": [
+          "s57"
+        ]
+      },
+      {
+        "item": "Exames, atestado, CVI e caixa IATA (por gato)",
+        "min": 500,
+        "max": 1400,
+        "currency": "BRL",
+        "source_ids": [
+          "s57"
+        ]
+      },
+      {
+        "item": "Voo no porão como bagagem acompanhada (por gato, por trecho)",
+        "min": 70,
+        "max": 500,
+        "currency": "EUR",
+        "source_ids": [
+          "s58"
+        ]
+      },
+      {
+        "item": "Alternativa: carga/agência de pet relocation (por gato)",
+        "min": 6000,
+        "max": 15000,
+        "currency": "BRL",
+        "source_ids": [
+          "s57"
+        ]
+      },
+      {
+        "item": "Inspeção na chegada (por animal; valor não publicado)",
+        "min": 0,
+        "max": 100,
+        "currency": "EUR",
+        "source_ids": [
+          "s28"
+        ]
+      }
+    ],
+    "source_ids": [
+      "s28",
+      "s29",
+      "s30",
+      "s31",
+      "s57",
+      "s58",
+      "s65"
+    ]
+  },
+  "consultancies": {
+    "regulation": "A Irlanda NÃO tem órgão que regule consultores de imigração (diferente do Reino Unido ou Canadá): qualquer pessoa pode se dizer 'consultor'. Quem tem dever profissional e seguro são os solicitors (advogados), registrados na Law Society of Ireland e supervisionados pela Legal Services Regulatory Authority. Agências de intercâmbio brasileiras e irlandesas vendem cursos e recebem comissão das escolas — não são assessoria jurídica. As escolas precisam estar no ILEP/TrustEd Ireland (QQI).",
+    "how_to_verify": [
+      "Conferir se a escola e o curso estão no ILEP atual (arquivo da ISD) ou têm selo TrustEd Ireland da QQI antes de pagar",
+      "Pagar a escola diretamente (escolas ILEP não aceitam dinheiro em espécie e devem ter conta separada/proteção ao aluno)",
+      "Para advogado: buscar o nome no 'Find a Solicitor' da Law Society of Ireland",
+      "Ler as regras sempre no site oficial da ISD (irishimmigration.ie) e no Citizens Information",
+      "Desconfiar de quem 'garante' visto, permit ou emprego"
+    ],
+    "entities": [
+      {
+        "name": "Immigration Service Delivery (ISD) - Department of Justice",
+        "kind": "orgao-oficial",
+        "url": "https://www.irishimmigration.ie",
+        "notes": "Regras de Stamp 2, registro IRP, cidadania."
+      },
+      {
+        "name": "Department of Enterprise, Tourism and Employment - Employment Permits",
+        "kind": "orgao-oficial",
+        "url": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/",
+        "notes": "Permits CSEP/GEP, listas de ocupações."
+      },
+      {
+        "name": "Citizens Information",
+        "kind": "orgao-oficial",
+        "url": "https://www.citizensinformation.ie",
+        "notes": "Informação pública gratuita e confiável sobre direitos, impostos, moradia."
+      },
+      {
+        "name": "QQI - TrustEd Ireland",
+        "kind": "registro",
+        "url": "https://www.qqi.ie",
+        "notes": "Selo estatutário que substitui o ILEP para escolas de inglês e instituições."
+      },
+      {
+        "name": "Law Society of Ireland - Find a Solicitor",
+        "kind": "registro",
+        "url": "https://www.lawsociety.ie",
+        "notes": "Verificar se o advogado é solicitor registrado."
+      },
+      {
+        "name": "Legal Services Regulatory Authority (LSRA)",
+        "kind": "orgao-oficial",
+        "url": "https://www.lsra.ie",
+        "notes": "Reclamações contra advogados."
+      },
+      {
+        "name": "Irish Council for International Students (ICOS)",
+        "kind": "associacao",
+        "url": "https://www.internationalstudents.ie",
+        "notes": "ONG que orienta estudantes internacionais gratuitamente."
+      },
+      {
+        "name": "Immigrant Council of Ireland",
+        "kind": "associacao",
+        "url": "https://www.immigrantcouncil.ie",
+        "notes": "Independent Law Centre sem fins lucrativos; orientação jurídica a migrantes."
+      },
+      {
+        "name": "Migrant Rights Centre Ireland (MRCI)",
+        "kind": "associacao",
+        "url": "https://www.mrci.ie",
+        "notes": "Direitos trabalhistas de migrantes."
+      },
+      {
+        "name": "Residential Tenancies Board (RTB)",
+        "kind": "orgao-oficial",
+        "url": "https://rtb.ie",
+        "notes": "Registro de aluguéis e reclamações contra proprietários."
+      },
+      {
+        "name": "Agências de intercâmbio (ex.: grandes redes brasileiras)",
+        "kind": "empresa",
+        "url": "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-options/interim-list-of-eligible-programmes-ilep",
+        "notes": "Exemplo genérico, não é recomendação. Comparar preço direto com a escola; agência não substitui advogado."
+      }
+    ],
+    "scam_alerts": [
+      "Golpe de aluguel: anúncio barato, 'proprietário' no exterior pede caução por transferência antes de visitar — nunca pague sem ver o imóvel e o contrato",
+      "Escola fechada ou retirada do ILEP depois do pagamento: em 2026 algumas escolas foram retiradas da lista e houve sanções por problemas de reembolso — confira a lista no dia do pagamento e exija proteção do aluno (learner protection)",
+      "'Consultor' que promete permit de trabalho ou 'sponsor' mediante pagamento: na Irlanda o permit é pedido pelo empregador e taxas não podem ser descontadas do trabalhador",
+      "Venda de 'pacotes' com comprovação financeira emprestada (dinheiro que entra e sai da conta): a ISD pode recusar e registrar fraude",
+      "Ofertas de trabalho acima de 20 h/semana 'por fora' durante o período letivo: viola o Stamp 2 e pode impedir renovação"
+    ]
+  },
+  "citizenship": {
+    "years": 5,
+    "requirements": [
+      "5 anos (1.826 dias) de residência contável nos últimos 9 anos, incluindo 1 ano contínuo imediatamente antes do pedido (até 70 dias de ausência nesse último ano)",
+      "Stamp 2/2A (estudante) NÃO conta; Stamp 1, 1G (graduado ou cônjuge de Critical Skills), 4 contam",
+      "Bom caráter, intenção de continuar morando na Irlanda, declaração de fidelidade em cerimônia",
+      "Taxa de pedido €175 + certificado €950 (adulto)",
+      "Projeto de lei (Irish Nationality and Citizenship (Amendment) Bill 2026; aprovação para redação prioritária em 09/09/2026, General Scheme publicado em 21/09/2026, pré-escrutínio na Comissão de Justiça em nov/2026): 8 anos para a maioria (2 contínuos antes do pedido + 6 nos 10 anos anteriores), teste de inglês/irlandês e de civismo, renda mínima e sem depender de benefícios por 2 anos. Única transição prevista: pedidos já protocolados antes da entrada em vigor. Ainda NÃO é lei em dez/2026; entrada em vigor por ordem ministerial, sem data."
+    ],
+    "dual_allowed": true,
+    "source_ids": [
+      "s7",
+      "s8",
+      "s9",
+      "s54",
+      "s55"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Reminder on Student Finance requirements from 30 June 2025",
+      "url": "https://www.irishimmigration.ie/reminder-on-student-finance-requirements-from-30-june-2025",
+      "publisher": "Immigration Service Delivery (Dept. of Justice)",
+      "kind": "oficial",
+      "topic": "Stamp 2 - comprovação financeira",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "€10.000 (1 ano), €833/mês = €4.998 (6 meses) ou €6.665 (8 meses), desde 30/06/2025. | Revalidação 03/12/2026: página aberta, valor confirmado."
+    },
+    {
+      "id": "s2",
+      "title": "Information on Student Finances",
+      "url": "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-options/a-fee-paying-private-primary-or-secondary-school/information-on-student-finances",
+      "publisher": "Immigration Service Delivery",
+      "kind": "oficial",
+      "topic": "Stamp 2 - comprovação financeira",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "€10.000 para residência >8 meses; €833/mês ou €6.665 para ≤8 meses; €10.000 por ano subsequente. | Revalidação 03/12/2026: página aberta, valor confirmado."
+    },
+    {
+      "id": "s3",
+      "title": "Frequently asked questions for students",
+      "url": "https://www.irishimmigration.ie/coming-to-study-in-ireland/frequently-asked-questions-for-students",
+      "publisher": "Immigration Service Delivery",
+      "kind": "oficial",
+      "topic": "Stamp 2 - trabalho, família, registro, limites",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "20h/40h (jun–set e 15/dez–15/jan); estudantes normalmente não podem trazer família; registro €300 em Burgh Quay; inglês máx. 2 anos (3 × 8 meses); máx. 7 anos como estudante. | Revalidação 03/12/2026: página aberta, valor confirmado."
+    },
+    {
+      "id": "s4",
+      "title": "Planning to study in Ireland?",
+      "url": "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-options/planning-to-study-in-ireland",
+      "publisher": "Immigration Service Delivery",
+      "kind": "oficial",
+      "topic": "Stamp 2 - requisitos do curso de inglês",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Curso ≥25 semanas, ≥15 h/semana, ≥85% de frequência, prova final; até 3 permissões de 8 meses. | Revalidação 03/12/2026: página aberta, valor confirmado."
+    },
+    {
+      "id": "s5",
+      "title": "English Language Students Stamp 2 Bridging Permission 2026 Update",
+      "url": "https://www.irishimmigration.ie/english-language-students-stamp-2-bridging-permission-2026-update",
+      "publisher": "Immigration Service Delivery",
+      "kind": "oficial",
+      "topic": "Stamp 2 - transição inglês para ensino superior",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Visto via resultado de busca: permissão-ponte até 30/09/2026 para quem terminou o 3º curso de inglês (máximo) e entra em curso superior até out/2026. | Revalidação: página aberta e confirmada (publicada 15/04/2026). Também vale para quem concluiu o 2º curso em/após 1/7; aviso válido só de 1/5 a 31/8/2026 — medida pontual de 2026, já expirada, não é regra permanente."
+    },
+    {
+      "id": "s7",
+      "title": "How to Become an Irish Citizen Guide",
+      "url": "https://www.irishimmigration.ie/how-to-become-an-irish-citizen-guide",
+      "publisher": "Immigration Service Delivery",
+      "kind": "oficial",
+      "topic": "Cidadania - residência contável",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Stamp 2/2A não contam; Stamp 1 e 1G (graduado ou cônjuge de CSEP) contam; certificado €950; Stamp 4 após ~21 meses de CSEP. | Revalidação 03/12/2026: página aberta, valor confirmado."
+    },
+    {
+      "id": "s8",
+      "title": "Becoming an Irish citizen through naturalisation",
+      "url": "https://www.citizensinformation.ie/en/moving-country/irish-citizenship/becoming-an-irish-citizen-through-naturalisation",
+      "publisher": "Citizens Information Board",
+      "kind": "oficial",
+      "topic": "Cidadania - requisitos e taxas",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Taxa €175 + até €950; 1 ano contínuo + 4 anos nos 8 anteriores; 70 dias de ausência no último ano; tempo de Stamp 2 não conta. | Revalidação 03/12/2026: página aberta, valor confirmado."
+    },
+    {
+      "id": "s9",
+      "title": "Government approval secured for the priority drafting of the Irish Nationality and Citizenship (Amendment) Bill 2026",
+      "url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/press-releases/government-approval-secured-for-the-priority-drafting-of-the-irish-nationality-and-citizenship-amendment-bill-2026",
+      "publisher": "Department of Justice, Home Affairs and Migration",
+      "kind": "oficial",
+      "topic": "Cidadania - reforma proposta",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Proposta: residência de 5 para 8 anos, teste de idioma e civismo, autossuficiência. Ainda em pré-escrutínio legislativo (set/2026). | Revalidação: página aberta. Aprovação do Governo em 09/09/2026; General Scheme publicado em 21/09/2026; pré-escrutínio na Comissão de Justiça em nov/2026 (ver s54). Ainda não é lei em dez/2026."
+    },
+    {
+      "id": "s11",
+      "title": "Government unveils roadmap for gradual increase in employment permit salary thresholds",
+      "url": "https://enterprise.gov.ie/en/news-and-events/department-news/2025/december/20251202.html",
+      "publisher": "Department of Enterprise, Tourism and Employment (DETE)",
+      "kind": "oficial",
+      "topic": "Permits - salário mínimo (MAR)",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Primeiro aumento em 1/3/2026; GEP €36.605 = €18,05/h (39 h × 52); aumentos graduais até 2030 com indexação. | Revalidação 03/12/2026: página aberta, valor confirmado."
+    },
+    {
+      "id": "s12",
+      "title": "Types of employment permits",
+      "url": "https://www.citizensinformation.ie/en/moving-country/working-in-ireland/employment-permits/overview-employment-permits",
+      "publisher": "Citizens Information Board",
+      "kind": "oficial",
+      "topic": "Permits - CSEP e GEP",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "GEP €36.605 desde 1/3/2026, regra 50:50, família após 1 ano, Stamp 4 após 57 meses; CSEP: família imediata, cônjuge 1G, Stamp 4 após 21 meses; troca de empregador após 9 meses. | Revalidação 03/12/2026: página aberta, valor confirmado."
+    },
+    {
+      "id": "s13",
+      "title": "Ineligible Occupations List (IOL) - SI 558 2026",
+      "url": "https://enterprise.gov.ie/en/publications/publication-files/ineligible-occupations-list.docx",
+      "publisher": "DETE",
+      "kind": "oficial",
+      "topic": "Permits - ocupações inelegíveis",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Versão de 28/10/2026. Inelegíveis: estate agents (3544), sales administrators, recepcionistas, vendedores de loja, televendas, sales supervisors, call center (exceto idioma não-UE), customer service managers, garçons, bar, limpeza etc. | Revalidação 03/12/2026: página aberta, valor confirmado."
+    },
+    {
+      "id": "s14",
+      "title": "Critical Skills Occupations List (CSOL) - SI 558 2026",
+      "url": "https://enterprise.gov.ie/en/publications/publication-files/critical-skills-occupations-list.docx",
+      "publisher": "DETE",
+      "kind": "oficial",
+      "topic": "Permits - ocupações críticas",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Versão de 28/10/2026. Inclui TI (2133–2139, inclusive web design), engenharia, saúde (inclui Psychologist 2212), data/big data analytics; em marketing/vendas só 3542 (vendas B2B/TI internacional com idioma não-UE) e 3543 (international marketing experts em pharma, med devices, SaaS B2B). | Revalidação 03/12/2026: página aberta, valor confirmado."
+    },
+    {
+      "id": "s15",
+      "title": "Ireland's revised roadmap on minimum annual remuneration thresholds for employment permits",
+      "url": "https://www.lewissilkin.com/en/insights/2025/12/11/irelands-revised-roadmap-on-minimum-annual-remuneration-thresholds-for-employment-permits",
+      "publisher": "Lewis Silkin (escritório de advocacia)",
+      "kind": "secundaria",
+      "topic": "Permits - CSEP salários",
+      "checked_at": "2026-12-03",
+      "verification": "nao-confirmado",
+      "notes": "CSEP €40.904 (com diploma), €68.911 (sem diploma relevante), recém-graduado €36.848 (CSEP) e €34.009 (GEP). Visto por resultado de busca; consistente com várias fontes. | Revalidação: página não reaberta; os mesmos valores (€40.904, €68.911, €36.848) foram confirmados na fonte oficial s56 (DETE), para a qual as referências foram redirecionadas."
+    },
+    {
+      "id": "s16",
+      "title": "Employment permits and family members",
+      "url": "https://www.citizensinformation.ie/en/moving-country/working-in-ireland/employment-permits/spousal-work-permit-scheme",
+      "publisher": "Citizens Information Board",
+      "kind": "oficial",
+      "topic": "Permits - cônjuge",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Desde 15/05/2024 cônjuge de GEP com Stamp 3 pode trabalhar sem permit e passa a Stamp 1G; não se aplica a cônjuge que está como estudante/visitante. | Revalidação 03/12/2026: página aberta, valor confirmado."
+    },
+    {
+      "id": "s17",
+      "title": "General Employment Permit",
+      "url": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/general-employment-permit",
+      "publisher": "DETE",
+      "kind": "oficial",
+      "topic": "Permits - GEP",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Labour Market Needs Test; pedido ≥12 semanas antes; até 24 meses + 3 anos; thresholds €32.691/€34.009/€36.605. | Revalidação 03/12/2026: página aberta, valor confirmado."
+    },
+    {
+      "id": "s19",
+      "title": "Budget 2027",
+      "url": "https://www.citizensinformation.ie/en/money-and-tax/budgets/budget-2027",
+      "publisher": "Citizens Information Board",
+      "kind": "oficial",
+      "topic": "Salário mínimo e impostos 2027",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Salário mínimo €14,94/h a partir de 1/1/2027 (era €14,15 em 2026); banda de 20% sobe a €46.500 (solteiro); créditos pessoal/empregado €2.125 cada; USC 2% até €30.300. | Revalidação 03/12/2026: página aberta, valor confirmado."
+    },
+    {
+      "id": "s20",
+      "title": "Universal Social Charge (USC)",
+      "url": "https://www.citizensinformation.ie/en/money-and-tax/tax/income-tax/universal-social-charge",
+      "publisher": "Citizens Information Board",
+      "kind": "oficial",
+      "topic": "Impostos - USC",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "2026: 0,5% até €12.012; 2% até €28.700; 3% até €70.044; 8% acima; isento se renda ≤ €13.000. | Revalidação 03/12/2026: página aberta, valor confirmado."
+    },
+    {
+      "id": "s21",
+      "title": "Paying social insurance (PRSI)",
+      "url": "https://www.citizensinformation.ie/en/social-welfare/irish-social-welfare-system/social-insurance-prsi/paying-social-insurance",
+      "publisher": "Citizens Information Board",
+      "kind": "oficial",
+      "topic": "Impostos - PRSI",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "4,35% desde 1/10/2026 (era 4,2%) para quem ganha mais de €352/semana. | Revalidação 03/12/2026: página aberta, valor confirmado."
+    },
+    {
+      "id": "s23",
+      "title": "Daft.ie Irish Rental Report Q3 2026",
+      "url": "https://www.daft.ie/report/rental/daft-ie-rental-report-2026q3-update.pdf",
+      "publisher": "Daft.ie (Ronan Lyons, TCD)",
+      "kind": "secundaria",
+      "topic": "Aluguel por cidade",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Média nacional €2.239; Dublin 1q €2.060 / 2q €2.563; Cork 1q €1.783 / 2q €2.204; Galway 1q €1.666 / 2q €2.343; Limerick 1q €1.734 / 2q €2.268; quarto duplo Dublin centro €965, Cork €789, Galway €735, Limerick €717. | Revalidação 03/12/2026: página aberta, valor confirmado."
+    },
+    {
+      "id": "s24",
+      "title": "Daft.ie Sales Report Q3 2026",
+      "url": "https://www.daft.ie/report/sales/daft-ie-sales-report-2026q3.pdf",
+      "publisher": "Daft.ie",
+      "kind": "secundaria",
+      "topic": "Preço de imóveis",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Apartamento 2 quartos (preço pedido médio): Dublin €406 mil; Cork City €312 mil; Galway City €346 mil; Limerick City €238 mil. | Revalidação: Cork €312 mil, Galway €346 mil e Limerick €238 mil confirmados na tabela das 4 cidades; para Dublin a tabela regional mostra €407 mil (diferença de arredondamento frente a €406 mil)."
+    },
+    {
+      "id": "s26",
+      "title": "Mortgage Measures",
+      "url": "https://www.centralbank.ie/financial-system/financial-stability/macro-prudential-policy/mortgage-measures",
+      "publisher": "Central Bank of Ireland",
+      "kind": "oficial",
+      "topic": "Financiamento imobiliário",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Entrada mínima 10% (1º imóvel); empréstimo até 4× a renda bruta para primeiro comprador. | Revalidação 03/12/2026: página aberta, valor confirmado."
+    },
+    {
+      "id": "s27",
+      "title": "Retail Interest Rates",
+      "url": "https://www.centralbank.ie/statistics/data-and-analysis/credit-and-banking-statistics/retail-interest-rates",
+      "publisher": "Central Bank of Ireland",
+      "kind": "oficial",
+      "topic": "Juros de financiamento",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Juros médios de novos financiamentos em set/2026: 3,52% (94% taxa fixa). Visto por resultado de busca da própria página. | Revalidação: página aberta; 3,52% em set/2026 confirmado (taxa fixa nova 3,47%, variável 4,30%; 94% fixa)."
+    },
+    {
+      "id": "s28",
+      "title": "Pet Travel: Other (países não listados)",
+      "url": "https://www.pettravel.gov.ie/pets/dogscatsferrets/other",
+      "publisher": "Department of Agriculture, Food and the Marine (DAFM)",
+      "kind": "oficial",
+      "topic": "Pets - importação",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Microchip, vacina antirrábica, sorologia, espera de 3 meses após a coleta, certificado sanitário UE, aviso prévio e inspeção (taxa por animal) em Dublin/Cork/Shannon ou portos aprovados. | Revalidação: página aberta; protocolo confirmado. Taxa de inspeção é cobrada por animal mas o valor NÃO é publicado na página oficial (relatos de viajantes: ~€50). Se a inspeção for feita no 1º ponto de entrada na UE (ex.: conexão em Amsterdã/Paris/Lisboa), não é repetida na Irlanda."
+    },
+    {
+      "id": "s29",
+      "title": "Bringing pets to Ireland",
+      "url": "https://www.citizensinformation.ie/en/moving-country/moving-to-ireland/coming-to-live-in-ireland/bringing-pets-to-ireland",
+      "publisher": "Citizens Information Board",
+      "kind": "oficial",
+      "topic": "Pets - passo a passo",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Certificado sanitário UE válido por 10 dias; aviso ao menos 24 h antes; sorologia 30 dias após vacina; se coletada fora da UE, espera de 3 meses sempre se aplica; pet não conforme pode ir para quarentena às custas do dono. | Revalidação: página aberta; 30 dias, 3 meses, 10 dias, aviso 24 h e lista de 6 pontos de entrada confirmados."
+    },
+    {
+      "id": "s32",
+      "title": "English language schools in Ireland (ILEP / Stamp 2)",
+      "url": "https://gostudy.ie/schools",
+      "publisher": "GoStudy (agência)",
+      "kind": "secundaria",
+      "topic": "Custo de curso de inglês",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Curso padrão de 25 semanas €1.600–6.400 (~€112/semana). Visto por resultado de busca. | Revalidação: página aberta, valores confirmados."
+    },
+    {
+      "id": "s33",
+      "title": "Ireland Student Visa (Stamp 2) Guide",
+      "url": "https://www.aeccglobal.com/study-in-ireland/visas/student",
+      "publisher": "AECC (agência)",
+      "kind": "secundaria",
+      "topic": "Seguro saúde de estudante",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "Apólice básica compatível com Stamp 2 ~€150–250 no 1º ano. | Revalidação: página aberta; não traz valor do seguro. Faixa €150–250/ano segue como estimativa."
+    },
+    {
+      "id": "s34",
+      "title": "Financial Thresholds for Non-EEA Family Reunification",
+      "url": "https://www.irishimmigration.ie/coming-to-join-family-in-ireland/financial-thresholds",
+      "publisher": "Immigration Service Delivery",
+      "kind": "oficial",
+      "topic": "Reunificação familiar",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Patrocinador categoria C (GEP) precisa de renda bruta > €30.000 no ano anterior. Visto por resultado de busca. | Revalidação 03/12/2026: página aberta, valor confirmado."
+    },
+    {
+      "id": "s3b",
+      "title": "Interim List of Eligible Programmes (ILEP)",
+      "url": "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-options/interim-list-of-eligible-programmes-ilep",
+      "publisher": "Immigration Service Delivery",
+      "kind": "oficial",
+      "topic": "Escolas elegíveis - ILEP/TrustEd",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "ILEP fechado a novos provedores (última atualização 20/06/2025); será substituído pelo selo TrustEd Ireland da QQI. Escolas fora da lista não podem recrutar não-europeus. | Revalidação: página aberta, valores confirmados."
+    },
+    {
+      "id": "s5b",
+      "title": "ILEP set 2026: escolas retiradas e elegibilidade Stamp 2",
+      "url": "https://gostudy.ie/pt-br/blog/ilep-setembro-2026-escolas-ingles-retiradas-stamp-2",
+      "publisher": "GoStudy (agência)",
+      "kind": "secundaria",
+      "topic": "Escolas retiradas do ILEP em 2026",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Arquivo ILEP de inglês atualizado em 17/09/2026 retirou algumas escolas; menciona sanções a escolas após inquérito sobre reembolsos (Irish Times, jul/2026). | Revalidação: página aberta; arquivo ILEP de 17/09/2026 omite LLC e Erin (retiradas) e EC Dublin (fechada por insolvência do grupo EC, ~14/09/2026). A menção a sanções após inquérito sobre reembolsos não foi vista no extrato."
+    },
+    {
+      "id": "s18",
+      "title": "Minimum wage",
+      "url": "https://www.citizensinformation.ie/en/employment/employment-rights-and-conditions/pay-and-employment/minimum-wage",
+      "publisher": "Citizens Information Board",
+      "kind": "oficial",
+      "topic": "Salário mínimo 2026",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "€14,15/h desde 1/1/2026 (20 anos ou mais). Visto por resultado de busca da página. | Revalidação 03/12/2026: página aberta, valor confirmado."
+    },
+    {
+      "id": "s22",
+      "title": "Visa requirements for entering Ireland",
+      "url": "https://www.citizensinformation.ie/en/moving-country/visas-for-ireland/visa-requirements-for-entering-ireland",
+      "publisher": "Citizens Information Board",
+      "kind": "oficial",
+      "topic": "Visto de entrada",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Brasil está na lista de países cujos cidadãos não precisam de visto para entrar na Irlanda. | Revalidação: página aberta, valores confirmados."
+    },
+    {
+      "id": "s25",
+      "title": "Rents up over 7% in year to September, report finds",
+      "url": "https://www.rte.ie/news/business/2026/1117/1599455-rent-inflation-report",
+      "publisher": "RTÉ",
+      "kind": "secundaria",
+      "topic": "Aluguel - tendência",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Aluguel de mercado +7,3% em 12 meses até set/2026; média €2.239; 2.800 imóveis disponíveis (pré-Covid ~4.400). | Revalidação 03/12/2026: página aberta, valor confirmado."
+    },
+    {
+      "id": "s30",
+      "title": "Commission Implementing Regulation (EU) No 577/2013 - Annex II Part 2",
+      "url": "https://www.legislation.gov.uk/eur/2013/577/data.html",
+      "publisher": "Comissão Europeia (texto via legislation.gov.uk)",
+      "kind": "oficial",
+      "topic": "Pets - lista de países",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "Lista Parte 2 (AR, AU, AW, BA, BB, BH, BM, BQ, BY, CA, CL...) não inclui o Brasil -> país não listado, exige sorologia. Fonte secundária indica que o Reg. 577/2013 foi substituído pelo Reg. (UE) 2026/636 em abril/2026, mantendo o Brasil como não listado. | Revalidação: não reaberta. A fonte oficial do MAPA (s65, set/2026) confirma que o Brasil segue exigindo sorologia para a UE (país não listado) sob as novas regras da UE de 2026."
+    },
+    {
+      "id": "s31",
+      "title": "Pet Travel",
+      "url": "https://gov.ie/en/department-of-agriculture-food-and-the-marine/publications/pet-travel",
+      "publisher": "DAFM",
+      "kind": "oficial",
+      "topic": "Pets - cabine/porão e entradas",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "DAFM não se opõe a pet na cabine ou como bagagem; a decisão é da companhia aérea. Pet deve chegar com o dono ou até 5 dias antes/depois com pessoa autorizada. Entradas de fora da UE: Cork, Dublin, Shannon, Dublin Port, Ringaskiddy, Rosslare. | Revalidação: conteúdo da página conferido via busca (lista de pontos de entrada TPOE e regras de trânsito)."
+    },
+    {
+      "id": "s35",
+      "title": "Monthly Unemployment November 2026",
+      "url": "https://www.cso.ie/en/releasesandpublications/ep/p-mue/monthlyunemploymentnovember2026",
+      "publisher": "Central Statistics Office (CSO)",
+      "kind": "oficial",
+      "topic": "Desemprego",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Desemprego 4,7% (nov/2026); jovens 15–24 anos 11,7%; 25–74 anos 3,6%. | Revalidação: página aberta, valores confirmados."
+    },
+    {
+      "id": "s36",
+      "title": "E-Commerce Executive Salaries Ireland: 2026 Salary Guide",
+      "url": "https://www.morganmckinley.com/ie/salary-guide/data/e-commerce-executive/ireland",
+      "publisher": "Morgan McKinley (recrutadora)",
+      "kind": "secundaria",
+      "topic": "Salário e-commerce",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "E-Commerce Executive: 0–3 anos €35–45 mil; 3–5 anos €45–55 mil; 5+ anos €55–65 mil. | Revalidação: página aberta, valores confirmados."
+    },
+    {
+      "id": "s37",
+      "title": "Marketing, PR & Communications Salary & Hiring Guide Ireland 2026",
+      "url": "https://www.spencerrecruitment.com/news-event/marketing-pr-communications-salary-hiring-guide-ireland-2026",
+      "publisher": "Spencer Recruitment",
+      "kind": "secundaria",
+      "topic": "Salário marketing",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Marketing Assistant €28–35 mil; Digital Marketing Executive €30–45 mil; Marketing Executive €33–55 mil; PPC/Paid Media €35–55 mil. | Revalidação: página aberta, valores confirmados."
+    },
+    {
+      "id": "s38",
+      "title": "Sales Salaries in Ireland 2026",
+      "url": "https://www.totalsolutions.ie/salary-guide/sales",
+      "publisher": "Total Solutions (recrutadora)",
+      "kind": "secundaria",
+      "topic": "Salário vendas",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Sales Executive 0–3 anos €35–45 mil (base, sem comissão); Account Manager 0–3 anos €45–60 mil. | Revalidação: página aberta, valores confirmados."
+    },
+    {
+      "id": "s39",
+      "title": "Main Results Recorded Crime Q2 2026",
+      "url": "https://www.cso.ie/en/releasesandpublications/ep/p-rc/recordedcrimeq22026/mainresults",
+      "publisher": "CSO",
+      "kind": "oficial",
+      "topic": "Segurança - crimes registrados",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "12 meses até Q2/2026: homicídio e relacionados 67 (-9%); roubo/assalto 2.299; arrombamento 8.587 (-6%); furto 75.052 (+2%). | Revalidação: página aberta, valores confirmados."
+    },
+    {
+      "id": "s40",
+      "title": "Global Peace Index - 2026 ranking",
+      "url": "https://en.wikipedia.org/wiki/Global_Peace_Index",
+      "publisher": "Wikipedia (dados do Institute for Economics & Peace)",
+      "kind": "secundaria",
+      "topic": "Segurança - ranking",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Irlanda 5º lugar no GPI 2026 (score 1,371). | Revalidação: página aberta, valores confirmados."
+    },
+    {
+      "id": "s41",
+      "title": "New Car Registrations: +15% in October 2026",
+      "url": "https://simi.ie/en/news/new-car-registrations-15-in-october-2026-battery-electric-55",
+      "publisher": "SIMI",
+      "kind": "secundaria",
+      "topic": "Carros mais vendidos",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Modelos mais vendidos em 2026: Toyota Yaris Cross, Hyundai Tucson, Skoda Octavia, Kia Sportage, Skoda Kodiaq. | Revalidação: página aberta, valores confirmados."
+    },
+    {
+      "id": "s42",
+      "title": "Toyota Yaris Cross",
+      "url": "https://www.toyota.ie/models/yaris-cross",
+      "publisher": "Toyota Ireland",
+      "kind": "secundaria",
+      "topic": "Preço carro novo",
+      "checked_at": "2026-12-04",
+      "verification": "corrigido",
+      "notes": "A partir de €33.575 (+ entrega ~€1.000). | Revalidação: página aberta; €33.575 com a nota \"includes dealer and related charges\" (entrega calculada em €1.000 já incluída). Antes o arquivo somava +€1.000 (€34.575); corrigido para €33.575."
+    },
+    {
+      "id": "s43",
+      "title": "Used Toyota Corolla cars for sale",
+      "url": "https://www.cars.ie/used-toyota-corolla-cars",
+      "publisher": "Cars.ie",
+      "kind": "secundaria",
+      "topic": "Preço carro usado",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "Corolla 2019–2021 anunciado entre ~€17.950 e €19.950 (ex.: Hatchback 2020, 96 mil km, €19.950). Visto por resultado de busca. | Revalidação: cars.ie não abriu (falha de acesso); preço do Corolla usado segue sem confirmação."
+    },
+    {
+      "id": "s44",
+      "title": "Dublin to Barcelona cheap flights",
+      "url": "https://www.skyscanner.ie/routes/dub/bcn/dublin-to-barcelona.html",
+      "publisher": "Skyscanner",
+      "kind": "secundaria",
+      "topic": "Viagens",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "Ida e volta Ryanair DUB–BCN a partir de ~€54–67 por pessoa (sem bagagem despachada). | Revalidação: não reaberta; preço de passagem é dinâmico."
+    },
+    {
+      "id": "s45",
+      "title": "Cost of Living in Dublin / Cork / Galway / Limerick",
+      "url": "https://www.numbeo.com/cost-of-living/in/Dublin",
+      "publisher": "Numbeo",
+      "kind": "secundaria",
+      "topic": "Custo de vida sem aluguel",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Pessoa sozinha sem aluguel: Dublin €1.092; Cork €1.038; Galway €1.014; Limerick €1.018. Casal estimado = 1,75 × pessoa sozinha. | Revalidação: página aberta, valores confirmados."
+    },
+    {
+      "id": "s46",
+      "title": "Leave for parents",
+      "url": "https://www.citizensinformation.ie/en/employment/employment-rights-and-conditions/leave-and-holidays/leave-for-parents",
+      "publisher": "Citizens Information Board",
+      "kind": "oficial",
+      "topic": "Licenças parentais",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Maternidade 26 semanas pagas + 16 não pagas; paternidade 2 semanas pagas (€299/semana em 2026); parent's leave 9 semanas pagas por pai/mãe; parental leave 26 semanas não pagas até 12 anos. | Revalidação: 26 semanas pagas + 16 não pagas de maternidade, 2 semanas de paternidade e 26 semanas de parental leave (até 12 anos) confirmados; o valor €299/semana e as 9 semanas de parent's leave não apareceram no extrato aberto."
+    },
+    {
+      "id": "s47",
+      "title": "Statutory Regulation of Psychologists / FAQ Opening of Registers",
+      "url": "https://www.coru.ie/about-us/registration-boards/psychologists-registration-board/faqs/opening-of-registers",
+      "publisher": "CORU",
+      "kind": "oficial",
+      "topic": "Psicologia - regulamentação",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "Registro estatutário de psicólogos ainda não aberto (fim de 2026); título 'psychologist' será protegido após abertura e período de transição de 2 anos. PSI é a associação profissional que acredita cursos. | Revalidação: a FAQ da CORU confirma abertura em fases (primeiro registros de psicólogo clínico, de aconselhamento e educacional; depois o registro geral 'Psychologist') e proteção do título só após 2 anos de transição; não informa datas nem se algum registro já abriu."
+    },
+    {
+      "id": "s48",
+      "title": "Setting and reviewing private rents from 1 March 2026 / What can the RTB investigate",
+      "url": "https://rtb.ie/compliance/what-can-the-rtb-investigate",
+      "publisher": "Residential Tenancies Board (RTB)",
+      "kind": "oficial",
+      "topic": "Aluguel - regras",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Caução máxima de 1 mês e no máximo 1 mês adiantado; desde 1/3/2026 reajuste anual limitado a CPI ou 2% (o menor), em todo o país; mercado pode 'resetar' no início de nova locação. | Revalidação: página aberta, valores confirmados."
+    },
+    {
+      "id": "s49",
+      "title": "Rent increases in private rented housing",
+      "url": "https://www.citizensinformation.ie/en/housing/renting-a-home/landlords-rights-and-responsibilities/rent-increases-in-private-rented-housing",
+      "publisher": "Citizens Information Board",
+      "kind": "oficial",
+      "topic": "Aluguel - regras 2026",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Residential Tenancies (Miscellaneous Provisions) Act 2026: cap nacional de 2%/CPI; apartamentos novos (início após 10/06/2025) só CPI. | Revalidação: página aberta, valores confirmados."
+    },
+    {
+      "id": "s50",
+      "title": "Foreign driving licences in Ireland",
+      "url": "https://www.citizensinformation.ie/en/travel-and-recreation/motoring/driver-licensing/exchanging-foreign-driving-permit",
+      "publisher": "Citizens Information Board",
+      "kind": "oficial",
+      "topic": "CNH",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Brasil não está entre os países com troca de habilitação; quem fica mais de 12 meses precisa fazer todo o processo (teste teórico, learner permit, 6 aulas EDT em vez de 12, prova prática). | Revalidação: página aberta, valores confirmados."
+    },
+    {
+      "id": "s51",
+      "title": "Obter passaporte",
+      "url": "https://www.gov.br/pt-br/servicos/obter-passaporte-comum-para-brasileiro",
+      "publisher": "Polícia Federal (gov.br)",
+      "kind": "oficial",
+      "topic": "Passaporte",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Taxa comum R$ 257,25; validade 10 anos para maiores de 18. | Revalidação: página aberta, valores confirmados."
+    },
+    {
+      "id": "s52",
+      "title": "Independent Law Centre",
+      "url": "https://www.immigrantcouncil.ie/independent-law-centre",
+      "publisher": "Immigrant Council of Ireland",
+      "kind": "oficial",
+      "topic": "Consultoria jurídica gratuita",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "ONG reconhecida como Independent Law Centre (2006), pode representar migrantes; sem fins lucrativos. | Revalidação: página aberta, valores confirmados."
+    },
+    {
+      "id": "s53",
+      "title": "Budget 2027 - salário mínimo €14,94 (Low Pay Commission)",
+      "url": "https://assets.gov.ie/static/documents/14a24e70/Low_Pay_Commission_Annual_Report_2026.pdf",
+      "publisher": "Low Pay Commission / Governo da Irlanda",
+      "kind": "oficial",
+      "topic": "Salário mínimo 2027",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Recomendação de €14,94/h a partir de 1/1/2027 (= €582,66/semana em 39 h). | Revalidação 03/12/2026: página aberta, valor confirmado."
+    },
+    {
+      "id": "s56",
+      "title": "Critical Skills Employment Permit",
+      "url": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/critical-skills-employment-permit",
+      "publisher": "DETE",
+      "kind": "oficial",
+      "topic": "Permits - CSEP salários",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Thresholds €36.848 (graduado, últimos 12 meses), €40.904 (CSOL com diploma relevante), €68.911 (qualquer ocupação fora da lista de inelegíveis). Checklist oficial: €40.904 = €20,17/h em 39 h; oferta de 2 anos. Roadmap: indexação anual 2027–2030 pela variação dos salários médios (CSO); valor de 2027 ainda 'TBD'."
+    },
+    {
+      "id": "s54",
+      "title": "Over 4,000 people set to attend the Gleneagle Arena in Killarney to receive their Irish Citizenship",
+      "url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/press-releases/over-4000-people-set-to-attend-the-gleneagle-arena-in-killarney-to-receive-their-irish-citizenship",
+      "publisher": "Department of Justice, Home Affairs and Migration",
+      "kind": "oficial",
+      "topic": "Cidadania - status da reforma",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Nota de fim de nov/2026: o General Scheme do projeto de 2026 esteve nas duas semanas anteriores em pré-escrutínio legislativo na Comissão de Justiça; o Governo vai considerar as opiniões. Projeto ainda não publicado/aprovado."
+    },
+    {
+      "id": "s55",
+      "title": "Irish Citizenship Changes 2026: 5 to 8 Years",
+      "url": "https://stampwise.ie/citizenship-changes",
+      "publisher": "StampWise.ie",
+      "kind": "secundaria",
+      "topic": "Cidadania - regras de transição",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "General Scheme: 8 anos = 2 contínuos antes do pedido + 6 nos 10 anteriores. Única cláusula de transição (Head 9) protege pedidos já protocolados antes da entrada em vigor; não há transição para quem ainda não tem 5 anos. Ministro da Justiça (07/09/2026): quem tiver 4 anos e 10 meses na entrada em vigor será afetado; Taoiseach (24/09/2026): situação de quem já está no país 'será analisada'. Entrada em vigor por ordem ministerial, sem data."
+    },
+    {
+      "id": "s57",
+      "title": "Quanto custa transportar um gato para a Europa?",
+      "url": "https://petviajante.com.br/quanto-custa-levar-gato-para-europa",
+      "publisher": "Pet Viajante (assessoria de transporte de pets)",
+      "kind": "secundaria",
+      "topic": "Gatos - custos no Brasil",
+      "verification": "verificado",
+      "notes": "Por gato: microchip R$100–300; vacina antirrábica + consultas R$200–500; sorologia R$800–1.500; exames, atestados e CVI R$300–800; caixa R$200–600; taxa aérea na cabine US$150–400; assessoria R$800–15.000. Frete de porão/carga 'pode custar vários milhares de reais'.",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "id": "s58",
+      "title": "Flying with your pet in the cabin or hold - KLM",
+      "url": "https://www.klm.ie/information/pets/reservation",
+      "publisher": "KLM Royal Dutch Airlines",
+      "kind": "secundaria",
+      "topic": "Gatos - companhia aérea",
+      "verification": "verificado",
+      "notes": "Cabine: 1 gato por passageiro, máx. 8 kg COM a caixa (46×28×24 cm), só Economy/Business europeia. Porão (AVIH, bagagem): até 75 kg pet+caixa; 2 adultos de porte similar podem dividir a caixa se cada um tiver ≤14 kg. Taxa €70–500 por trecho só de ida conforme rota/cabine×porão. Conexão ≥3 h em Amsterdã obriga envio via KLM Cargo. Outras fontes (Travelnuity, 2026): Aer Lingus só leva pets como carga via IAG Cargo; Ryanair não leva pets.",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "id": "s59",
+      "title": "GPs and private patients",
+      "url": "https://www.citizensinformation.ie/en/health/health-services/gp-and-hospital-services/gps-and-private-patients",
+      "publisher": "Citizens Information Board",
+      "kind": "oficial",
+      "topic": "Saúde - consulta GP",
+      "verification": "verificado",
+      "notes": "Sem tabela fixa; consulta de GP custa ~€45 a €65 (áreas urbanas). Maiores de 70 e menores de 8 anos têm GP visit card (consulta gratuita).",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "id": "s60",
+      "title": "Charges for hospital services",
+      "url": "https://www.citizensinformation.ie/en/health/health-services/gp-and-hospital-services/hospital-charges",
+      "publisher": "Citizens Information Board",
+      "kind": "oficial",
+      "topic": "Saúde - emergência",
+      "verification": "verificado",
+      "notes": "Emergência sem encaminhamento de GP: €100 (sem cobrança com medical card ou carta de encaminhamento).",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "id": "s61",
+      "title": "National Childcare Scheme (NCS)",
+      "url": "https://www.citizensinformation.ie/en/education/pre-school-education-and-childcare/national-childcare-scheme",
+      "publisher": "Citizens Information Board",
+      "kind": "oficial",
+      "topic": "Creche - subsídios",
+      "verification": "verificado",
+      "notes": "Subsídio universal €2,14/h por criança até 45 h/semana (sobe para €2,50/h em set/2027 para primeira infância); subsídio por renda (máximo com renda ≤€34.000; €38.500 a partir de set/2027). Provedores em Core Funding têm teto de preço. ECCE: 2 anos de pré-escola gratuita antes do primário. Valor médio de mensalidade de creche não informado nesta página.",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "id": "s62",
+      "title": "Digital Marketing (MSc) e Bachelor of Science (Psychology) - fees 2027/28",
+      "url": "https://www.universityofgalway.ie/courses/taught-postgraduate-courses/digitalmarketingmsc",
+      "publisher": "University of Galway",
+      "kind": "oficial",
+      "topic": "Mensalidades não-UE",
+      "verification": "verificado",
+      "notes": "MSc Digital Marketing 2027/28: não-UE €21.450 (UE €12.150). BSc Psychology (GY104) 2027/28: não-UE €22.650/ano; UE €5.748 (aluno elegível ao Free Fees Initiative paga só contribuição €2.350 + taxa €150 = €2.500/ano). Dados do BSc conferidos na página de fees da universidade via busca.",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "id": "s63",
+      "title": "Passagens São Paulo - Dublin",
+      "url": "https://www.momondo.com.br/passagem/sao-paulo/dublin",
+      "publisher": "momondo",
+      "kind": "secundaria",
+      "topic": "Passagens Brasil-Irlanda",
+      "verification": "nao-confirmado",
+      "notes": "Página aberta, mas os preços são dinâmicos e não renderizaram no extrato; no resultado de busca (dez/2026) apareciam só ida GRU–DUB de R$2.710 (United, 2 escalas) e R$3.348–3.420 (Air France/KLM-GOL, 1 escala); TAP a partir de R$3.685 (Mundi). Sem voo direto.",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "id": "s64",
+      "title": "Applying for a New Licence / Guide to becoming a Licensed PSP (jun/2026)",
+      "url": "https://www.psr.ie/licensees/licence-applications/applying-for-a-new-licence",
+      "publisher": "Property Services Regulatory Authority (PSRA)",
+      "kind": "oficial",
+      "topic": "Corretagem - licença",
+      "verification": "verificado",
+      "notes": "Corretor (estate agent, licença B) e agente de aluguel (C) precisam de licença PSRA; individual (empregado) €200/ano, empresa/autônomo €1.380/ano, renovação anual. Qualificação mínima: curso Level 6+ no NFQ com 120 ECTS (L6–8) em 7 matérias (avaliação, marketing/prática, economia, direito etc.) ou alternativa com 2 anos de experiência + 100 ECTS. Trabalhar sem licença é crime.",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "id": "s65",
+      "title": "ATENÇÃO UNIÃO EUROPEIA (set/26) - exigências para levar cães e gatos",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/vigilancia-agropecuaria/animais-estimacao/sair-do-brasil/uniao-europeia-site-mapa-set26.pdf",
+      "publisher": "Ministério da Agricultura e Pecuária (MAPA/VIGIAGRO)",
+      "kind": "oficial",
+      "topic": "Gatos - saída do Brasil",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Vale para a Irlanda. Microchip ISO antes ou no mesmo dia da vacina; sorologia ≥30 dias após a vacina; novas regras da UE desde 23/04/2026: no mínimo 90 dias entre a coleta e a emissão do CVI; desde 1/6/2026 a solicitação do CVI ao MAPA só pode ser feita por médico-veterinário."
+    }
+  ]
+}

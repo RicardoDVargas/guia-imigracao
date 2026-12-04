@@ -1,0 +1,2015 @@
+{
+  "code": "de",
+  "name": "Alemanha",
+  "currency": "EUR",
+  "language": "Alemão",
+  "updated_at": "2026-12-04",
+  "summary": {
+    "verdict": "Alemanha é a opção 'escada' mais barata de entrar: Ausbildung (formação profissional paga, 3 anos) para você e para quem for junto, ou Chancenkarte para quem tem diploma, seguida de reagrupamento do cônjuge. Exige alemão B1 (Ausbildung) ou pelo menos A1/B1 (Chancenkarte) antes de sair — com 4–7 h/semana de estudo ao longo de alguns anos é possível. Cidadania em 5 anos de residência legal (a 'turbo' de 3 anos foi revogada em 30/10/2025) com dupla cidadania permitida.",
+    "pros": [
+      "Rota Ausbildung paga salário desde o 1º mês (mín. 724 €/mês em 2026 e 764 € em 2027; E-commerce/varejo pagam ~1.000–1.300 € por convenção) e existe a Ausbildung 'Kaufmann/-frau im E-Commerce' — ideal para quem trabalha com e-commerce/marketing digital",
+      "Chancenkarte: 1 ano para procurar emprego no país, podendo trabalhar 20 h/semana",
+      "Cidadania com 5 anos e dupla cidadania permitida desde 27/06/2024",
+      "Cônjuge de trabalhador qualificado não precisa provar alemão e pode trabalhar sem restrição; brasileiro pode entrar sem visto para reagrupamento",
+      "Salário mínimo alto (13,90 €/h em 2026, 14,60 € em 2027), saúde pública obrigatória, Kindergeld, Elterngeld, creche barata/gratuita em vários estados",
+      "Gatos: entrada sem quarentena se cumprir microchip, vacina e titulação"
+    ],
+    "cons": [
+      "Idioma: quase todo emprego de vendas/e-commerce/imobiliária exige alemão B2+; inglês A2/B1 não basta",
+      "Tecnólogo (EAD) brasileiro: a KMK classifica o tecnólogo como formação superior abaixo do nível de Bachelor — serve para a Chancenkarte (com anabin positivo ou parecer da ZAB, 208 €), mas provavelmente NÃO para a Blue Card",
+      "Chancenkarte exige ~13.092 € em conta bloqueada (por pessoa) e não permite levar o cônjuge junto se ele não se qualificar",
+      "Mercado de trabalho fraco em 2025–2026 (desemprego 6,2%) e e-commerce não é profissão em falta",
+      "Burocracia lenta (Ausländerbehörde, Termin), inverno escuro; aluguel caro nas cidades grandes",
+      "Bürgergeld (assistência social) não é opção: depender dele bloqueia renovação e cidadania"
+    ]
+  },
+  "scores": {
+    "poder_compra": {
+      "value": 7,
+      "why": "Salário mínimo líquido ~1.700 €/mês e mediana de e-commerce 3.663 € bruto; carro e eletrônicos baratos em relação à renda; aluguel pesa nas metrópoles.",
+      "source_ids": [
+        "s11",
+        "s13"
+      ]
+    },
+    "seguranca": {
+      "value": 8,
+      "why": "Homicídios 0,9 por 100 mil (Brasil ~20); crimes registrados caíram 5,6% em 2025. Atenção a furtos, arrombamentos (+5,7%) e áreas de estação em cidades grandes.",
+      "source_ids": [
+        "s29",
+        "s30"
+      ]
+    },
+    "facilidade_visto": {
+      "value": 6,
+      "why": "Várias rotas legais abertas (Ausbildung para cada um, Chancenkarte para quem tem diploma), mas todas exigem alemão e/ou dinheiro bloqueado; reconhecimento de diploma de tecnólogo é incerto.",
+      "source_ids": [
+        "s1",
+        "s4"
+      ]
+    },
+    "custo_entrada": {
+      "value": 6,
+      "why": "Via Ausbildung o custo é baixo (salário desde o 1º mês, sem conta bloqueada se a remuneração ≥1.048 € bruto). Via Chancenkarte, curso de idioma ou estudo há conta bloqueada (13.092 €, 13.092 € por pessoa e 11.904 €, valores 2026). Exemplo do simulador para 2 pessoas com 2 gatos (ele recalcula para quem vai no seu caso): Ausbildung R$ 56–152 mil; Chancenkarte R$ 126–205 mil; estudo de um dos dois R$ 119–218 mil (sem o custo de vida do outro); busca de vaga de Ausbildung para os dois R$ 167–249 mil; curso de idioma para os dois R$ 232–365 mil.",
+      "source_ids": [
+        "s1",
+        "s4",
+        "s19",
+        "s46"
+      ]
+    },
+    "tempo_cidadania": {
+      "value": 7,
+      "why": "5 anos de residência legal (turbo de 3 anos revogada em 30/10/2025); exige B1, teste e sustento próprio.",
+      "source_ids": [
+        "s7",
+        "s8"
+      ]
+    },
+    "emprego_perfil": {
+      "value": 5,
+      "why": "E-commerce e vendas existem, mas exigem alemão fluente; e-commerce não é profissão em falta. Ausbildung contorna a falta de diploma reconhecido.",
+      "source_ids": [
+        "s13",
+        "s14"
+      ]
+    },
+    "qualidade_vida": {
+      "value": 8,
+      "why": "Saúde universal, transporte público com passe nacional de 63 €/mês (66,80 € em 2027), direitos trabalhistas fortes, proteção ao inquilino (caução máx. 3 aluguéis).",
+      "source_ids": [
+        "s36",
+        "s40"
+      ]
+    },
+    "clima": {
+      "value": 5,
+      "why": "Inverno frio e escuro (médias de 0–5 °C, dias de ~8 h de luz), verões amenos a quentes; muito diferente do Brasil. Estimativa geral, sem fonte específica.",
+      "source_ids": []
+    },
+    "familia": {
+      "value": 8,
+      "why": "Kindergeld 259 €/criança, Elterngeld (65% do líquido, 300–1.800 €), licença parental de até 3 anos, direito legal a vaga em creche, escola pública gratuita; filho nascido no país pode ganhar cidadania alemã.",
+      "source_ids": [
+        "s32",
+        "s33",
+        "s8"
+      ]
+    }
+  },
+  "visa_routes": [
+    {
+      "id": "ausbildung",
+      "name": "Ausbildung (formação profissional dual paga) — §16a AufenthG",
+      "type": "study",
+      "fit": "alta",
+      "fit_why": "Melhor rota para quem tem pouco dinheiro: a empresa paga salário de aprendiz durante 3 anos. Existe a Ausbildung 'Kaufmann/-frau im E-Commerce' (para quem trabalha com e-commerce) e há 'Immobilienkaufmann/-frau' ou 'Kaufmann/-frau im Einzelhandel' (para quem vem de vendas ou imóveis). Cada um tem o próprio visto, então um casal vai junto sem depender do outro. Exige alemão (normalmente B1; A2 em algumas formações) e um contrato de Ausbildung assinado antes do visto.",
+      "requirements": [
+        "Contrato de Ausbildung assinado com empresa alemã (Jobbörse da Bundesagentur für Arbeit, IHK, sites das empresas)",
+        "Alemão normalmente B1 (o consulado aceita A2 em algumas formações ou matrícula em curso preparatório de alemão)",
+        "Certificado de conclusão do ensino médio (ou diploma) apostilado e com tradução juramentada; não há exigência legal de 'Anerkennung' do ensino médio para Ausbildung em empresa — a empresa avalia",
+        "Sustento: remuneração de aprendiz ≥1.048 € bruto ou 822 € líquido por mês (2026); se for menor, completar a diferença com conta bloqueada ou Verpflichtungserklärung. Ausbildung escolar (sem salário): 959 € líquidos/mês",
+        "Aprovação da Bundesagentur für Arbeit/ZAV (a empresa pode pedir antes)",
+        "Seguro saúde (ao começar entra no seguro público obrigatório)"
+      ],
+      "spouse": {
+        "can_join": true,
+        "can_work": true,
+        "notes": "O ideal é cada um ter a sua Ausbildung (visto próprio, sem depender do outro). Reagrupamento ao aprendiz é possível (§30), mas exige sustento e moradia para os dois — quase nunca fecha com salário de aprendiz — e, em regra, alemão A1 do cônjuge (a dispensa de alemão vale para cônjuge de trabalhador qualificado). Se vier, pode trabalhar sem restrição."
+      },
+      "work_rights": "Trabalha na empresa da formação; pode ter trabalho extra de até 20 h/semana.",
+      "duration": "Duração da formação (normalmente 3 anos; pode ser encurtada).",
+      "processing_time": "Algumas semanas a ~3 meses (Termin pelo portal consular).",
+      "costs": [
+        {
+          "item": "Taxa de visto nacional alemão",
+          "min": 75,
+          "max": 75,
+          "currency": "EUR",
+          "per": "pessoa",
+          "notes": "Paga em reais no consulado.",
+          "source_ids": [
+            "s17",
+            "s18"
+          ]
+        },
+        {
+          "item": "Emissão do título de residência (eAT) na Ausländerbehörde",
+          "min": 100,
+          "max": 100,
+          "currency": "EUR",
+          "per": "pessoa",
+          "notes": "§45 AufenthV; prorrogações 93–96 €.",
+          "source_ids": [
+            "s35"
+          ]
+        },
+        {
+          "item": "Custo de vida até o primeiro salário (1–2 meses, 2 pessoas, aluguel incluído)",
+          "min": 2400,
+          "max": 6300,
+          "currency": "EUR",
+          "per": "familia",
+          "notes": "1 mês em Leipzig (1 quarto) a 2 meses em Berlim (2 quartos). Estimativa própria.",
+          "source_ids": [
+            "s23",
+            "s24"
+          ],
+          "reserve": true
+        }
+      ],
+      "path_to_pr": "Após a Ausbildung: até 18 meses para procurar emprego qualificado; com Ausbildung alemã concluída e 2 anos de emprego qualificado, pede a Niederlassungserlaubnis (§18c).",
+      "years_to_citizenship": 5,
+      "source_ids": [
+        "s4",
+        "s9",
+        "s10",
+        "s20",
+        "s43"
+      ],
+      "proof_of_funds": {
+        "amount": 1296,
+        "currency": "EUR",
+        "per": "pessoa",
+        "notes": "Só se a remuneração do aprendiz for menor que 1.048 € bruto/mês (2026): exemplo, aprendiz de E-commerce com 940 € bruto → faltam ~108 €/mês × 12 = 1.296 € em conta bloqueada. Com remuneração ≥1.048 € bruto, a comprovação é zero.",
+        "source_ids": [
+          "s4"
+        ]
+      }
+    },
+    {
+      "id": "chancenkarte",
+      "name": "Chancenkarte (cartão de oportunidade) — §20a AufenthG",
+      "type": "jobseek",
+      "fit": "media",
+      "fit_why": "Viável para quem tem diploma superior ou de tecnólogo e 2 anos de experiência na área após o diploma: 2 pts idade (≤35) + 2 pts experiência + 2 pts alemão B1 (3 com B2) = 6–7 pontos. Pré-requisito: diploma superior ou formação profissional ≥2 anos reconhecida pelo Estado no Brasil — o tecnólogo (MEC) serve, mas precisa de anabin positivo (curso e instituição) ou Statement of Comparability da ZAB (208 €). A KMK classifica o tecnólogo abaixo do nível de Bachelor, o que não impede a Chancenkarte, mas pesa no passo seguinte (Blue Card). Quem não tem diploma nem curso técnico de 2 anos não se qualifica; um cônjuge nessa situação não vem junto e entra depois por reagrupamento.",
+      "requirements": [
+        "Diploma superior (tecnólogo MEC) ou formação profissional ≥2 anos reconhecida pelo Estado no Brasil + anabin positivo ou Statement of Comparability da ZAB",
+        "Alemão A1 ou inglês B2 (mínimo) e 6 pontos",
+        "Comprovação financeira: 1.091 € líquidos/mês (2026) — conta bloqueada de 13.092 € para 12 meses, contrato de meio período que pague isso ou Verpflichtungserklärung",
+        "Seguro saúde para toda a estadia"
+      ],
+      "spouse": {
+        "can_join": false,
+        "can_work": false,
+        "notes": "Cônjuge só entra junto se também tiver Chancenkarte. Quando o titular conseguir emprego qualificado e trocar de título, o cônjuge vem por reagrupamento (sem prova de alemão; brasileiros podem entrar sem visto e pedir na Ausländerbehörde)."
+      },
+      "work_rights": "Até 20 h/semana em qualquer trabalho + experiências de até 2 semanas por empregador.",
+      "duration": "Até 12 meses; 'Folge-Chancenkarte' de até 2 anos se houver oferta qualificada que ainda não dê outro título.",
+      "processing_time": "Cerca de 6 semanas, segundo o consulado.",
+      "costs": [
+        {
+          "item": "Taxa de visto nacional alemão (só o titular)",
+          "min": 75,
+          "max": 75,
+          "currency": "EUR",
+          "per": "um",
+          "notes": "Paga em reais no consulado.",
+          "source_ids": [
+            "s17",
+            "s18"
+          ]
+        },
+        {
+          "item": "Statement of Comparability (ZAB) do diploma de tecnólogo",
+          "min": 208,
+          "max": 208,
+          "currency": "EUR",
+          "per": "um",
+          "notes": "Só o titular. Taxa oficial da ZAB 2026.",
+          "source_ids": [
+            "s50"
+          ]
+        },
+        {
+          "item": "Seguro saúde incoming/viagem (12 meses)",
+          "min": 900,
+          "max": 1800,
+          "currency": "EUR",
+          "per": "um",
+          "notes": "Estimativa; exigido até haver emprego com seguro público.",
+          "source_ids": []
+        },
+        {
+          "item": "Taxa do provedor da conta bloqueada",
+          "min": 80,
+          "max": 200,
+          "currency": "EUR",
+          "per": "um",
+          "notes": "Estimativa (abertura + manutenção).",
+          "source_ids": []
+        },
+        {
+          "item": "Conta bloqueada (12 × 1.091 €)",
+          "min": 13092,
+          "max": 13092,
+          "currency": "EUR",
+          "per": "um",
+          "notes": "Dinheiro do próprio titular, liberado 1.091 €/mês: é a reserva de vida do primeiro ano.",
+          "source_ids": [
+            "s1"
+          ],
+          "reserve": true
+        }
+      ],
+      "path_to_pr": "Com emprego qualificado, troca para Blue Card ou §18a/§18b → Niederlassungserlaubnis após 21–36 meses conforme o título.",
+      "years_to_citizenship": 6,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s18",
+        "s45",
+        "s50"
+      ],
+      "proof_of_funds": {
+        "amount": 13092,
+        "currency": "EUR",
+        "per": "titular",
+        "notes": "1.091 € líquidos/mês × 12 (2026), em conta bloqueada, Verpflichtungserklärung ou emprego de meio período que pague isso. Só o titular; é o mesmo dinheiro da reserva de vida do 1º ano.",
+        "source_ids": [
+          "s1",
+          "s2"
+        ]
+      }
+    },
+    {
+      "id": "ausbildungsplatzsuche",
+      "name": "Visto para procurar vaga de Ausbildung — §17 AufenthG",
+      "type": "jobseek",
+      "fit": "media",
+      "fit_why": "Para procurar a vaga de Ausbildung já na Alemanha: menores de 35 anos com alemão B1, 1.091 €/mês bloqueados (até 9 meses = 9.819 € por pessoa) e certificado escolar que dê acesso ao ensino superior alemão. O ensino médio brasileiro sozinho só dá acesso ao Studienkolleg (DAAD/uni-assist), então quem só tem ensino médio provavelmente não cumpre esse ponto (a não ser que semestres de faculdade já cursados contem — confirmar com o consulado); quem tem tecnólogo concluído tem acesso direto ao ensino superior na área (KMK), então deve cumprir.",
+      "requirements": [
+        "Idade abaixo de 35 anos",
+        "Alemão B1",
+        "Certificado escolar que dê acesso ao ensino superior alemão (ensino médio brasileiro sozinho não basta; tecnólogo concluído dá acesso na área)",
+        "1.091 €/mês (2026) em conta bloqueada ou Verpflichtungserklärung"
+      ],
+      "spouse": {
+        "can_join": false,
+        "can_work": false,
+        "notes": "Visto individual; cada um pede o seu."
+      },
+      "work_rights": "Até 20 h/semana e experiências de até 2 semanas.",
+      "duration": "Até 9 meses.",
+      "processing_time": "Semanas a meses.",
+      "costs": [
+        {
+          "item": "Taxa de visto nacional alemão",
+          "min": 75,
+          "max": 75,
+          "currency": "EUR",
+          "per": "pessoa",
+          "notes": "Paga em reais no consulado.",
+          "source_ids": [
+            "s17",
+            "s18"
+          ]
+        },
+        {
+          "item": "Seguro saúde incoming/viagem (9 meses)",
+          "min": 700,
+          "max": 1400,
+          "currency": "EUR",
+          "per": "pessoa",
+          "notes": "Estimativa; exigido até haver emprego com seguro público.",
+          "source_ids": []
+        },
+        {
+          "item": "Conta bloqueada (9 × 1.091 €)",
+          "min": 9819,
+          "max": 9819,
+          "currency": "EUR",
+          "per": "pessoa",
+          "notes": "Reserva de vida; liberada mês a mês.",
+          "source_ids": [
+            "s4"
+          ],
+          "reserve": true
+        }
+      ],
+      "path_to_pr": "Vira visto de Ausbildung (§16a) ao assinar contrato (mudança de finalidade: 98 €).",
+      "years_to_citizenship": 6,
+      "source_ids": [
+        "s4",
+        "s38",
+        "s45",
+        "s48"
+      ],
+      "proof_of_funds": {
+        "amount": 9819,
+        "currency": "EUR",
+        "per": "pessoa",
+        "notes": "1.091 €/mês × 9 meses (2026), conta bloqueada ou Verpflichtungserklärung.",
+        "source_ids": [
+          "s4"
+        ]
+      }
+    },
+    {
+      "id": "sprachkurs",
+      "name": "Visto para curso de idioma — §16f AufenthG",
+      "type": "study",
+      "fit": "baixa",
+      "fit_why": "Permite aprender alemão na Alemanha (curso intensivo ≥18 h/semana) e trabalhar até 20 h/semana, mas é caro (13.092 € bloqueados por pessoa + curso) e não dá direito automático a ficar: depois é preciso conseguir Ausbildung, estudo ou emprego. Só faz sentido se o alemão não avançar no Brasil.",
+      "requirements": [
+        "Matrícula em curso intensivo de alemão (≥18 h/semana)",
+        "Conta bloqueada de 13.092 € (11.904 € se for curso preparatório para estudo)",
+        "Seguro saúde"
+      ],
+      "spouse": {
+        "can_join": false,
+        "can_work": false,
+        "notes": "Cada um precisa do próprio visto de curso."
+      },
+      "work_rights": "Até 20 h/semana.",
+      "duration": "Duração do curso, normalmente até 12 meses.",
+      "processing_time": "Semanas a meses.",
+      "costs": [
+        {
+          "item": "Taxa de visto nacional alemão",
+          "min": 75,
+          "max": 75,
+          "currency": "EUR",
+          "per": "pessoa",
+          "notes": "Paga em reais no consulado.",
+          "source_ids": [
+            "s17",
+            "s18"
+          ]
+        },
+        {
+          "item": "Emissão do título de residência (eAT) na Ausländerbehörde",
+          "min": 100,
+          "max": 100,
+          "currency": "EUR",
+          "per": "pessoa",
+          "notes": "§45 AufenthV; prorrogações 93–96 €.",
+          "source_ids": [
+            "s35"
+          ]
+        },
+        {
+          "item": "Curso intensivo de alemão na Alemanha (6–12 meses)",
+          "min": 2000,
+          "max": 6000,
+          "currency": "EUR",
+          "per": "pessoa",
+          "notes": "Estimativa: escolas privadas/VHS; Goethe-Institut na Alemanha custa bem mais.",
+          "source_ids": []
+        },
+        {
+          "item": "Seguro saúde incoming/viagem (12 meses)",
+          "min": 900,
+          "max": 1800,
+          "currency": "EUR",
+          "per": "pessoa",
+          "notes": "Estimativa; exigido até haver emprego com seguro público.",
+          "source_ids": []
+        },
+        {
+          "item": "Conta bloqueada (12 × 1.091 €)",
+          "min": 13092,
+          "max": 13092,
+          "currency": "EUR",
+          "per": "pessoa",
+          "notes": "Reserva de vida; liberada mês a mês.",
+          "source_ids": [
+            "s19"
+          ],
+          "reserve": true
+        }
+      ],
+      "path_to_pr": "Nenhum direto; trocar para Ausbildung/estudo/emprego depende da Ausländerbehörde.",
+      "years_to_citizenship": 7,
+      "source_ids": [
+        "s19",
+        "s46"
+      ],
+      "proof_of_funds": {
+        "amount": 13092,
+        "currency": "EUR",
+        "per": "pessoa",
+        "notes": "1.091 €/mês × 12 (2026); 11.904 € (992 €/mês) se o curso for preparatório para estudo com admissão.",
+        "source_ids": [
+          "s19",
+          "s46"
+        ]
+      }
+    },
+    {
+      "id": "blue-card",
+      "name": "EU Blue Card / profissional qualificado (§18g, §18b)",
+      "type": "work",
+      "fit": "baixa",
+      "fit_why": "Exige oferta que pague ≥50.700 € (ou ≥45.934,20 € para recém-formados <3 anos ou profissão em falta) e diploma superior comparável a um diploma alemão. Problema para quem tem tecnólogo: a KMK classifica o tecnólogo brasileiro como formação superior ABAIXO do nível de Bachelor, então é provável que anabin/ZAB não o considerem comparável e a Blue Card fique fechada com esse diploma (alternativas: complementar com bacharelado, fazer Ausbildung alemã e usar o §18a, ou o caminho por experiência do §19c). É o passo seguinte, não a porta de entrada.",
+      "requirements": [
+        "Diploma superior comparável a um diploma alemão (anabin 'entspricht/gleichwertig' ou ZAB) — tecnólogo é classificado abaixo de Bachelor pela KMK",
+        "Contrato com salário ≥50.700 €/ano (2026) ou ≥45.934,20 € (recém-formado ou profissão em falta)"
+      ],
+      "spouse": {
+        "can_join": true,
+        "can_work": true,
+        "notes": "Cônjuge sem exigência de alemão e com trabalho livre."
+      },
+      "work_rights": "Emprego qualificado correspondente.",
+      "duration": "Contrato + 3 meses, máximo 4 anos.",
+      "processing_time": "1–3 meses (procedimento acelerado §81a possível).",
+      "costs": [
+        {
+          "item": "Taxa de visto nacional alemão (só o titular)",
+          "min": 75,
+          "max": 75,
+          "currency": "EUR",
+          "per": "um",
+          "notes": "Paga em reais no consulado.",
+          "source_ids": [
+            "s17",
+            "s18"
+          ]
+        },
+        {
+          "item": "Statement of Comparability (ZAB)",
+          "min": 208,
+          "max": 208,
+          "currency": "EUR",
+          "per": "um",
+          "notes": "Só o titular.",
+          "source_ids": [
+            "s50"
+          ]
+        },
+        {
+          "item": "Emissão do título de residência (eAT) na Ausländerbehörde",
+          "min": 100,
+          "max": 100,
+          "currency": "EUR",
+          "per": "pessoa",
+          "notes": "§45 AufenthV; prorrogações 93–96 €.",
+          "source_ids": [
+            "s35"
+          ]
+        },
+        {
+          "item": "Custo de vida até o primeiro salário (1–2 meses, 2 pessoas, aluguel incluído)",
+          "min": 2400,
+          "max": 6300,
+          "currency": "EUR",
+          "per": "familia",
+          "notes": "1 mês em Leipzig (1 quarto) a 2 meses em Berlim (2 quartos). Estimativa própria.",
+          "source_ids": [
+            "s23",
+            "s24"
+          ],
+          "reserve": true
+        }
+      ],
+      "path_to_pr": "Niederlassungserlaubnis após 27 meses com A1, ou 21 meses com B1.",
+      "years_to_citizenship": 5,
+      "source_ids": [
+        "s3",
+        "s45",
+        "s50"
+      ],
+      "proof_of_funds": {
+        "amount": 0,
+        "currency": "EUR",
+        "per": "titular",
+        "notes": "Sem conta bloqueada: o contrato de trabalho comprova o sustento.",
+        "source_ids": [
+          "s3"
+        ]
+      }
+    },
+    {
+      "id": "reagrupamento",
+      "name": "Reagrupamento familiar (cônjuge) — §30 AufenthG",
+      "type": "family",
+      "fit": "alta",
+      "fit_why": "Cenário 'um vai antes': quando o titular tiver título de trabalho (Blue Card, §18a/b), o cônjuge brasileiro entra sem visto e pede a autorização na Ausländerbehörde; sem prova de alemão (vale para cônjuge de trabalhador qualificado) e com trabalho liberado. Não vale enquanto o titular estiver só com a Chancenkarte. Os custos desta rota são só os da chegada do cônjuge.",
+      "requirements": [
+        "Titular com título de trabalho válido",
+        "Sustento e moradia adequados para a família",
+        "Seguro saúde (no seguro público ela entra gratuitamente como dependente se não tiver renda)",
+        "Certidão de casamento apostilada e traduzida"
+      ],
+      "spouse": {
+        "can_join": true,
+        "can_work": true,
+        "notes": "Trabalho sem restrição assim que a autorização é emitida."
+      },
+      "work_rights": "Livre.",
+      "duration": "Acompanha o título do titular.",
+      "processing_time": "Termin na Ausländerbehörde pode levar meses.",
+      "costs": [
+        {
+          "item": "Título de residência do cônjuge (eAT)",
+          "min": 100,
+          "max": 100,
+          "currency": "EUR",
+          "per": "um",
+          "notes": "",
+          "source_ids": [
+            "s35"
+          ]
+        }
+      ],
+      "path_to_pr": "Derivado do titular; depois de 3 anos de casamento e residência pode pedir a própria.",
+      "years_to_citizenship": 5,
+      "source_ids": [
+        "s5"
+      ],
+      "proof_of_funds": {
+        "amount": 0,
+        "currency": "EUR",
+        "per": "titular",
+        "notes": "Sem valor fixo: o titular precisa comprovar renda e moradia suficientes para a família.",
+        "source_ids": [
+          "s5"
+        ]
+      }
+    },
+    {
+      "id": "studium",
+      "name": "Estudo universitário (Studienkolleg + graduação) — §16b AufenthG",
+      "type": "study",
+      "fit": "baixa",
+      "fit_why": "Rota para quem quer cursar Psicologia, mas difícil: só com o ensino médio brasileiro é preciso primeiro o Studienkolleg (1 ano, prova de admissão com alemão B1–B2), e Psicologia em universidade pública é em alemão (C1, DSH-2/TestDaF) com nota de corte muito alta. Universidade pública não cobra mensalidade (exceto Baden-Württemberg, 1.500 €/semestre para não-UE), mas exige 11.904 € bloqueados por ano. Faz mais sentido depois de uma Ausbildung, já com alemão e residência.",
+      "requirements": [
+        "Admissão em Studienkolleg ou universidade (via uni-assist): certificado do Ensino Médio com notas dos 3 anos; semestres cursados no Brasil podem contar",
+        "Alemão B2 sem curso preparatório; C1 (DSH-2/TestDaF 4) para a graduação em alemão",
+        "Comprovação de 992 €/mês — 11.904 € por ano (2026) em conta bloqueada, bolsa ou Verpflichtungserklärung",
+        "Seguro saúde de estudante"
+      ],
+      "spouse": {
+        "can_join": true,
+        "can_work": true,
+        "notes": "O cônjuge pode vir como cônjuge de estudante se houver sustento e moradia para os dois (o bloqueio de 11.904 € cobre só o estudante) e, em regra, com alemão A1; com o título de cônjuge pode trabalhar sem restrição."
+      },
+      "work_rights": "Trabalho de estudante limitado: o consulado no Brasil cita 120 dias inteiros ou 240 meios dias por ano (a lei de 2024 ampliou para 140/280 — confirmar na Ausländerbehörde).",
+      "duration": "Studienkolleg 1 ano + graduação 3–4 anos; título renovado por até 2 anos de cada vez.",
+      "processing_time": "Cerca de 6 semanas após o pedido completo (consulado).",
+      "costs": [
+        {
+          "item": "Taxa de visto nacional alemão (só a estudante)",
+          "min": 75,
+          "max": 75,
+          "currency": "EUR",
+          "per": "um",
+          "notes": "Paga em reais no consulado.",
+          "source_ids": [
+            "s46"
+          ]
+        },
+        {
+          "item": "Emissão do título de residência (eAT)",
+          "min": 100,
+          "max": 100,
+          "currency": "EUR",
+          "per": "um",
+          "notes": "§45 AufenthV.",
+          "source_ids": [
+            "s35"
+          ]
+        },
+        {
+          "item": "Semesterbeitrag (taxa semestral, inclui passe de transporte) — 1º ano",
+          "min": 300,
+          "max": 900,
+          "currency": "EUR",
+          "per": "um",
+          "notes": "Estimativa: 150–450 € por semestre conforme a universidade; não é mensalidade.",
+          "source_ids": []
+        },
+        {
+          "item": "Mensalidade em universidade pública fora de Baden-Württemberg",
+          "min": 0,
+          "max": 0,
+          "currency": "EUR",
+          "per": "um",
+          "notes": "Studienkolleg público e graduação sem mensalidade.",
+          "source_ids": [
+            "s47"
+          ],
+          "alt": "mensalidade-de"
+        },
+        {
+          "item": "Mensalidade em Baden-Württemberg (não-UE) — 1º ano",
+          "min": 3000,
+          "max": 3000,
+          "currency": "EUR",
+          "per": "um",
+          "notes": "1.500 € por semestre.",
+          "source_ids": [
+            "s47"
+          ],
+          "alt": "mensalidade-de"
+        },
+        {
+          "item": "Seguro saúde de estudante (12 meses)",
+          "min": 1300,
+          "max": 1800,
+          "currency": "EUR",
+          "per": "um",
+          "notes": "Estimativa: tarifa estudantil do seguro público (~110–150 €/mês).",
+          "source_ids": []
+        },
+        {
+          "item": "Taxa do provedor da conta bloqueada",
+          "min": 80,
+          "max": 200,
+          "currency": "EUR",
+          "per": "um",
+          "notes": "Estimativa (abertura + manutenção).",
+          "source_ids": []
+        },
+        {
+          "item": "Conta bloqueada (12 × 992 €)",
+          "min": 11904,
+          "max": 11904,
+          "currency": "EUR",
+          "per": "um",
+          "notes": "Dinheiro da própria estudante, liberado 992 €/mês: é a reserva de vida do 1º ano.",
+          "source_ids": [
+            "s46"
+          ],
+          "reserve": true
+        }
+      ],
+      "proof_of_funds": {
+        "amount": 11904,
+        "currency": "EUR",
+        "per": "titular",
+        "notes": "992 €/mês × 12 (2026, valor BAföG). Sem admissão ainda (visto §17 de candidato a estudo): 13.092 €.",
+        "source_ids": [
+          "s46"
+        ]
+      },
+      "path_to_pr": "Após o diploma alemão: até 18 meses para procurar emprego qualificado; Niederlassungserlaubnis após 2 anos de emprego qualificado (§18c).",
+      "years_to_citizenship": 8,
+      "source_ids": [
+        "s46",
+        "s47",
+        "s48",
+        "s38"
+      ]
+    }
+  ],
+  "costs": {
+    "pre_departure": [
+      {
+        "item": "Passaporte brasileiro (taxa PF)",
+        "min": 257,
+        "max": 257,
+        "currency": "BRL",
+        "per": "pessoa",
+        "notes": "",
+        "source_ids": [
+          "s41"
+        ]
+      },
+      {
+        "item": "Curso de alemão até B1 no Brasil (3–4 anos, online/escola)",
+        "min": 3000,
+        "max": 12000,
+        "currency": "BRL",
+        "per": "pessoa",
+        "notes": "Estimativa: apps + aulas online baratas até Goethe-Institut presencial.",
+        "source_ids": []
+      },
+      {
+        "item": "Exame Goethe-Zertifikat B1 (São Paulo)",
+        "min": 1335,
+        "max": 1335,
+        "currency": "BRL",
+        "per": "pessoa",
+        "notes": "Valor 2027; R$ 1.000 para alunos do Goethe.",
+        "source_ids": [
+          "s37"
+        ],
+        "routes": [
+          "ausbildung",
+          "ausbildungsplatzsuche",
+          "chancenkarte"
+        ]
+      },
+      {
+        "item": "Tradução juramentada para alemão (casamento, nascimento, diploma, histórico)",
+        "min": 800,
+        "max": 2500,
+        "currency": "BRL",
+        "per": "familia",
+        "notes": "Estimativa; cobrada por lauda.",
+        "source_ids": []
+      },
+      {
+        "item": "Apostila de Haia em cartório (vários documentos)",
+        "min": 300,
+        "max": 700,
+        "currency": "BRL",
+        "per": "pessoa",
+        "notes": "Estimativa.",
+        "source_ids": []
+      },
+      {
+        "item": "Antecedentes criminais (PF)",
+        "min": 0,
+        "max": 0,
+        "currency": "BRL",
+        "per": "pessoa",
+        "notes": "Gratuita.",
+        "source_ids": []
+      },
+      {
+        "item": "Passagem aérea Brasil → Alemanha (só ida)",
+        "min": 3000,
+        "max": 6000,
+        "currency": "BRL",
+        "per": "pessoa",
+        "notes": "Estimativa.",
+        "source_ids": []
+      },
+      {
+        "item": "Gatos: microchip + vacina antirrábica + consulta",
+        "min": 250,
+        "max": 600,
+        "currency": "BRL",
+        "per": "gato",
+        "notes": "Estimativa de preço.",
+        "source_ids": [
+          "s21"
+        ]
+      },
+      {
+        "item": "Gatos: titulação de anticorpos (laboratório aprovado pela UE)",
+        "min": 600,
+        "max": 1200,
+        "currency": "BRL",
+        "per": "gato",
+        "notes": "Estimativa de preço.",
+        "source_ids": [
+          "s21",
+          "s49"
+        ]
+      },
+      {
+        "item": "Gatos: CVI do MAPA",
+        "min": 0,
+        "max": 0,
+        "currency": "BRL",
+        "per": "gato",
+        "notes": "",
+        "source_ids": [
+          "s42"
+        ]
+      },
+      {
+        "item": "Gatos: caixa de transporte IATA grande",
+        "min": 300,
+        "max": 900,
+        "currency": "BRL",
+        "per": "gato",
+        "notes": "Estimativa.",
+        "source_ids": []
+      },
+      {
+        "item": "Gatos: transporte no porão (Lufthansa, intercontinental)",
+        "min": 150,
+        "max": 300,
+        "currency": "EUR",
+        "per": "gato",
+        "notes": "Gatos de 5–8 kg passam de 8 kg com a caixa: não vão na cabine. 150 € (caixa tamanho 1–2) ou 300 € (3–4).",
+        "source_ids": [
+          "s22"
+        ]
+      }
+    ],
+    "arrival": [
+      {
+        "item": "Caução (3 aluguéis frios) — Leipzig, 1 quarto",
+        "min": 1420,
+        "max": 1420,
+        "currency": "EUR",
+        "per": "familia",
+        "notes": "3 × 10,5 €/m² × 45 m².",
+        "source_ids": [
+          "s40",
+          "s23"
+        ],
+        "alt": "caucao"
+      },
+      {
+        "item": "Caução (3 aluguéis frios) — Berlim, 2 quartos",
+        "min": 2985,
+        "max": 2985,
+        "currency": "EUR",
+        "per": "familia",
+        "notes": "3 × 15,3 €/m² × 65 m².",
+        "source_ids": [
+          "s40",
+          "s23"
+        ],
+        "alt": "caucao"
+      },
+      {
+        "item": "Caução (3 aluguéis frios) — Hamburgo, 2 quartos",
+        "min": 3220,
+        "max": 3220,
+        "currency": "EUR",
+        "per": "familia",
+        "notes": "3 × 16,5 €/m² × 65 m².",
+        "source_ids": [
+          "s40",
+          "s23"
+        ],
+        "alt": "caucao"
+      },
+      {
+        "item": "Caução (3 aluguéis frios) — Munique, 2 quartos",
+        "min": 4620,
+        "max": 4620,
+        "currency": "EUR",
+        "per": "familia",
+        "notes": "3 × 23,7 €/m² × 65 m².",
+        "source_ids": [
+          "s40",
+          "s23"
+        ],
+        "alt": "caucao"
+      },
+      {
+        "item": "Móveis, cozinha (muitos apartamentos vêm sem cozinha) e utensílios",
+        "min": 1500,
+        "max": 4000,
+        "currency": "EUR",
+        "per": "familia",
+        "notes": "Estimativa com usados (Kleinanzeigen) e IKEA.",
+        "source_ids": []
+      },
+      {
+        "item": "Chip de celular e primeiro mês",
+        "min": 10,
+        "max": 25,
+        "currency": "EUR",
+        "per": "pessoa",
+        "notes": "Estimativa.",
+        "source_ids": []
+      },
+      {
+        "item": "Conversão da CNH (autoescola + provas) — opcional",
+        "min": 0,
+        "max": 1200,
+        "currency": "EUR",
+        "per": "um",
+        "notes": "CNH brasileira vale 6 meses; depois precisa refazer provas. Custo é estimativa.",
+        "source_ids": [
+          "s31"
+        ]
+      }
+    ],
+    "proof_of_funds": {
+      "amount": 0,
+      "currency": "EUR",
+      "per": "pessoa",
+      "notes": "Valor geral zero: a comprovação depende da rota e está em visa_routes[].proof_of_funds (2026): Chancenkarte 13.092 € (1.091 €/mês × 12, só o titular); busca de vaga de Ausbildung 9.819 € por pessoa (9 meses); curso de idioma 13.092 € por pessoa; estudo/Studienkolleg 11.904 € (992 €/mês × 12); Ausbildung em empresa só a diferença se a remuneração for < 1.048 € bruto; Blue Card e reagrupamento sem valor fixo (contrato/renda).",
+      "source_ids": [
+        "s1",
+        "s4",
+        "s19",
+        "s46"
+      ]
+    },
+    "emergency_months": 3
+  },
+  "cities": [
+    {
+      "name": "Leipzig",
+      "why": "A grande cidade mais barata do leste: aluguel cerca de 30% menor que Berlim, polo de logística e comércio (hub aéreo de cargas), universidade grande e muita vaga de Ausbildung no comércio. Fica a 1h15 de Berlim de trem.",
+      "climate": "Continental: inverno frio (−2 a 4 °C), verão quente (até ~25–30 °C).",
+      "rent_1br": 610,
+      "rent_2br": 880,
+      "living_couple_ex_rent": 1790,
+      "currency": "EUR",
+      "ratings": {
+        "custo": 8,
+        "qualidade_vida": 8,
+        "trabalho": 6,
+        "clima": 5,
+        "seguranca": 7
+      },
+      "source_ids": [
+        "s23",
+        "s24"
+      ]
+    },
+    {
+      "name": "Berlim",
+      "why": "Maior polo de startups e e-commerce, onde inglês é mais aceito no trabalho e há a maior comunidade brasileira; aluguel subiu muito e achar apartamento é difícil.",
+      "climate": "Continental: inverno frio e cinzento (−1 a 4 °C), verão até ~25 °C.",
+      "rent_1br": 824,
+      "rent_2br": 1190,
+      "living_couple_ex_rent": 1950,
+      "currency": "EUR",
+      "ratings": {
+        "custo": 5,
+        "qualidade_vida": 7,
+        "trabalho": 8,
+        "clima": 5,
+        "seguranca": 6
+      },
+      "source_ids": [
+        "s23",
+        "s25"
+      ]
+    },
+    {
+      "name": "Hamburgo",
+      "why": "Cidade de comércio e logística com grandes empresas de varejo online; salários acima da média; chuvosa.",
+      "climate": "Oceânico: inverno ameno e úmido (0–5 °C), muita chuva, verão ~22 °C.",
+      "rent_1br": 878,
+      "rent_2br": 1268,
+      "living_couple_ex_rent": 2000,
+      "currency": "EUR",
+      "ratings": {
+        "custo": 5,
+        "qualidade_vida": 8,
+        "trabalho": 8,
+        "clima": 4,
+        "seguranca": 7
+      },
+      "source_ids": [
+        "s23"
+      ]
+    },
+    {
+      "name": "Munique",
+      "why": "Salários mais altos e cidade mais segura, mas o aluguel mais caro do país (quase o dobro de Leipzig); para salário de aprendiz não fecha.",
+      "climate": "Continental alpino: inverno frio com neve (−3 a 3 °C), verão ~25 °C.",
+      "rent_1br": 1200,
+      "rent_2br": 1735,
+      "living_couple_ex_rent": 2100,
+      "currency": "EUR",
+      "ratings": {
+        "custo": 3,
+        "qualidade_vida": 9,
+        "trabalho": 8,
+        "clima": 5,
+        "seguranca": 9
+      },
+      "source_ids": [
+        "s23"
+      ]
+    }
+  ],
+  "purchasing_power": {
+    "car_new": {
+      "model": "VW Golf 1.5 (preço médio de novo, Numbeo Berlim)",
+      "price": 29800,
+      "currency": "EUR",
+      "source_ids": [
+        "s25"
+      ]
+    },
+    "car_used": {
+      "model": "VW Golf ano 2022 (média dos anúncios)",
+      "price": 21758,
+      "currency": "EUR",
+      "source_ids": [
+        "s26"
+      ]
+    },
+    "home": {
+      "desc": "Apartamento de ~70 m² (3.263 €/m² × 70 m², Q2/2026)",
+      "city": "Leipzig",
+      "price": 228410,
+      "currency": "EUR",
+      "source_ids": [
+        "s27"
+      ]
+    },
+    "mortgage": {
+      "down_payment_pct": 20,
+      "rate_pct": 4.05,
+      "max_years": 30,
+      "foreigners": "Bancos alemães financiam estrangeiros residentes, mas preferem residência permanente (Niederlassungserlaubnis) ou contrato de trabalho por tempo indeterminado fora do período de experiência; com título temporário é mais difícil. Na prática pedem capital próprio para os custos de compra (imposto de transmissão 3,5–6,5% conforme o estado, cartório ~2%, corretor até ~3,6%) mais 10–20% do preço. Prazo típico de 25–35 anos. Taxa efetiva média de 4,05% em ago/2026.",
+      "source_ids": [
+        "s28"
+      ]
+    },
+    "travel": [
+      {
+        "desc": "Leipzig → Praga de ônibus/trem, ida e volta + 2 noites em hotel simples (2 pessoas)",
+        "cost": 350,
+        "currency": "EUR",
+        "source_ids": []
+      },
+      {
+        "desc": "Fim de semana pela Alemanha com Deutschlandticket (63 €/mês por pessoa em 2026, 66,80 € em 2027, já pago) + 2 noites de hostel/pousada (2 pessoas)",
+        "cost": 220,
+        "currency": "EUR",
+        "source_ids": [
+          "s36"
+        ]
+      },
+      {
+        "desc": "Berlim → Lisboa ou Barcelona em voo low-cost + 4 noites (2 pessoas)",
+        "cost": 750,
+        "currency": "EUR",
+        "source_ids": []
+      },
+      {
+        "desc": "Visita ao Brasil, 2 pessoas, ida e volta em alta temporada",
+        "cost": 2400,
+        "currency": "EUR",
+        "source_ids": []
+      }
+    ]
+  },
+  "safety": {
+    "summary": "País seguro para padrões brasileiros: taxa de homicídios de 0,9 por 100 mil (o Brasil fica em torno de 20). Os crimes registrados caíram 5,6% em 2025 e a violência caiu 2,3%. Os problemas típicos são furto de bicicleta e de carteira, arrombamento de residência (subiu 5,7%) e algumas áreas de estação central à noite em cidades grandes. Mulheres andam sozinhas à noite com tranquilidade na maioria dos bairros.",
+    "indicators": [
+      {
+        "name": "Crimes registrados (PKS 2025)",
+        "value": "5.508.559 (−5,6%)",
+        "date": "2025",
+        "source_ids": [
+          "s29"
+        ]
+      },
+      {
+        "name": "Crimes violentos (PKS 2025)",
+        "value": "212.335 (−2,3%)",
+        "date": "2025",
+        "source_ids": [
+          "s29"
+        ]
+      },
+      {
+        "name": "Arrombamento de residência (PKS 2025)",
+        "value": "82.920 (+5,7%)",
+        "date": "2025",
+        "source_ids": [
+          "s29"
+        ]
+      },
+      {
+        "name": "Taxa de esclarecimento de crimes",
+        "value": "57,9%",
+        "date": "2025",
+        "source_ids": [
+          "s29"
+        ]
+      },
+      {
+        "name": "Homicídios por 100 mil hab. (UNODC)",
+        "value": "0,9",
+        "date": "2024",
+        "source_ids": [
+          "s30"
+        ]
+      }
+    ]
+  },
+  "culture": [
+    {
+      "title": "Termin para tudo",
+      "text": "Quase todo serviço público (Ausländerbehörde, Bürgeramt, banco, médico) funciona com hora marcada (Termin), às vezes com semanas ou meses de espera. Chegar na hora é obrigatório; atrasar 10 minutos sem avisar pega mal."
+    },
+    {
+      "title": "Burocracia em papel e por carta",
+      "text": "Número de imposto (Steuer-ID), cartas do seguro, da Rundfunkbeitrag e da imigração chegam pelo correio, com prazo. O nome precisa estar na caixa de correio. Guarde tudo numa pasta (Ordner): os alemães esperam que você tenha os documentos organizados."
+    },
+    {
+      "title": "Domingo e horários de silêncio",
+      "text": "Aos domingos e feriados o comércio fecha e há horário de silêncio (Ruhezeit), em geral também à noite. Furadeira, aspirador alto ou festa barulhenta nesses horários gera reclamação de vizinho e até multa."
+    },
+    {
+      "title": "Reciclagem e Pfand",
+      "text": "O lixo é separado em várias lixeiras e garrafas têm depósito (Pfand) que volta no mercado. Separar errado gera bilhete do síndico."
+    },
+    {
+      "title": "Franqueza no lugar de simpatia",
+      "text": "A comunicação é direta: um 'não' ou uma crítica não é ofensa pessoal. No começo o brasileiro pode achar frio; amizade demora mais, mas é sólida. Fale pouco de assuntos pessoais no trabalho no início."
+    },
+    {
+      "title": "Alemão é o idioma do dia a dia",
+      "text": "Fora de Berlim e de empresas de tecnologia, vendas, atendimento e imobiliária funcionam em alemão. Inglês ajuda na rua, mas não no emprego nessas áreas: B1 para entrar, B2/C1 para crescer."
+    },
+    {
+      "title": "Apartamento sem cozinha e caução",
+      "text": "Muitos apartamentos são alugados sem cozinha instalada nem luminárias; o inquilino compra ou assume a do anterior. A disputa por aluguel em cidade grande exige pasta com contrato de trabalho, contracheques e SCHUFA (cadastro de crédito)."
+    }
+  ],
+  "laws": [
+    {
+      "title": "Registro de endereço em 14 dias (Anmeldung)",
+      "text": "Quem se muda para um endereço precisa registrá-lo no Bürgeramt em até 2 semanas, com a confirmação do locador (Wohnungsgeberbestätigung). Sem isso não há conta bancária, Steuer-ID nem título de residência.",
+      "source_ids": []
+    },
+    {
+      "title": "Seguro saúde é obrigatório",
+      "text": "Todo residente precisa de seguro saúde. Com emprego (inclusive Ausbildung) entra no seguro público; nas rotas de busca de emprego é preciso seguro privado/incoming desde a entrada.",
+      "source_ids": [
+        "s1",
+        "s4"
+      ]
+    },
+    {
+      "title": "Trabalho limitado a 20 h nas rotas de busca e de idioma",
+      "text": "Chancenkarte, busca de vaga de Ausbildung e curso de idioma permitem até 20 h/semana. Passar disso pode custar o visto.",
+      "source_ids": [
+        "s1",
+        "s19"
+      ]
+    },
+    {
+      "title": "Assistência social atrapalha o visto",
+      "text": "Depender de Bürgergeld impede renovar títulos, pedir residência permanente e se naturalizar; o sustento próprio é exigido.",
+      "source_ids": [
+        "s8"
+      ]
+    },
+    {
+      "title": "Taxas do título de residência",
+      "text": "Emitir autorização de residência ou Blue Card custa 100 €; prorrogar 93–96 €; mudar a finalidade (ex.: de busca para Ausbildung) 98 €.",
+      "source_ids": [
+        "s35"
+      ]
+    },
+    {
+      "title": "Caução máxima de 3 aluguéis frios",
+      "text": "Pelo §551 do Código Civil a caução não pode passar de 3 aluguéis sem as despesas, e pode ser paga em 3 parcelas. Pedido de caução antes de ver o imóvel é sinal de golpe.",
+      "source_ids": [
+        "s40"
+      ]
+    },
+    {
+      "title": "Taxa de rádio e TV (Rundfunkbeitrag)",
+      "text": "Cada domicílio paga 18,36 €/mês, tenha ou não TV; a cobrança chega automaticamente após a Anmeldung.",
+      "source_ids": [
+        "s39"
+      ]
+    },
+    {
+      "title": "CNH brasileira vale só 6 meses",
+      "text": "Depois de 6 meses morando no país é preciso trocar a habilitação; para o Brasil não há troca simples, o que significa autoescola e provas teórica e prática.",
+      "source_ids": [
+        "s31"
+      ]
+    },
+    {
+      "title": "Cidadania em 5 anos e dupla cidadania",
+      "text": "Desde 27/06/2024 a naturalização exige 5 anos de residência (a via de 3 anos foi revogada em 30/10/2025) e não é preciso renunciar à cidadania brasileira.",
+      "source_ids": [
+        "s6",
+        "s7",
+        "s8"
+      ]
+    },
+    {
+      "title": "Imposto da igreja",
+      "text": "Quem declara religião (católica/evangélica) no registro paga Kirchensteuer de 8–9% do imposto de renda; declarar 'sem religião' evita a cobrança.",
+      "source_ids": []
+    },
+    {
+      "title": "Regras de entrada de animais",
+      "text": "Gatos vindos do Brasil precisam de microchip, vacina e titulação com prazos mínimos; sem isso, o animal é devolvido ou isolado à custa do dono.",
+      "source_ids": [
+        "s21"
+      ]
+    }
+  ],
+  "health_family": {
+    "health": "Seguro público (GKV) obrigatório: contribuição total ~14,6% + adicional da caixa, metade paga pelo empregador. Cônjuge e filhos sem renda própria entram de graça como dependentes (Familienversicherung). Consultas e internação sem custo direto; espera por especialista pode levar semanas.",
+    "parental_leave": "Mutterschutz (licença maternidade) de 6 semanas antes e 8 depois do parto com salário integral; Elterngeld de 65–67% da renda líquida anterior (mínimo 300 €, máximo 1.800 €/mês) por até 12–14 meses divididos entre pai e mãe; Elternzeit (licença não remunerada com emprego garantido) de até 3 anos por pai/mãe.",
+    "childcare_school": "Direito legal a vaga em creche (Kita) a partir de 1 ano; preço varia por estado (gratuita em Berlim). Escola pública gratuita. Kindergeld de 259 €/mês por criança. Filho nascido na Alemanha é alemão de nascença se um dos pais tiver 5 anos de residência legal e residência permanente.",
+    "psychology_study": "Psicologia em universidade pública alemã é em alemão (exige C1, DSH-2/TestDaF 4), tem concorrência por nota (numerus clausus) muito alta e, com só o ensino médio brasileiro, exige antes o Studienkolleg (1 ano, gratuito nos Studienkollegs públicos, prova de admissão com alemão B1–B2); semestres de faculdade já cursados no Brasil podem contar na avaliação (uni-assist pede histórico e matriz curricular). Universidades públicas não cobram mensalidade (só o Semesterbeitrag de ~150–450 €), exceto Baden-Württemberg (1.500 €/semestre para não-UE). O visto de estudo exige 11.904 €/ano bloqueados (992 €/mês, 2026). Para atender como psicoterapeuta é preciso mestrado alemão e licença (Approbation). Para quem só tem ensino médio, o caminho realista é Ausbildung primeiro e estudo depois, já com alemão e residência (aí sem conta bloqueada).",
+    "source_ids": [
+      "s8",
+      "s32",
+      "s33",
+      "s38",
+      "s46",
+      "s47",
+      "s48"
+    ]
+  },
+  "pets": {
+    "summary": "O Brasil não está na lista da UE de países isentos de titulação (Regulamento de Execução (UE) 2026/636, em vigor desde 22/04/2026, que substituiu o 577/2013), então os gatos precisam de microchip, vacina antirrábica e teste de titulação de anticorpos em laboratório aprovado pela UE, feito pelo menos 30 dias após a vacina e pelo menos 3 meses antes da entrada. Com o CVI do MAPA e tudo em dia não há quarentena. Um gato de 5–8 kg, com a caixa, passa do limite de 8 kg da cabine e vai no porão (Lufthansa: 150–300 € por animal em voo intercontinental). Gatos não pagam imposto municipal (só cães), mas muitos contratos de aluguel exigem autorização do locador. A entrada com cães e gatos vindos do Brasil só pode ser feita por pontos de entrada autorizados (os grandes aeroportos, como Frankfurt e Munique), com declaração escrita de que os animais não são para venda.",
+    "quarantine": "Não há quarentena se os requisitos forem cumpridos; se faltar algo, o animal é devolvido, isolado ou, em último caso, sacrificado à custa do dono.",
+    "steps": [
+      "1. Microchip ISO 11784/11785 antes ou no dia da vacina.",
+      "2. Vacina antirrábica (gato com ≥12 semanas) registrada com o número do chip.",
+      "3. Pelo menos 30 dias depois: coleta de sangue para titulação (≥0,5 UI/ml) em laboratório aprovado pela UE.",
+      "4. Esperar pelo menos 3 meses entre a coleta e a entrada na Alemanha; manter a vacina em dia.",
+      "5. Atestado de saúde do veterinário (até 10 dias antes) e emissão do CVI pelo MAPA.",
+      "6. Reservar o transporte no porão com a companhia aérea e comprar caixa IATA do tamanho certo.",
+      "7. Voar para um ponto de entrada autorizado (lista do BMLEH; Frankfurt e Munique são) e, na chegada, declarar os animais no canal vermelho da alfândega (Zoll) com o CVI, o laudo da titulação e a declaração escrita de não-venda."
+    ],
+    "costs": [
+      {
+        "item": "Microchip + vacina + consulta",
+        "min": 250,
+        "max": 600,
+        "currency": "BRL",
+        "per": "gato",
+        "notes": "",
+        "source_ids": [
+          "s21"
+        ]
+      },
+      {
+        "item": "Titulação de anticorpos",
+        "min": 600,
+        "max": 1200,
+        "currency": "BRL",
+        "per": "gato",
+        "notes": "",
+        "source_ids": [
+          "s21",
+          "s49"
+        ]
+      },
+      {
+        "item": "CVI do MAPA",
+        "min": 0,
+        "max": 0,
+        "currency": "BRL",
+        "per": "gato",
+        "notes": "",
+        "source_ids": [
+          "s42"
+        ]
+      },
+      {
+        "item": "Caixa IATA",
+        "min": 300,
+        "max": 900,
+        "currency": "BRL",
+        "per": "gato",
+        "notes": "",
+        "source_ids": []
+      },
+      {
+        "item": "Transporte no porão (Lufthansa)",
+        "min": 150,
+        "max": 300,
+        "currency": "EUR",
+        "per": "gato",
+        "notes": "",
+        "source_ids": [
+          "s22"
+        ]
+      }
+    ],
+    "source_ids": [
+      "s21",
+      "s22",
+      "s42",
+      "s49"
+    ]
+  },
+  "consultancies": {
+    "regulation": "Na Alemanha, orientação jurídica sobre um caso concreto (o que inclui escolher e montar um pedido de visto) é reservada a advogados (Rechtsanwälte) e a entidades autorizadas pela Lei de Serviços Jurídicos (RDG). Serviços de migração financiados pelo governo (MBE para adultos, JMD para jovens) e o Make it in Germany são gratuitos. Agências que 'vendem vagas' ou 'garantem visto' não são reguladas. Uma primeira consulta com advogado de imigração costuma custar 150–300 € (estimativa).",
+    "how_to_verify": [
+      "Confira se o advogado está no Bundesweites Amtliches Anwaltsverzeichnis da BRAK (busca pública pelo nome).",
+      "Peça contrato por escrito com honorários (por hora ou valor fixo, conforme a lei de honorários RVG).",
+      "Confira requisitos e taxas só em make-it-in-germany.com e brasil.diplo.de; o visto custa 75 € e é pago ao consulado.",
+      "Para conta bloqueada use um provedor da lista publicada pelo Auswärtiges Amt; nunca deposite em conta de pessoa física.",
+      "Vagas de Ausbildung e emprego: confira a empresa no Handelsregister e a vaga na Jobbörse da Bundesagentur für Arbeit; empregador sério não cobra do candidato."
+    ],
+    "entities": [
+      {
+        "name": "Make it in Germany (portal e linha direta oficial)",
+        "kind": "orgao-oficial",
+        "url": "https://www.make-it-in-germany.com/en/",
+        "notes": "Portal do governo federal com hotline e chat gratuitos sobre vistos e reconhecimento."
+      },
+      {
+        "name": "Representações da Alemanha no Brasil",
+        "kind": "orgao-oficial",
+        "url": "https://brasil.diplo.de/",
+        "notes": "Requisitos, listas de documentos e agendamento de visto."
+      },
+      {
+        "name": "ZAB / anabin (reconhecimento de diplomas)",
+        "kind": "orgao-oficial",
+        "url": "https://www.kmk.org/zab.html",
+        "notes": "Statement of Comparability do diploma de tecnólogo (208 €)."
+      },
+      {
+        "name": "Anerkennung in Deutschland",
+        "kind": "orgao-oficial",
+        "url": "https://www.anerkennung-in-deutschland.de/",
+        "notes": "Portal oficial de reconhecimento de qualificações profissionais."
+      },
+      {
+        "name": "Bundesweites Amtliches Anwaltsverzeichnis (BRAK)",
+        "kind": "registro",
+        "url": "https://www.bea-brak.de/bravsearch/index.brak",
+        "notes": "Registro oficial de advogados habilitados."
+      },
+      {
+        "name": "mbeon — orientação de migração online (MBE)",
+        "kind": "associacao",
+        "url": "https://www.mbeon.de/",
+        "notes": "Orientação gratuita para migrantes, financiada pelo governo."
+      },
+      {
+        "name": "Expatrio / Fintiba (contas bloqueadas)",
+        "kind": "empresa",
+        "url": "https://www.expatrio.com/",
+        "notes": "Exemplo de provedor de conta bloqueada; não é recomendação — confira a lista do Auswärtiges Amt."
+      }
+    ],
+    "scam_alerts": [
+      "Vaga de Ausbildung ou emprego que cobra taxa de inscrição, 'contrato' ou 'carta convite': empregador alemão sério não cobra.",
+      "'Visto garantido' ou 'Chancenkarte aprovada' vendidos por agências: só o consulado decide; a taxa é 75 €.",
+      "Pedido para depositar a conta bloqueada em conta de pessoa física ou de empresa fora da lista oficial.",
+      "Anúncio de apartamento que pede caução ou 'reserva' antes da visita, com dono 'fora do país' (golpe muito comum em Berlim).",
+      "Venda de Termin no consulado ou na Ausländerbehörde por terceiros.",
+      "Certificados de alemão (B1) vendidos sem prova: o consulado confere com o Goethe/telc e pode negar o visto por fraude."
+    ]
+  },
+  "jobs": {
+    "summary": "Mercado fraco em 2026 (desemprego registrado 6,2% em nov/2026). Para o perfil: e-commerce e varejo empregam muito, mas pedem alemão B2+. Ausbildung é a porta de entrada mais realista; com diploma reconhecido e alemão, vagas de E-Commerce-Manager/Online-Marketing pagam bem mais.",
+    "unemployment": {
+      "value": 6.2,
+      "date": "2026-11",
+      "source_ids": [
+        "s12"
+      ]
+    },
+    "minimum_wage": {
+      "amount": 13.9,
+      "period": "hora",
+      "currency": "EUR",
+      "source_ids": [
+        "s11"
+      ]
+    },
+    "roles": [
+      {
+        "role": "Aprendiz (Ausbildung) Kaufmann/-frau im E-Commerce — 1º ano",
+        "level": "entrada",
+        "gross_month_min": 940,
+        "gross_month_max": 1120,
+        "net_month": 810,
+        "currency": "EUR",
+        "notes": "3º ano 1.150–1.390 €. Mínimo legal 724 € (2026) e 764 € (2027) no 1º ano. Líquido estimado no ponto médio (1.030 € bruto − ~21,75% de contribuições, sem IR) ≈ 810 €.",
+        "source_ids": [
+          "s9",
+          "s15",
+          "s43"
+        ]
+      },
+      {
+        "role": "Kaufmann/-frau im E-Commerce (formado)",
+        "level": "perfil",
+        "gross_month_min": 2905,
+        "gross_month_max": 3663,
+        "net_month": 2430,
+        "currency": "EUR",
+        "notes": "Quartil inferior–mediana (Entgeltatlas). Líquido na mediana, classe I, sem filhos.",
+        "source_ids": [
+          "s13"
+        ]
+      },
+      {
+        "role": "Vendedor(a)/Kaufmann im Einzelhandel",
+        "level": "entrada",
+        "gross_month_min": 2465,
+        "gross_month_max": 2976,
+        "net_month": 1750,
+        "currency": "EUR",
+        "notes": "Quartil inferior–mediana; líquido no quartil inferior, classe I.",
+        "source_ids": [
+          "s14"
+        ]
+      },
+      {
+        "role": "Trabalho simples em tempo integral (salário mínimo)",
+        "level": "entrada",
+        "gross_month_min": 2409,
+        "gross_month_max": 2409,
+        "net_month": 1720,
+        "currency": "EUR",
+        "notes": "13,90 €/h × ~173 h/mês.",
+        "source_ids": [
+          "s11"
+        ]
+      }
+    ],
+    "tax_notes": "Imposto de renda progressivo (isenção até ~12.348 €/ano em 2026) + contribuições do empregado ~21–22% (pensão 9,3%, saúde ~8,75%, cuidado 2,4% sem filhos, desemprego 1,3%). Casados: classes III/V ou IV/IV, com splitting anual — vantajoso quando só um ganha bem. Imposto da igreja (8–9% do IR) só se declarar religião.",
+    "shortage_lists": "E-commerce não está na lista de escassez; profissões em falta incluem TI, engenharia, saúde/cuidados, educação, alguns ofícios."
+  },
+  "citizenship": {
+    "years": 5,
+    "requirements": [
+      "5 anos de residência legal e habitual",
+      "Alemão B1 (DTZ) e teste 'Leben in Deutschland' (17 de 33)",
+      "Sustento próprio sem Bürgergeld",
+      "Identidade esclarecida, sem condenações relevantes, declaração de adesão à ordem democrática",
+      "Taxa de 255 € por adulto",
+      "Dupla cidadania aceita desde 27/06/2024: não precisa renunciar à brasileira"
+    ],
+    "dual_allowed": true,
+    "source_ids": [
+      "s6",
+      "s7",
+      "s8",
+      "s44"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Opportunity Card (Chancenkarte) — requisitos e sistema de pontos",
+      "url": "https://www.make-it-in-germany.com/en/visa-recognition/opportunity-card/job-search",
+      "publisher": "Make it in Germany (Governo Federal)",
+      "kind": "oficial",
+      "topic": "visto",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "1.091 €/mês líquidos (2026); 6 pontos; A1 alemão ou B2 inglês; 20 h/semana; 1 ano. Revalidação: 1.091 €/mês líquidos (2026), A1 alemão ou B2 inglês, 6 pontos; pré-requisito: diploma superior ou formação ≥2 anos reconhecida no país de origem."
+    },
+    {
+      "id": "s2",
+      "title": "Opportunity Card — perguntas e respostas",
+      "url": "https://www.make-it-in-germany.com/en/visa-recognition/opportunity-card/questions-answers",
+      "publisher": "Make it in Germany (Governo Federal)",
+      "kind": "oficial",
+      "topic": "visto",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Cônjuge só vem junto se também se qualificar; prova de diploma via anabin ou ZAB. Revalidação: Confirmado: cônjuge só vem junto se também qualificar; anabin positivo (curso e instituição) ou Statement of Comparability. A taxa de 208 € NÃO está nesta página (fonte correta: s50)."
+    },
+    {
+      "id": "s3",
+      "title": "EU Blue Card",
+      "url": "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/eu-blue-card",
+      "publisher": "Make it in Germany (Governo Federal)",
+      "kind": "oficial",
+      "topic": "visto",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "50.700 €/ano geral; 45.934,20 € escassez/recém-formados (2026); residência permanente 27/21 meses. Revalidação: 50.700 € e 45.934,20 € (2026) confirmados."
+    },
+    {
+      "id": "s4",
+      "title": "Visa for Vocational Training (Ausbildung) e busca de vaga",
+      "url": "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/training",
+      "publisher": "Make it in Germany (Governo Federal)",
+      "kind": "oficial",
+      "topic": "visto",
+      "checked_at": "2026-12-04",
+      "verification": "corrigido",
+      "notes": "B1; salário de aprendiz ≥1.048 € bruto/822 € líquido (2026); busca: <35 anos, B1, 1.091 €/mês, 9 meses. Revalidação: página (atualizada 20/11/2026) diz: Ausbildung em empresa segura o sustento com remuneração ≥1.048 € bruto ou 822 € líquido; Ausbildung escolar exige 959 € líquidos/mês; busca de vaga (§17) 1.091 €/mês, <35 anos, B1 e certificado escolar com acesso ao ensino superior. O JSON dizia \"completar até 959 € líquidos\" na Ausbildung em empresa — corrigido para 1.048 € bruto / 822 € líquido."
+    },
+    {
+      "id": "s5",
+      "title": "Spouses joining non-EU citizens",
+      "url": "https://www.make-it-in-germany.com/en/visa-recognition/family-reunification/spouses-joining-non-eu-citizens",
+      "publisher": "Make it in Germany (Governo Federal)",
+      "kind": "oficial",
+      "topic": "familia",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Sem prova de alemão para cônjuge de trabalhador qualificado; brasileiros podem entrar sem visto e pedir a autorização no local. Revalidação: Confirmado: brasileiros podem entrar sem visto para reagrupamento e pedir o título na Ausländerbehörde; sem prova de alemão apenas para cônjuge de trabalhador qualificado; trabalho livre."
+    },
+    {
+      "id": "s6",
+      "title": "Bundestag aprova fim da 'Turboeinbürgerung' (08/10/2025)",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2025/kw41-de-staatsangehoerigkeit-1111756",
+      "publisher": "Deutscher Bundestag",
+      "kind": "oficial",
+      "topic": "cidadania",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Revalidação: página não reaberta; fato confirmado nas fontes oficiais s7 e s44."
+    },
+    {
+      "id": "s7",
+      "title": "Neue Regelungen für Einbürgerung — lei em vigor desde 30/10/2025",
+      "url": "https://www.bundesregierung.de/breg-de/aktuelles/kabinett-einbuergerung-2350620",
+      "publisher": "Bundesregierung",
+      "kind": "oficial",
+      "topic": "cidadania",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação: Turbo de 3 anos revogada com efeito em 30/10/2025; regra geral de 5 anos."
+    },
+    {
+      "id": "s8",
+      "title": "BAMF — Einbürgerung (requisitos, custo 255 €)",
+      "url": "https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html",
+      "publisher": "BAMF",
+      "kind": "oficial",
+      "topic": "cidadania",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação: 5 anos, B1, teste de naturalização, taxa 255 € confirmados (página atualizada 30/11/2026)."
+    },
+    {
+      "id": "s9",
+      "title": "Mindestausbildungsvergütung 2026: 724 €",
+      "url": "https://www.bibb.de/de/pressemitteilung_212952.php",
+      "publisher": "BIBB",
+      "kind": "oficial",
+      "topic": "ausbildung",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Revalidação: 724/854/977/1.014 € (1º–4º ano) para Ausbildung iniciada em 2026."
+    },
+    {
+      "id": "s10",
+      "title": "Kaufmann/Kauffrau im E-Commerce — perfil da Ausbildung",
+      "url": "https://www.bibb.de/dienst/berufesuche/profile/apprenticeship/261016",
+      "publisher": "BIBB",
+      "kind": "oficial",
+      "topic": "ausbildung",
+      "checked_at": "2026-12-03",
+      "verification": "nao-confirmado",
+      "notes": "Lido via trecho de busca; ordenança de 2017, em vigor desde 01/08/2018."
+    },
+    {
+      "id": "s11",
+      "title": "Mindestlohn 2026 auf 13,90 Euro erhöht",
+      "url": "https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-steigt-2391010",
+      "publisher": "Bundesregierung",
+      "kind": "oficial",
+      "topic": "trabalho",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "13,90 €/h em 2026; 14,60 €/h em 2027; minijob 603 €. Revalidação: 13,90 €/h desde 01/01/2026; 14,60 €/h em 2027; Minijob 603 € (2026) e 633 € (2027)."
+    },
+    {
+      "id": "s12",
+      "title": "Arbeitsmarkt im November 2026",
+      "url": "https://www.arbeitsagentur.de/presse/2026-47-arbeitsmarkt-im-november-2026",
+      "publisher": "Bundesagentur für Arbeit",
+      "kind": "oficial",
+      "topic": "trabalho",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Taxa de desemprego 6,2% (nov/2026); ILO 4,0% (out). Revalidação: 6,2% e 2,936 milhões de desempregados em nov/2026."
+    },
+    {
+      "id": "s13",
+      "title": "Entgeltatlas — Kaufmann/-frau E-Commerce",
+      "url": "https://web.arbeitsagentur.de/entgeltatlas/beruf/130925",
+      "publisher": "Bundesagentur für Arbeit",
+      "kind": "oficial",
+      "topic": "salario",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Mediana 3.663 €; quartis 2.905–5.573 € (dados 2025)."
+    },
+    {
+      "id": "s14",
+      "title": "Entgeltatlas — Kaufmann/-frau Einzelhandel / Verkäufer",
+      "url": "https://web.arbeitsagentur.de/entgeltatlas/beruf/6580",
+      "publisher": "Bundesagentur für Arbeit",
+      "kind": "oficial",
+      "topic": "salario",
+      "checked_at": "2026-12-03",
+      "verification": "verificado",
+      "notes": "Mediana 2.976 €; quartis 2.465–3.748 €; mulheres 2.805 €."
+    },
+    {
+      "id": "s15",
+      "title": "Ausbildung Kaufmann im E-Commerce — vergütung",
+      "url": "https://www.ausbildung.de/berufe/kaufmann-im-e-commerce",
+      "publisher": "ausbildung.de",
+      "kind": "secundaria",
+      "topic": "ausbildung",
+      "checked_at": "2026-12-03",
+      "verification": "nao-confirmado",
+      "notes": "940–1.120 € (1º ano) a 1.150–1.390 € (3º ano) conforme convenção."
+    },
+    {
+      "id": "s16",
+      "title": "Turbo-Einbürgerung abgeschafft: BGBl. 2025 I Nr. 256",
+      "url": "https://www.meindeutscherpass.de/ratgeber/turbo-einbuergerung",
+      "publisher": "meindeutscherpass.de",
+      "kind": "secundaria",
+      "topic": "cidadania",
+      "checked_at": "2026-12-03",
+      "verification": "nao-confirmado",
+      "notes": "Lei de 27/10/2025; sem regra de transição."
+    },
+    {
+      "id": "s17",
+      "title": "Visabestimmungen allgemein — taxa de visto nacional 75 €",
+      "url": "https://www.auswaertiges-amt.de/de/service/visa-und-aufenthalt/visabestimmungen-allgemein",
+      "publisher": "Auswärtiges Amt",
+      "kind": "oficial",
+      "topic": "visto",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Visto nacional (longa duração): 75 €."
+    },
+    {
+      "id": "s18",
+      "title": "Consulado/Embaixada no Brasil — Chancenkarte",
+      "url": "https://brasil.diplo.de/br-de/service/visa/nationalevisa/fachkraefte/chancenkarte-2659962",
+      "publisher": "Representações da Alemanha no Brasil",
+      "kind": "oficial",
+      "topic": "visto",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "75 € pagos em reais; processamento de cerca de 6 semanas."
+    },
+    {
+      "id": "s19",
+      "title": "Consulado/Embaixada no Brasil — visto para curso de idioma",
+      "url": "https://brasil.diplo.de/br-de/service/visa/sprachkurs-2566778",
+      "publisher": "Representações da Alemanha no Brasil",
+      "kind": "oficial",
+      "topic": "visto",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Curso intensivo ≥18 h/semana; conta bloqueada 13.092 € (11.904 € se preparatório para estudo); trabalho até 20 h/semana. Revalidação: Curso intensivo ≥18 h/semana e taxa de 75 € confirmados; valor de 13.092 € (1.091 €/mês) é o mesmo exigido pelo consulado para candidatos sem admissão (s46)."
+    },
+    {
+      "id": "s20",
+      "title": "Consulado/Embaixada no Brasil — visto para Berufsausbildung",
+      "url": "https://brasil.diplo.de/br-de/service/visa/berufsausbildung-2410812",
+      "publisher": "Representações da Alemanha no Brasil",
+      "kind": "oficial",
+      "topic": "visto",
+      "checked_at": "2026-12-04",
+      "verification": "corrigido",
+      "notes": "Alemão A2 ou B1 conforme a formação; financiamento 959 €/mês se a remuneração não bastar. Revalidação: consulado ainda cita 959 € bruto/mês e alemão A2 ou B1 conforme a formação; o portal oficial (s4, 20/11/2026) traz o valor 2026 (1.048 € bruto / 822 € líquido). Usado o valor do portal; taxa 75 € e prazo de ~6 semanas confirmados."
+    },
+    {
+      "id": "s21",
+      "title": "Zoll — Regelungen für Heimtiere (entrada de cães e gatos de país não listado)",
+      "url": "https://www.zoll.de/DE/Privatpersonen/Reisen/Reisen-nach-Deutschland-aus-einem-nicht-eu-Staat/Einschraenkungen/Tiere-und-Pflanzen/Schutz-Tierseuchen/Regelungen-Heimtiere/regelungen-heimtiere_node.html",
+      "publisher": "Zoll (Alfândega alemã)",
+      "kind": "oficial",
+      "topic": "pets",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Microchip, vacina, titulação ≥30 dias após a vacina e ≥3 meses antes da entrada; Reg. (UE) 2026/636. Revalidação: Confirmado: microchip, vacina, titulação ≥30 dias após vacina e ≥3 meses antes da entrada para países não listados; entrada só por pontos de entrada autorizados; declaração escrita de não-venda; até 5 animais. Base legal agora é o Reg. (UE) 2016/429 + DVO (UE) 2026/636 (desde 22/04/2026)."
+    },
+    {
+      "id": "s22",
+      "title": "Lufthansa pets 2026 — regras e taxas",
+      "url": "https://www.animalpassport.co/blogs/lufthansa-pets-in-cabin-2026-rules-fees-carrier-size-booking",
+      "publisher": "animalpassport.co",
+      "kind": "secundaria",
+      "topic": "pets",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Cabine até 8 kg (animal+caixa) 70 € intercontinental; porão 150 € (caixa 1–2) ou 300 € (caixa 3–4)."
+    },
+    {
+      "id": "s23",
+      "title": "GREIX Mietpreisindex Q2 2026 — aluguéis de oferta por m²",
+      "url": "https://www.juraforum.de/news/greix-mietpreisindex-q2-2026-angebotsmieten-wachsen-real-kaum-noch-idw_279117",
+      "publisher": "juraforum.de (divulgação do GREIX/IfW Kiel)",
+      "kind": "secundaria",
+      "topic": "custo_vida",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Aluguel frio de oferta €/m²: Munique 23,7; Hamburgo 16,5; Berlim 15,3; Leipzig 10,5. Revalidação: Kaltmiete Q2/2026: Munique 23,7; Hamburgo 16,5; Berlim 15,3; Leipzig 10,5 €/m² confirmados (aluguéis das cidades no JSON são quentes = frio + ~3 €/m² de despesas)."
+    },
+    {
+      "id": "s24",
+      "title": "Numbeo — custo de vida em Leipzig",
+      "url": "https://www.numbeo.com/cost-of-living/in/Leipzig",
+      "publisher": "Numbeo",
+      "kind": "secundaria",
+      "topic": "custo_vida",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Solteiro sem aluguel 993,6 €; 1 quarto centro 759,90 €, fora 535 €."
+    },
+    {
+      "id": "s25",
+      "title": "Numbeo — custo de vida em Berlim",
+      "url": "https://www.numbeo.com/cost-of-living/in/Berlin",
+      "publisher": "Numbeo",
+      "kind": "secundaria",
+      "topic": "custo_vida",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "1 quarto centro 1.312,69 €, fora 982,23 €; VW Golf 1.5 novo 29.800 €; contas 85 m² 346 €; salário líquido médio 3.091,66 €."
+    },
+    {
+      "id": "s26",
+      "title": "12gebrauchtwagen — VW Golf usado (preços médios por ano)",
+      "url": "https://www.12gebrauchtwagen.de/auto/vw/golf",
+      "publisher": "12gebrauchtwagen.de",
+      "kind": "secundaria",
+      "topic": "poder_compra",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "Golf 2022 em média 21.758 €."
+    },
+    {
+      "id": "s27",
+      "title": "Engel & Völkers — preços de imóveis em Leipzig",
+      "url": "https://www.engelvoelkers.com/de-de/immobilienpreise/leipzig",
+      "publisher": "Engel & Völkers",
+      "kind": "secundaria",
+      "topic": "poder_compra",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Apartamento Q2/2026: 3.263 €/m²."
+    },
+    {
+      "id": "s28",
+      "title": "Juros de crédito imobiliário (dados Bundesbank) — ago/2026",
+      "url": "https://www.netz-trends.de/immobilienpreise-lbs-prognose-2026-eigenheime-bundesweit-0-4-prozent-ost-thueringen-minus-12-1-prozent",
+      "publisher": "netz-trends.de",
+      "kind": "secundaria",
+      "topic": "poder_compra",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Taxa efetiva média de crédito imobiliário 4,05% (ago/2026)."
+    },
+    {
+      "id": "s29",
+      "title": "BKA — Polizeiliche Kriminalstatistik 2025",
+      "url": "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/Polizeiliche_Kriminalstatistik_2025/Polizeiliche_Kriminalstatistik_2025_node.html",
+      "publisher": "Bundeskriminalamt",
+      "kind": "oficial",
+      "topic": "seguranca",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "5.508.559 casos (−5,6%); violência 212.335 (−2,3%); arrombamento de residência 82.920 (+5,7%); esclarecimento 57,9%."
+    },
+    {
+      "id": "s30",
+      "title": "Our World in Data — taxa de homicídios (UNODC)",
+      "url": "https://ourworldindata.org/grapher/homicide-rate-unodc",
+      "publisher": "Our World in Data / UNODC",
+      "kind": "secundaria",
+      "topic": "seguranca",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Alemanha 0,9 por 100 mil (2024)."
+    },
+    {
+      "id": "s31",
+      "title": "Bremen — conversão de habilitação estrangeira (Anlage 11 FeV)",
+      "url": "https://www.service.bremen.de/dienstleistungen/auslaendischen-fuehrerschein-umschreiben-anlage-11-fev-123369",
+      "publisher": "Freie Hansestadt Bremen",
+      "kind": "oficial",
+      "topic": "leis",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Habilitação de fora da UE vale 6 meses após fixar residência; depois é preciso converter."
+    },
+    {
+      "id": "s32",
+      "title": "Bundesagentur für Arbeit — Kindergeld 2026",
+      "url": "https://www.arbeitsagentur.de/news/kindergeld-steigt-2026",
+      "publisher": "Bundesagentur für Arbeit",
+      "kind": "oficial",
+      "topic": "familia",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "259 € por criança/mês; Kinderzuschlag até 297 €. Revalidação: 259 €/mês por criança desde 01/01/2026."
+    },
+    {
+      "id": "s33",
+      "title": "Familienportal — quanto Elterngeld posso receber",
+      "url": "https://familienportal.de/familienportal/familienleistungen/elterngeld/faq/wie-viel-elterngeld-kann-ich-bekommen--124616",
+      "publisher": "BMFSFJ (Familienportal)",
+      "kind": "oficial",
+      "topic": "familia",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "65–67% da renda líquida anterior; mínimo 300 €, máximo 1.800 €/mês."
+    },
+    {
+      "id": "s34",
+      "title": "Das Rechtsdienstleistungsgesetz (RDG) — guia",
+      "url": "https://awo.org/wp-content/uploads/Projekte-Programme/2020-05_Das-Rechtsdienstleistungsgesetz.pdf",
+      "publisher": "AWO Bundesverband",
+      "kind": "secundaria",
+      "topic": "consultorias",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Aconselhamento jurídico em casos concretos só por advogados ou entidades autorizadas; serviços de migração (MBE/JMD) gratuitos."
+    },
+    {
+      "id": "s35",
+      "title": "§ 45 AufenthV — taxas da autorização de residência e Blue Card",
+      "url": "https://www.gesetze-im-internet.de/aufenthv/__45.html",
+      "publisher": "Bundesministerium der Justiz",
+      "kind": "oficial",
+      "topic": "visto",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Emissão 100 €; prorrogação 93–96 €; mudança de finalidade 98 €. Revalidação: Emissão 100 €; prorrogação 96/93 €; mudança de finalidade 98 €."
+    },
+    {
+      "id": "s36",
+      "title": "Deutschlandticket — perguntas e respostas",
+      "url": "https://www.bundesregierung.de/breg-de/aktuelles/deutschlandticket-2134074",
+      "publisher": "Bundesregierung",
+      "kind": "oficial",
+      "topic": "custo_vida",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "63 €/mês desde jan/2026 (valor visto no trecho da página). Revalidação: 63 €/mês em 2026; sobe para 66,80 € em 01/01/2027."
+    },
+    {
+      "id": "s37",
+      "title": "Goethe-Zertifikat B1 — Goethe-Institut São Paulo",
+      "url": "https://www.goethe.de/ins/br/pt/sta/sap/prf/gzb1.html",
+      "publisher": "Goethe-Institut",
+      "kind": "oficial",
+      "topic": "idioma",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "R$ 1.335 em 2027 (R$ 1.000 para alunos), valor visto no trecho da página."
+    },
+    {
+      "id": "s38",
+      "title": "DAAD — Brasil: dados e acesso ao ensino superior alemão",
+      "url": "https://static.daad.de/media/daad_de/pdfs_nicht_barrierefrei/bsa_report_long_brasilien.pdf",
+      "publisher": "DAAD",
+      "kind": "oficial",
+      "topic": "estudo",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "Ensino médio brasileiro não dá acesso direto: exige Studienkolleg (alemão B1/B2) — trecho da busca."
+    },
+    {
+      "id": "s39",
+      "title": "Rundfunkbeitrag 2026",
+      "url": "https://www.finanztip.de/rundfunkbeitrag",
+      "publisher": "Finanztip",
+      "kind": "secundaria",
+      "topic": "leis",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "18,36 € por domicílio/mês (trecho da busca)."
+    },
+    {
+      "id": "s40",
+      "title": "Mietkaution — § 551 BGB",
+      "url": "https://www.gesetze-im-internet.de/bgb/__551.html",
+      "publisher": "Bundesministerium der Justiz",
+      "kind": "oficial",
+      "topic": "leis",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "Caução máxima de 3 aluguéis frios, pagável em 3 parcelas (confirmado em guias secundários)."
+    },
+    {
+      "id": "s41",
+      "title": "Polícia Federal — passaporte",
+      "url": "https://www.gov.br/pf/pt-br/assuntos/passaporte",
+      "publisher": "Polícia Federal",
+      "kind": "oficial",
+      "topic": "documentos",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "Taxa de R$ 257,25 (valor usado também nas outras fichas)."
+    },
+    {
+      "id": "s42",
+      "title": "MAPA — CVI para cães e gatos com destino à UE",
+      "url": "https://www.gov.br/pt-br/servicos/solicitar-certificado-veterinario-internacional-para-viajar-com-seu-cao-ou-gato-para-uniao-europeia-irlanda-do-norte-noruega-e-suica-cvi",
+      "publisher": "Ministério da Agricultura e Pecuária",
+      "kind": "oficial",
+      "topic": "pets",
+      "checked_at": "2026-12-04",
+      "verification": "nao-confirmado",
+      "notes": "CVI gratuito; emitido pelo MAPA com base no atestado do veterinário."
+    },
+    {
+      "id": "s43",
+      "title": "BIBB — Mindestausbildungsvergütung (valores 2027)",
+      "url": "https://www.bibb.de/mindestausbildungsverguetung",
+      "publisher": "Bundesinstitut für Berufsbildung",
+      "kind": "oficial",
+      "topic": "salário mínimo de aprendiz 2027",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "A partir de 01/01/2027: 764 € (1º ano), 902 €, 1.031 €, 1.070 €."
+    },
+    {
+      "id": "s44",
+      "title": "BMI — Staatsangehörigkeitsrecht (dupla cidadania desde 27/06/2024)",
+      "url": "https://www.bmi.bund.de/DE/themen/verfassung/staatsangehoerigkeit/staatsangehoerigkeitsrecht/staatsangehoerigkeitsrecht-node.html",
+      "publisher": "Bundesministerium des Innern",
+      "kind": "oficial",
+      "topic": "cidadania",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "StARModG em vigor desde 27/06/2024: dupla cidadania aceita em geral; turbo de 3 anos revogada a partir de 30/10/2025; ius soli com 5 anos de residência de um dos pais."
+    },
+    {
+      "id": "s45",
+      "title": "anabin/KMK — Lateinamerika: Técnico Superior / Tecnólogo abaixo do nível de Bachelor",
+      "url": "https://anabin2.kmk.org/filter/news/newsdetails/artikel//lateinamerika.html",
+      "publisher": "Kultusministerkonferenz (anabin)",
+      "kind": "oficial",
+      "topic": "reconhecimento do tecnólogo",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Decisão KMK 05/06/2014: Tecnólogo (formação superior profissional de ≥2 anos) é classificado como \"unterhalb der Bachelor-Ebene\" e dá acesso direto ao ensino superior alemão só na mesma área e áreas vizinhas."
+    },
+    {
+      "id": "s46",
+      "title": "Consulado alemão no Brasil — visto de estudante (Studium/Studienkolleg)",
+      "url": "https://brasil.diplo.de/br-de/service/visa/studium-2562382",
+      "publisher": "Auswärtiges Amt / Embaixada da Alemanha no Brasil",
+      "kind": "oficial",
+      "topic": "comprovação financeira de estudo",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "992 €/mês, mínimo 11.904 €/ano (2026); candidatos sem admissão (§17) 1.091 €/mês = 13.092 €/ano; alemão B2 sem curso preparatório; trabalho 120 dias inteiros/240 meios; taxa 75 €."
+    },
+    {
+      "id": "s47",
+      "title": "MWK Baden-Württemberg — taxas para estudantes internacionais",
+      "url": "https://mwk.baden-wuerttemberg.de/de/hochschulen-studium/studieren-in-bw/studienfinanzierung/gebuehren-fuer-internationale-studierende-und-zweitstudium",
+      "publisher": "Ministerium für Wissenschaft, Forschung und Kunst BW",
+      "kind": "oficial",
+      "topic": "mensalidade",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "1.500 €/semestre para não-UE desde 2017/18; nos outros estados a universidade pública não cobra mensalidade (só o Semesterbeitrag), com exceção de cobranças próprias da TU München para não-UE."
+    },
+    {
+      "id": "s48",
+      "title": "uni-assist — Länderhinweise Brasilien",
+      "url": "https://www.uni-assist.de/tools/laenderhinweise/laenderdetails/country/br/",
+      "publisher": "uni-assist e.V.",
+      "kind": "oficial",
+      "topic": "acesso ao ensino superior",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Documentos: certificado do Ensino Médio com notas dos 3 anos; quem estudou em faculdade brasileira envia histórico e matriz curricular (os semestres cursados contam para a avaliação de acesso)."
+    },
+    {
+      "id": "s49",
+      "title": "EUR-Lex — Regulamento de Execução (UE) 2026/636 (lista de países isentos de titulação)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32026R0636",
+      "publisher": "União Europeia",
+      "kind": "oficial",
+      "topic": "gatos",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Aplica-se desde 22/04/2026 (substitui o 577/2013). O Brasil NÃO está nos anexos I e II: a titulação de anticorpos antirrábicos continua obrigatória (Argentina, Chile e México estão listados)."
+    },
+    {
+      "id": "s50",
+      "title": "ZAB — Gebühren der Zeugnisbewertung",
+      "url": "https://zab.kmk.org/de/zeugnisbewertung/gebuehren",
+      "publisher": "Zentralstelle für ausländisches Bildungswesen (KMK)",
+      "kind": "oficial",
+      "topic": "reconhecimento de diploma",
+      "checked_at": "2026-12-04",
+      "verification": "verificado",
+      "notes": "Zeugnisbewertung: 208 €; segunda via 104 €."
+    }
+  ]
+}

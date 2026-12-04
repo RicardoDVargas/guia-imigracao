@@ -1,0 +1,267 @@
+{
+  "phases": [
+    {
+      "id": "f0",
+      "title": "Fase 0 — Arrumar a base",
+      "when": "Agora até meados de 2027",
+      "goal": "Sair do vermelho, terminar a graduação e começar o idioma.",
+      "steps": [
+        {
+          "id": "f0-dividas",
+          "title": "Listar as dívidas (se houver) e montar o plano de quitação",
+          "detail": "Valor, juros e parcela de cada uma. Quitar primeiro as de juros mais altos (cartão, cheque especial). Cada parcela que acaba vira poupança da mudança."
+        },
+        {
+          "id": "f0-grad",
+          "title": "Concluir a graduação ou curso em andamento",
+          "detail": "Pedir diploma e histórico assim que formar: vários vistos e reconhecimentos de diploma pedem os dois, apostilados e traduzidos."
+        },
+        {
+          "id": "f0-ingles",
+          "title": "Começar inglês com rotina fixa (4 a 7 horas por semana cada)",
+          "detail": "Meta: subir pelo menos um nível de inglês em 12 meses (ex.: A2 → B1, ou A1 → A2) para cada pessoa que vai. Misturar aula, app e conversação."
+        },
+        {
+          "id": "f0-trabalho",
+          "title": "Quem estiver sem trabalho: voltar a trabalhar, de preferência na área em que pretende atuar lá fora (ex.: vendas)",
+          "detail": "Renda extra acelera a meta e experiência comprovada em vendas ajuda em vagas e vistos."
+        },
+        {
+          "id": "f0-poupanca",
+          "title": "Abrir uma conta separada só para a mudança",
+          "detail": "Investimento com liquidez diária (ex.: CDB de liquidez diária ou Tesouro Selic). Lançar os depósitos na aba de poupança deste plano."
+        },
+        {
+          "id": "f0-docs",
+          "title": "Pedir certidões de inteiro teor (nascimento de cada um e casamento, se houver)",
+          "detail": "São a base de quase todos os processos. Guardar originais e cópias digitais."
+        },
+        {
+          "id": "f0-passaportes",
+          "title": "Conferir a validade dos passaportes",
+          "detail": "Muitos vistos exigem passaporte válido por todo o período do visto. Renovar se vencer antes de 2032."
+        },
+        {
+          "id": "f0-gatos",
+          "title": "Gatos: microchip ISO e vacina antirrábica em dia",
+          "detail": "Quase todos os países exigem microchip antes da vacina. Guardar todas as carteiras de vacinação."
+        },
+        {
+          "id": "f0-espanha",
+          "title": "Se você tem avô ou avó espanhol(a): preencher o que sabe na página “Espanha por ascendência”",
+          "detail": "Com nomes e datas dá para pedir certidões sem contato com a família."
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "title": "Fase 1 — Se qualificar para o exterior",
+      "when": "2027 a 2028",
+      "goal": "Virar candidatos fortes: idioma, currículo internacional e experiência.",
+      "steps": [
+        {
+          "id": "f1-ingles-b2",
+          "title": "Chegar ao inglês B2 e fazer um simulado de IELTS ou TOEFL",
+          "detail": "B2 abre vagas qualificadas e pontos em sistemas como o canadense e o neozelandês."
+        },
+        {
+          "id": "f1-certs",
+          "title": "Certificações gratuitas ou baratas reconhecidas lá fora",
+          "detail": "Google Ads, Google Analytics, Meta Blueprint, Shopify e cursos de marketplace (Amazon Seller). Montar portfólio em inglês com resultados reais (vendas, ROAS)."
+        },
+        {
+          "id": "f1-linkedin",
+          "title": "LinkedIn e currículo em inglês (modelo do país escolhido)",
+          "detail": "Currículo europeu, irlandês e norte-americano têm formatos diferentes."
+        },
+        {
+          "id": "f1-remoto",
+          "title": "Candidatar-se a vagas remotas pagas em dólar ou euro",
+          "detail": "Ganhar em moeda forte ainda no Brasil acelera a poupança e conta como experiência internacional."
+        },
+        {
+          "id": "f1-vendas",
+          "title": "1 ano ou mais de experiência comprovada na área (ex.: vendas)",
+          "detail": "Carteira assinada ou contrato. Guardar declarações do empregador."
+        },
+        {
+          "id": "f1-idioma-local",
+          "title": "Se o país escolhido não fala inglês: começar o idioma local",
+          "detail": "Espanhol (Espanha), alemão (Alemanha) ou holandês. A cidadania espanhola pede A2 de espanhol (DELE)."
+        },
+        {
+          "id": "f1-advogado-es",
+          "title": "Se tem ascendência espanhola: consulta com advogado espanhol sobre a nacionalidade",
+          "detail": "Levar o resumo da página “Espanha pela avó”. Uma consulta curta decide se vale seguir esse caminho."
+        },
+        {
+          "id": "f1-dividas-fim",
+          "title": "Quitar a última dívida (se houver)",
+          "detail": "Previsto para 2028–2029. Daqui em diante, a parcela vai inteira para a poupança."
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "title": "Fase 2 — Decidir e preparar os documentos",
+      "when": "2029",
+      "goal": "Escolher o país e a rota, fechar a meta de dinheiro e começar os prazos longos.",
+      "steps": [
+        {
+          "id": "f2-escolha",
+          "title": "Escolher país, cidade e rota de visto",
+          "detail": "Usar o ranking, a calculadora e o simulador. Registrar a decisão nas notas."
+        },
+        {
+          "id": "f2-meta",
+          "title": "Definir a meta de dinheiro no simulador",
+          "detail": "Usar o valor alto como meta. Somar 3 a 6 meses de custo de vida no destino como reserva."
+        },
+        {
+          "id": "f2-consultoria",
+          "title": "Se for contratar ajuda: só profissional regulado",
+          "detail": "Conferir o registro no órgão oficial listado na página do país antes de pagar qualquer coisa."
+        },
+        {
+          "id": "f2-prova",
+          "title": "Fazer a prova oficial de idioma exigida pela rota",
+          "detail": "Resultados costumam valer 2 anos: marcar perto da data do visto."
+        },
+        {
+          "id": "f2-diploma",
+          "title": "Reconhecimento ou avaliação do diploma",
+          "detail": "Quando a rota exigir (ex.: Alemanha, Canadá, EUA)."
+        },
+        {
+          "id": "f2-gatos-titulacao",
+          "title": "Gatos: exame de titulação de anticorpos da raiva (se o país exigir)",
+          "detail": "Alguns países exigem espera de 3 meses ou mais depois da coleta. Começar cedo."
+        },
+        {
+          "id": "f2-apostila",
+          "title": "Apostilar e traduzir documentos",
+          "detail": "Certidões, diploma, histórico, antecedentes criminais. Tradução juramentada só quando o país exigir."
+        },
+        {
+          "id": "f2-antecedentes",
+          "title": "Certidão de antecedentes criminais (Polícia Federal)",
+          "detail": "Validade curta (normalmente 90 dias para vistos): tirar perto da aplicação."
+        }
+      ]
+    },
+    {
+      "id": "f3",
+      "title": "Fase 3 — Visto e mudança",
+      "when": "6 a 0 meses antes de ir",
+      "goal": "Visto aprovado, tudo vendido, gatos prontos, passagens compradas.",
+      "steps": [
+        {
+          "id": "f3-visto",
+          "title": "Montar e enviar o pedido de visto",
+          "detail": "Comprovação financeira na conta, seguro saúde, carta da escola/empregador, comprovante de moradia."
+        },
+        {
+          "id": "f3-moradia",
+          "title": "Reservar moradia temporária para as primeiras semanas",
+          "detail": "Cuidado com golpes de aluguel: nunca pagar caução antes de ver o imóvel ou contrato verificado."
+        },
+        {
+          "id": "f3-venda",
+          "title": "Vender carro e móveis",
+          "detail": "Lançar o valor no simulador e na poupança."
+        },
+        {
+          "id": "f3-gatos-voo",
+          "title": "Gatos: reservar o transporte (cabine ou porão) e emitir o CVI",
+          "detail": "O Certificado Veterinário Internacional do MAPA é emitido poucos dias antes do voo."
+        },
+        {
+          "id": "f3-saida",
+          "title": "Declaração de Saída Definitiva do País (Receita Federal)",
+          "detail": "Quem passa a morar fora em definitivo comunica a saída à Receita; evita pagar imposto em dobro."
+        },
+        {
+          "id": "f3-contratos",
+          "title": "Encerrar contratos no Brasil (aluguel, internet, plano de celular)",
+          "detail": "Manter um número brasileiro barato para receber códigos de banco."
+        },
+        {
+          "id": "f3-passagens",
+          "title": "Comprar as passagens",
+          "detail": "Conferir regras de bagagem e de animais da companhia antes de pagar."
+        }
+      ]
+    },
+    {
+      "id": "f4",
+      "title": "Fase 4 — Primeiros 90 dias",
+      "when": "Na chegada",
+      "goal": "Ficar 100% regular e começar a ganhar.",
+      "steps": [
+        {
+          "id": "f4-registro",
+          "title": "Registrar a residência e pegar o documento de estrangeiro",
+          "detail": "Cada país tem prazo: ver a seção Leis da página do país."
+        },
+        {
+          "id": "f4-fiscal",
+          "title": "Tirar o número fiscal e de seguridade social",
+          "detail": "Necessário para trabalhar, alugar e abrir conta."
+        },
+        {
+          "id": "f4-banco",
+          "title": "Abrir conta bancária e chip de celular local",
+          "detail": ""
+        },
+        {
+          "id": "f4-trabalho",
+          "title": "Conseguir o primeiro emprego (mesmo que simples)",
+          "detail": "Respeitar o limite de horas do visto."
+        },
+        {
+          "id": "f4-cnh",
+          "title": "Trocar ou validar a CNH dentro do prazo",
+          "detail": "Alguns países só aceitam a CNH brasileira por poucos meses."
+        },
+        {
+          "id": "f4-saude",
+          "title": "Registrar-se no sistema de saúde e num médico de família",
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "f5",
+      "title": "Fase 5 — Raiz definitiva",
+      "when": "Anos seguintes",
+      "goal": "Residência permanente, cidadania e família.",
+      "steps": [
+        {
+          "id": "f5-continuidade",
+          "title": "Manter a residência legal contínua (sem buracos entre vistos)",
+          "detail": "Renovar sempre antes do vencimento: a contagem para a cidadania depende disso."
+        },
+        {
+          "id": "f5-comprovantes",
+          "title": "Guardar comprovantes de residência, impostos e trabalho de cada ano",
+          "detail": "É o que o pedido de cidadania vai pedir."
+        },
+        {
+          "id": "f5-pr",
+          "title": "Pedir a residência permanente quando cumprir o prazo",
+          "detail": ""
+        },
+        {
+          "id": "f5-cidadania",
+          "title": "Pedir a cidadania",
+          "detail": "Provas de idioma e cultura quando exigidas."
+        },
+        {
+          "id": "f5-familia",
+          "title": "Planejar filhos com licenças e creche do país",
+          "detail": "Ver a seção Saúde e família do país escolhido."
+        }
+      ]
+    }
+  ]
+}
